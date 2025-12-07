@@ -42,4 +42,3 @@ Adopt the complete structure:
 
 **Purpose:** A fully astronomical civil calendar with coherent yearly symmetry and natural rhythm.
 
----
