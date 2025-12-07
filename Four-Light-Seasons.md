@@ -48,8 +48,7 @@ Dark plateau around the solstice with minimal change in daylight.
 
 ## Southern Hemisphere
 
-The Light Calendar works identically on the Southern Hemisphere.  
-Only the **assignment** of the seasons shifts by half a year:
+The Light Calendar works identically on the Southern Hemisphere. Only the **assignment** of the seasons shifts by half a year:
 
 - Northern **Waxing Light** (Southern **Waning Light**)
 - Northern **Light** (Southern **Darkness**)
