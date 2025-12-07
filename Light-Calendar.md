@@ -12,6 +12,15 @@ However, such systems also create cultural side effects — for example:  a birt
 
 The **Light Calendar** follows a different purpose: it is designed for **natural coherence**. Its structure comes directly from **astronomical reality** — the solstices, equinoxes, and the changing speed of daylight. Rather than addressing bureaucratic problems, it aims to create a calendar that **makes intuitive sense**, feels **more natural**, and helps people reconnect with **nature, the Earth, the cosmos, and their own bodily rhythms**.
 
+## Web Version (PHP)
+
+For a simple **web representation of the Light Calendar**, you can also use the PHP version:
+
+- **[PHP Light Calendar](https://axmann.eu/solcal.php?lg=en)**
+
+This version does **not** compute full astronomical precision (unlike the app), but provides a **good approximation** of all dates, seasons, and moon cycles — with times shown in **Central European Time (ME(S)Z)** for the European region.
+
+
 ## Contents
 - [The Four Light Seasons](Four-Light-Seasons)
 - [The Twelve Light Months](Light-Months)
