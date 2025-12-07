@@ -18,7 +18,7 @@ This produces four **equal-length light quarters**.
 ## Light Dynamics
 Light change per day (dL/dt) explains the seasons:
 - rapid increase → **Waxing Light**  
-- high plateau → **Peak Light**  
+- high plateau → **Light**  
 - rapid decrease → **Waning Light**  
 - low plateau → **Darkness**
 
