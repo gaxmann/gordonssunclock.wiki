@@ -2,7 +2,7 @@
 
 The Light Calendar includes a simple lunar index. Each lunar cycle is assigned to the year in which its **full moon** occurs.
 
-Occasionally, a lunar cycle begins in the *previous* year but its **full moon falls before the Solar New Year*. This special case is labelled **M0**.
+Occasionally, a lunar cycle begins in the *previous* year and its **full moon falls before the Solar New Year*. This case is labelled **M0**.
 
 ---
 
