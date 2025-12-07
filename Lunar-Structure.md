@@ -15,7 +15,6 @@ The “normal” moons of a Light Year are numbered **M1–M13**. In addition, t
     - New moon before **12:00 UTC** → previous night (start date = previous day)  
     - New moon at/after **12:00 UTC** → same day
 - Cycle length is **29 or 30 days**.
-- The user always sees the **moon day** (1–30) in their own **local timezone**.
 
 ---
 
