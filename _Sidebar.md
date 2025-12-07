@@ -1,25 +1,17 @@
-# Gordon’s Sun Clock and Light Calendar
+# Navigation
 
-### **Overview**
 - [[Home]]
-- [[Purpose]]
+- [[Gordon’s Sun Clock and Light Calendar]]
 
----
-
-### **Light Calendar**
+## Light Calendar
 - [[Light Calendar]]
 - [[Four Light Seasons]]
-- [[The Twelve Light Months]]
-  - [[Month Names (English / German)]]
-  - [[Month Lengths]]
+- [[Light Months]]
 - [[Lunar Structure]]
 - [[Adoption Levels]]
 - [[Gregorian Comparison]]
 - [[Astronomical Foundations]]
 - [[Year Start and Leap Logic]]
 
----
-
-### **Sun Clock**
+## Sun Clock
 - [[Sun Clock]]
-
