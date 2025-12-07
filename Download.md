@@ -23,7 +23,7 @@ I hope you enjoy this clock and that it helps you reconnect with your local sola
    Available under the name *Gordon's Sun Clock*
 
 3. <a href="https://github.com/gaxmann/suhr/releases/download/v2.xxx/zunclock.apk" target="_blank">Download APK</a>  
-   Version: **V2.64.11185** &nbsp;/&nbsp; 2025-11-18 13:55 h &nbsp;/&nbsp; 139 MiB
+   Version: **V2** &nbsp;/&nbsp; 139 MiB
 
 4. <i>
    <a href="https://github.com/gaxmann/suhr/blob/master/WHATSNEW.md" target="_blank">Changelog</a>  
