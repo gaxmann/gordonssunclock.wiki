@@ -22,10 +22,10 @@ Optional:
 ---
 
 ## Level 2 — Light Months  
-Keep the Gregorian year start (Jan 1), but replace the irregular Gregorian months with:
+Keep the Gregorian year start (Jan 1), but replace the irregular or random Gregorian months with:
 
 - **New February, New March, …, New January**  
-- Balanced month lengths (29–31 days)  
+- Balanced month lengths (29–31 days) and starts  
 - Integrated Moon Counter
 
 **Purpose:** A clearer, symmetrical month structure while remaining fully compatible with Gregorian yearly numbering.
@@ -35,8 +35,8 @@ Keep the Gregorian year start (Jan 1), but replace the irregular Gregorian month
 ## Level 3 — Full Light Calendar  
 Adopt the complete structure:
 
-- New month system  
 - Four Light Seasons  
+- New month system  
 - Moon Counter  
 - **Year begins on 1. New February** (astronomical mid-point between Winter Solstice and March Equinox)
 
