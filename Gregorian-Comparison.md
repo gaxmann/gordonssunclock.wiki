@@ -53,7 +53,7 @@ In the Light Calendar, the four solar events always fall on **day 16 or 17** of 
 | September Equinox | **16/17 New October** |
 | Winter Solstice | **16/17 New January** |
 
-This regularity has no equivalent in the Gregorian calendar.
+The Gregorian calendar is also quite stable regarding these dates.
 
 ---
 
@@ -73,7 +73,7 @@ This regularity has no equivalent in the Gregorian calendar.
 
 Typical difference between the two date systems:
 
-- At Light Year start: **Light ≈ Gregorian − 2–3 days**  
+- At Light Year start: **Light ≈ Gregorian − 2–3 days** between February and New February
 - Around mid-year: **offset grows to ~5–6 days**  
 - Toward the next New Year: **offset returns to ~2–3 days**
 
