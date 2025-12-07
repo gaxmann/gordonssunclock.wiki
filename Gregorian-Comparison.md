@@ -10,7 +10,7 @@ Below is an accurate, concise comparison.
 | System | Length |
 |--------|--------|
 | **Gregorian** | 365.2425 days (average) |
-| **Light Calendar** | **365.242189 days** (average) |
+| **Light Calendar** | **365.2421897 days** (average) |
 
 Difference: **0.0003 days ≈ 26 seconds per year** — negligible. The Light Calendar remains fully stable relative to the seasons.
 
