@@ -1,108 +1,39 @@
-# The Sun Clock – Natural Time
+# Gordon's Sun Clock – Natural Time
 
-Gordon’s Sun Clock is a single-hand clock with a dial that changes daily.  
-It aligns time with the movements of the Sun, Moon, planets, and stars,  
-providing a direct visual connection to natural celestial rhythms.
+A single-hand clock with a daily-changing dial – aligned with the rhythms of celestial bodies and nature (shows solar position and starry sky)
 
----
+## Why Sun Clock?
 
-## Why the Sun Clock?
+I was dissatisfied with standard time, recurring daylight saving changes, and the fact that noon is rarely at 12 o'clock. My solution: an organic dial that displays true local solar time.
 
-Standard civil time often feels disconnected from nature:
+It shows when true noon occurs and how much daylight remains – for your individual location. No artificial railway time, no time shifts, just solar time.
 
-- Daylight saving shifts distort daily rhythm  
-- True solar noon rarely occurs at 12:00  
-- Time zones override natural longitude  
-- Mechanical clocks ignore the actual sky  
+## What do you see?
 
-The Sun Clock solves this by generating a **real solar-time dial** for your location.
+The horizon divides the screen. Above it: the sky with sun, moon, planets, and the ten brightest stars. Below: celestial bodies on the other side of Earth.
 
-It shows:
+The sun travels throughout the day from left (east) to right (west) along its marked path, just like in the real sky (reversed in Southern Hemisphere). The moon has its own orbit. Planets and stars show their positions.
 
-- when true solar noon occurs  
-- how much daylight remains  
-- how day length changes with the seasons  
+The sun's path functions as a clock face: hour marks indicate the time of day. At a glance, you see how long the day is, when night falls, and how this changes with the seasons.
 
-No artificial time shifts — just **natural solar time**.
+## What is Sun Clock for?
 
----
+- Reconnection to natural rhythms – not just daily, but seasonally  
+- Children intuitively understand the movements of stars and celestial bodies  
+- Wall clock: Hang it on the wall and observe the natural change of time daily  
+- Astronomy: Observe conditions for solar eclipses, full/new moons, and planetary positions  
 
-## What You See
+## Special features
 
-The horizon divides the clock display:
+- Precise calculations accurate to 0.0005 arcseconds (Skyfield)  
+- Location-dependent: Works worldwide with your coordinates  
+- Offline: No internet connection needed after initial setup (GPS time sync available)  
+- Optional second-precise Agnihotra times with countdown  
+- Temporal hours display: 12 unequal daytime hours & 4 night watches – historical time system  
+- Free, ad-free, privacy-friendly: no tracking, no data collection  
 
-### Above the horizon  
-- Sun  
-- Moon  
-- Visible planets  
-- The ten brightest stars  
-- Their real-time positions in the sky  
+## Seven years of experience
 
-The Sun moves from left (east) to right (west) along a path that matches its real, daily arc.  
-(Automatically mirrored for the southern hemisphere.)
+I've lived with this clock for seven years. It taught me to connect more with natural rhythms. The changing paths of sun and moon show me how short winter days are, how lunar phases work, etc. I recognize the angle of sunlight and see the starry sky.
 
-The Moon follows its own orbital path.  
-Planets and stars appear exactly where they actually are in the sky at that moment.
-
-### Below the horizon  
-All celestial bodies currently on the opposite side of Earth.
-
-### The Sun’s Path as a Clock Face  
-The solar arc doubles as a natural dial:
-
-- Daytime hour positions  
-- Length of the day  
-- Sunrise and sunset  
-- Twilight behaviour  
-- Seasonal variation  
-
-At a glance, the clock shows where you are in the day and how the light is changing.
-
----
-
-## What the Sun Clock Is For
-
-- Reconnecting daily and seasonal life with natural rhythms  
-- Helping children understand astronomy intuitively  
-- Hanging as a **wall clock** to watch time drift with the seasons  
-- Observing:
-  - solar eclipses (conditions & geometry)  
-  - lunar phases  
-  - planetary positions  
-  - the star field throughout the year  
-
----
-
-## Special Features
-
-- Extremely precise calculations (Skyfield; accuracy ~0.0005 arcseconds)  
-- Fully location-dependent: works anywhere on Earth  
-- Offline operation after initial setup  
-- Optional second-precise **Agnihotra times** with countdown  
-- **Temporal hours** mode:
-  - 12 unequal daylight hours  
-  - 4 night watches  
-  - historical timekeeping system  
-- Free, ad-free, private:
-  - no tracking  
-  - no data collection  
-
----
-
-## Seven Years of Experience
-
-I have lived with this clock for seven years.  
-It changed how I perceive time.
-
-Through daily observation, I learned:
-
-- the feel of seasonal light changes  
-- the true shape of the Sun’s path  
-- how short winter days really are  
-- how lunar phases evolve  
-- how stars shift with Earth’s orbit  
-- the meaning of the angle of sunlight  
-
-This project is the result of that experience —  
-and my gift to anyone wishing to reconnect with natural time.
-
+This app is my gift to the world.
