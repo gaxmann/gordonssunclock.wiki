@@ -19,7 +19,7 @@ This produces four **equal-length light quarters**.
 Light change per day (dL/dt) explains the seasons:
 - rapid increase → **Waxing Light**  
 - high plateau → **Peak Light**  
-- rapid decrease → **Fading Light**  
+- rapid decrease → **Waning Light**  
 - low plateau → **Darkness**
 
 ## Lunar Basis
