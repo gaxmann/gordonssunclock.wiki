@@ -22,8 +22,8 @@ They run from **New February** (*Neufebruar*) to **New January** (*Neujanuar*).
 Balanced natural lengths:
 
 - 29, 30, or 31 days  
-- Distribution: **29–31–31 / 31–31–31 / 31–31–30 / 29–30–30/31**  
+- Distribution: **29–31–31 | 31–31–31 | 31–31–30 | 29–30–30/31**  
 - Leap adjustment only affects **New January**.
 
 ## Purpose
-Months follow **light-symmetry**, not historical accidents of the Roman calendar.
+Months follow **light-symmetry**, not historical accidents of the Roman calendar. The four astronomical fix points are on the 16th or 17th of a month.
