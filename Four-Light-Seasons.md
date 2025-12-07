@@ -8,7 +8,7 @@ The Light Calendar divides the year into four equal-length seasons, each centere
 **Early February → Early May**  
 Light increases rapidly; days grow visibly longer.
 
-### **Peak Light** (*Licht*)  
+### **Light** (*Licht*)  
 **Early May → Early August**  
 Longest days; maximum annual solar energy.
 
