@@ -12,7 +12,7 @@ Keep the Gregorian Calendar fully unchanged, but add natural **Light Seasons**:
 - **Waning Light:** ca. 7 Aug – 6 Nov  
 - **Darkness:** ca. 7 Nov – 3 Feb  
 
-These dates may vary by **±1 day** depending on the exact astronomical solstice/equinox positions of the year.
+These dates may not be 100% exact, because the astronomical solstice and equinox positions shift slightly each year. However, they are a very good approximation — the real dates vary only by **±1 day** depending on the precise astronomical timing.
 
 Optional:  
 - **Moon Counter** (M1–M13, sometimes M0), independent of month structure.
