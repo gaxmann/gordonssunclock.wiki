@@ -12,7 +12,8 @@ Below is an accurate, concise comparison.
 | **Gregorian** | 365.2425 days (average) |
 | **Light Calendar** | **365.2421897 days** (average) |
 
-Difference: **0.0003 days ≈ 26 seconds per year** — negligible. The Light Calendar remains fully stable relative to the seasons.
+Difference: 0.000310 days ≈ 26–27 seconds per year.
+This means that the Gregorian calendar drifts by one full day every ~3 300 years relative to the actual solar year (the real motion of the Sun). The Light Calendar, by contrast, uses the true astronomical year length (currently ≈365.2421897 days) and therefore remains aligned with the seasons.
 
 ---
 
