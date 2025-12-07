@@ -12,3 +12,15 @@ Each lunar cycle belongs to the year in which its **full moon** occurs.
 - Users see the moon day in their **own timezone**.
 
 ## Example Notation
+´Μ11·19(16/30)´
+
+Meaning:
+- **Μ11** → 11th moon of the year  
+- **19** → today's moon day  
+- **16** → full moon occurred on the 16th day of this cycle  
+- **30** → cycle length (29 or 30 days)
+
+## Purpose
+Provides lunar orientation without a separate lunar calendar.
+
+
