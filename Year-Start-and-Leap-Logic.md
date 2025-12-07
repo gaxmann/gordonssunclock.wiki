@@ -6,8 +6,7 @@ The Light Calendar year begins at the **midpoint** between:
 - previous **Winter Solstice**  
 - and the upcoming **March Equinox**
 
-This midpoint is floored to **midnight UTC**, defining  
-**1. New February** (*1. Neufebruar*) as the first day of the solar year.
+This midpoint is floored to **midnight UTC**, defining **1. New February** (*1. Neufebruar*) as the first day of the solar year.
 
 ## Leap Logic
 A year is a light-leap year when:
