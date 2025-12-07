@@ -12,7 +12,7 @@ Light increases rapidly; days grow visibly longer.
 **Early May → Early August**  
 Longest days; maximum annual solar energy.
 
-### **Fading Light** (*Schwinden*)  
+### **Waning Light** (*Schwinden*)  
 **Early August → Early November**  
 Day length decreases rapidly; transition toward darker months.
 
