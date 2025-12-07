@@ -6,6 +6,7 @@
 - [[Sun Clock]]
 - [[The Dial]]
 - [[Instructions]]
+- [[Temporal Hours]]
 - [[Download]]
 
 ## Light Calendar
