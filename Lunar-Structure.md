@@ -24,11 +24,11 @@ To avoid gaps at the Light Year boundary, neighbouring cycles are still shown:
 
 - **M0**  
   - Represents the **last moon of the previous Light Year**, whose cycle still extends into the first days of the new year.
-  - Its full moon lies **before** the Solar New Year (before 1 New February), but its tail is still visible in the new year, so it is displayed as **M0.x**.
+  - Its full moon lies **before** the Solar New Year (before 1 New February), but its tail is still visible in the new year, so it is displayed as **M0·x**.
 
 - **M14 (very rare)**  
   - In some years, a first moon of the *next* Light Year can already start in the last days of the current year.  
-  - In that case, the implementation may display it as **M14.x** as a forward spill-over.
+  - In that case, the implementation may display it as **M14·x** as a forward spill-over.
   - Conceptually, you can still think in terms of **M0–M13**; M14 is just a rare edge case.
 
 In practice, this ensures that **every date** shows a moon index (even on the first and last days of the year), and no cycle is visually “cut off”.
