@@ -1,14 +1,10 @@
 # Download
 
-**Gordon's Sun Clock** is free, ad-free, and collects no data.  
-It is my gift to the world – an invitation to reconnect with natural rhythms.
+**Gordon's Sun Clock** is free, ad-free, and collects no data. It is my gift to the world – an invitation to reconnect with natural rhythms.
 
-I was unhappy with conventional timekeeping: recurring clock changes, the fact that true noon rarely matches 12:00, and the general disconnect between clocks and nature.  
-So I created a clock aligned with nature – an organic dial that shifts with the seasons and shows the real motion of sun, moon, and stars.
+I was unhappy with conventional timekeeping: recurring clock changes, the fact that true noon rarely matches 12:00, and the general disconnect between clocks and nature. So I created a clock aligned with nature – an organic dial that shifts with the seasons and shows the real motion of sun, moon, and stars.
 
-I have lived with this clock for seven years.  
-It taught me to understand celestial movements, recognise the angle of sunlight, and truly feel how short winter days are.  
-Children also love it – the star movement becomes intuitive and visible.
+I have lived with this clock for seven years. It taught me to understand celestial movements, recognise the angle of sunlight, and truly feel how short winter days are. Children also love it – the star movement becomes intuitive and visible.
 
 I hope you enjoy this clock and that it helps you reconnect with your local solar time.
 
