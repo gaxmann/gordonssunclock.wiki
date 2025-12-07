@@ -1,20 +1,91 @@
 # Comparison with Gregorian Calendar
 
-## Similarities
-- Similar total year length (≈365.24 days, 365.242189 days)  
-- Year numbers can remain identical (optional)
+The Light Calendar stays close to the Gregorian year while correcting its natural inconsistencies.  
+Below is an accurate, concise comparison.
 
-## Differences
-- Light year begins at **1. New February**, not Jan 1  
-- Months are balanced (29–31), not irregular (28–31)  
-- The astronomical fix points are on the 17th or 16th of a month
-- Seasons match actual **light behaviour**  
-- Moon cycles integrated numerically (M1–M13)
+---
 
-## Offset
-For most dates:
-- Light Calendar ≈ Gregorian – **2–3 days**  
-This offset is small enough for easy adaptation.
+## 1. Year Length
 
-## Purpose
-Improve coherence without disrupting fundamental chronology.
+| System | Length |
+|--------|--------|
+| **Gregorian** | 365.2425 days (average) |
+| **Light Calendar** | **365.242189 days** (average) |
+
+Difference: **0.0003 days ≈ 26 seconds per year** — negligible. The Light Calendar remains fully stable relative to the seasons.
+
+---
+
+## 2. Start of the Year
+
+| System | Year begins |
+|--------|-------------|
+| **Gregorian** | 1 January (historical convention) |
+| **Light Calendar** | **1 New February** = midpoint between Winter Solstice and March Equinox (floored to midnight UTC) |
+
+The Light Calendar uses the natural turning point of increasing daylight.
+
+---
+
+## 3. Month Structure
+
+### Gregorian
+- Irregular lengths (28–31 days)  
+- No astronomical meaning
+
+### Light Calendar
+- 12 Light Months (New February → New January)  
+- Harmonised lengths: **29–31 days**  
+- Leap adjustment in **New January**
+
+---
+
+## 4. Astronomical Fixpoints
+
+In the Light Calendar, the four solar events always fall on **day 16 or 17** of their corresponding Light Months. This is a direct consequence of defining the Light Year to begin at the exact midpoint between Winter Solstice and the March Equinox.
+
+| Solar Event | Light Month Date |
+|-------------|------------------|
+| March Equinox | **16/17 New April** |
+| Summer Solstice | **16/17 New July** |
+| September Equinox | **16/17 New October** |
+| Winter Solstice | **16/17 New January** |
+
+This regularity has no equivalent in the Gregorian calendar.
+
+---
+
+## 5. Moon Integration
+
+### Gregorian
+- No lunar structure  
+- Requires a separate moon calendar
+
+### Light Calendar
+- Integrated lunar index **M1–M13** (+ optional **M0/14**)  
+- A lunar cycle belongs to the year where its **full moon** occurs
+
+---
+
+## 6. Date Offset Between Systems
+
+Typical difference between the two date systems:
+
+- At Light Year start: **Light ≈ Gregorian − 2–3 days**  
+- Around mid-year: **offset grows to ~5–6 days**  
+- Toward the next New Year: **offset returns to ~2–3 days**
+
+This is expected because the Light Year aligns to the *astronomical midpoint*, not fixed civil dates.
+
+---
+
+## 7. Purpose
+
+The Light Calendar improves:
+
+- coherence of seasons  
+- month structure  
+- astronomical alignment  
+- intuitive meaning in terms of daylight
+
+while staying close enough to the Gregorian system for easy adoption.
