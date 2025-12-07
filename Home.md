@@ -1,6 +1,6 @@
-# Gordon’s Sun Clock and Light Calendar
+# Gordon’s Sun Clock & Gordian Light Calendar
 
-Welcome to the official documentation of **Gordon’s Sun Clock and Light Calendar**, a natural, astronomy-based system for understanding time, seasons, and the rhythm of light.
+Welcome to the official documentation of **Gordon’s Sun Clock & Gordian Light Calendar**, a natural, astronomy-based system for understanding time, seasons, and the rhythm of light.
 
 This project introduces two complementary components:
 
