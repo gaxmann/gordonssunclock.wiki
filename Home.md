@@ -15,7 +15,7 @@ But it still shows the official time. It just visualises what happens.
 ---
 
 ## 2. The Light Calendar ☀️
-A redesigned year structure aligned with astronomical reality.  It features:
+A calendar in harmony with light, sun and moon. With a redesigned year structure aligned with astronomical reality. It features:
 
 ---
 
