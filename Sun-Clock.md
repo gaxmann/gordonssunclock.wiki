@@ -10,9 +10,7 @@ It shows when true noon occurs and how much daylight remains – for your indivi
 
 ## What do you see?
 
-The horizon divides the screen. Above it: the sky with sun, moon, planets, and the ten brightest stars. Below: celestial bodies on the other side of Earth.
-
-The sun travels throughout the day from left (east) to right (west) along its marked path, just like in the real sky (reversed in Southern Hemisphere). The moon has its own orbit. Planets and stars show their positions.
+The horizon divides the screen. Above it: the sky with sun, moon, planets, and the ten brightest stars. Below: celestial bodies on the other side of Earth. The sun travels throughout the day from left (east) to right (west) along its marked path, just like in the real sky (reversed in Southern Hemisphere). The moon has its own orbit. Planets and stars show their positions.
 
 The sun's path functions as a clock face: hour marks indicate the time of day. At a glance, you see how long the day is, when night falls, and how this changes with the seasons.
 
