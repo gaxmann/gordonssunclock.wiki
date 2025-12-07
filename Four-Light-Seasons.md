@@ -50,10 +50,10 @@ Dark plateau around the solstice with minimal change in daylight.
 
 The Light Calendar works identically on the Southern Hemisphere. Only the **assignment** of the seasons shifts by half a year:
 
-- Northern **Waxing Light** (Southern **Waning Light**)
-- Northern **Light** (Southern **Darkness**)
-- Northern **Waning Light** (Southern **Waxing Light**)
-- Northern **Darkness** (Southern **Light**)
+- Northern **Waxing Light** → Southern **Waning Light**
+- Northern **Light** → Southern **Darkness**
+- Northern **Waning Light** → Southern **Waxing Light**
+- Northern **Darkness** → Southern **Light**
 
 The season lengths (approx. 90–93 days) remain the same, because they are determined by Earth’s orbit — which is identical worldwide.
 
