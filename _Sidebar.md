@@ -1,7 +1,6 @@
 # Navigation
 
 - [[Home]]
-- [[Gordon’s Sun Clock and Light Calendar]]
 
 ## Light Calendar
 - [[Light Calendar]]
