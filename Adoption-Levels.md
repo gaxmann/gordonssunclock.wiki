@@ -15,7 +15,7 @@ Get natural annual orientation without changing dates.
 ## Level 2 — Light Months  
 Keep Gregorian year start (Jan 1), but replace months with:
 
-- **New February → New January**  
+- **New February, New March, ..., New January**  
 - New month lengths  
 - Moon Counter included
 
