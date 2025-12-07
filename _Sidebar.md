@@ -2,6 +2,12 @@
 
 - [[Home]]
 
+## Sun Clock
+- [[Sun Clock]]
+- [[The Dial]]
+- [[Instructions]]
+- [[Download]]
+
 ## Light Calendar
 - [[Light Calendar]]
 - [[Four Light Seasons]]
@@ -12,5 +18,4 @@
 - [[Astronomical Foundations]]
 - [[Year Start and Leap Logic]]
 
-## Sun Clock
-- [[Sun Clock]]
+
