@@ -1,51 +1,91 @@
 # Temporal Hours
 
-Temporal hours (unequal hours) divide the daylight period (sunrise to sunset) into twelve parts, and the night (sunset to sunrise) into twelve parts. Because the lengths of day and night change through the year, these hours are not equal. In summer daylight hours are long and night hours short; in winter the opposite is true.
+Temporal hours are unequal hours: the daylight period from sunrise to sunset is divided into twelve parts (hours), and the night is traditionally divided into four night watches (à 3 hours). Because the lengths of day and night change through the year, these divisions are not constant. Temporal hours reflect the natural rhythm of light rather than mechanical clocks.
 
-## Principle
+## Principle of Temporal Hours
 
-- Daylight: 12 temporal hours  
-- Night: 12 temporal hours  
-- Only at the equinoxes are they close to equal.
+- Daylight (sunrise → sunset): 12 temporal hours  
+- Night (sunset → sunrise): 4 night watches  
+- Only at the equinoxes are daylight hours close to modern 60-minute hours.
 
-## Historical Background
+A temporal hour represents *one twelfth of the actual daylight*, which means:
+- long hours in summer  
+- short hours in winter  
 
-In early Rome, day and night were first divided into four watches. After adopting Greek sundials, Romans divided the day into twelve daylight hours and the night into twelve night hours. These hours represented the fraction of the day, not a fixed duration.
+Night watches behave in the opposite way.
+
+## Hours Oriented Toward Completion
+
+A defining feature of ancient timekeeping is that an hour was **counted toward its completion**, not its beginning.
+
+Example:
+- The day begins with the 1st hour
+- But it was **announced only at its completion**, i.e. when the 1st hour *ended*
+
+In modern notation:
+- The sixth hour **begins at 5.1** (in Sun Clock notation)  
+- But is **proclaimed at 6.0**  
+- Meaning: “from the sixth hour onwards”
+
+This principle is used exactly the same way in **Gordon’s Sun Clock**.
+
+## Gordon’s Sun Clock Notation
+
+Gordon’s Sun Clock shows temporal time as:
+
+- **ἡ** — daylight temporal hour (0.0–11.9)  
+- **φ** — night watch, subdivided into “unequal minutes” (0φ00–3φ59)
+- **ν** — night temporal hour (0.0–11.9)
+
+Temporal time in the app is fully natural:
+- hours grow and shrink as daylight grows or shrinks  
+- the displayed value always reflects the *completion* model used in antiquity  
+- sunrise is 0.0, sunset is 12.0
+
+This restores an ancient and intuitive way of perceiving the day.
+
+## Historical Context
+
+### Roman System
+
+Before adopting Greek mathematical astronomy, Romans divided:
+- the **day into four coarse parts** (mane, ad meridiem, de meridie, suprema)  
+- the **night into four watches** (vigiliae)
+
+Only later, with Greek sundials, did Rome adopt a 12-hour daylight system. These hours were temporal, not fixed in duration.
 
 Examples:
-- hora sexta: midday  
-- hora septima: early afternoon  
-- hora nona: mid-afternoon  
+- *hora prima* — first hour after sunrise  
+- *hora sexta* — midday  
+- *hora nona* — mid-afternoon  
 
-These terms were widely used in daily life.
+These were not 60-minute units but natural fractions of the day.
 
-## Night Watches
+### Greek and Early Christian Use
 
-The night was divided into four watches:
-1. First watch  
-2. Second watch (ending at midnight)  
-3. Third watch  
-4. Fourth watch  
+Greek terminology:  
+- **ὥραι καιρικαί** — temporal hours  
+- **ὥραι ἰσομεριναί** — equal hours (rare before mechanical clocks)
 
-Early Christian practice adopted this structure into the canonical hours.
+Early Christianity adopted temporal hours for liturgical time. Because liturgical life followed natural light, unequal hours were ideal.
 
-## Transition to Equal Hours
+### Mechanical Clocks and Equal Hours
 
-Mechanical clocks in the 14th century required equal hours, and temporal hours gradually disappeared from everyday use. Equal hours eventually replaced natural hours across Europe.
+From the 14th century onward, mechanical clocks created the need for **equal hours** (60 minutes). These gradually replaced temporal hours in daily life, although monastic communities preserved them far longer.
 
-## Relevance for Gordon’s Sun Clock
+## Why Temporal Hours Matter Today
 
-Gordon’s Sun Clock can display temporal hours:
+Temporal hours give a direct sense of:
+- how much daylight remains  
+- how far the Sun has progressed along its arc  
+- how dramatically day length changes with the seasons  
 
-- 12 daylight hours  
-- 12 night hours  
-- each varying with the seasons  
-
-This reconnects timekeeping with the Sun’s actual movement rather than a fixed mechanical standard.
+This provides an intuitively natural and historically faithful sense of time.
 
 ## Sources
 
-Historical summaries based on:
+Historical background based on:
+
 - Imperium Romanum – Zeitmessung  
   https://www.imperiumromanum.com/kultur/kalender/kalender_zeitmessung_01.htm
 
