@@ -32,7 +32,8 @@ The Light Calendar uses the natural turning point of increasing daylight.
 
 ### Gregorian
 - Irregular lengths (28–31 days)  
-- Historical distortions overlap astronomical meaning (e.g., Augustus wanted his month to be at least as long as Julius Caesar’s, which is why February ended up with only 28 days. The year begins on January 1 because, in 153 BC, the Roman Senate moved the start of the consular term from March 1 to January 1 in order to install a urgently needed military consul sooner.)
+- Historical distortions overlap astronomical meaning 
+(e.g., Augustus wanted his month to be at least as long as Julius Caesar’s, which is why February ended up with only 28 days. The year begins on January 1 because, in 153 BC, the Roman Senate moved the start of the consular term from March 1 to January 1 in order to install a urgently needed military consul sooner.)
 
 ### Light Calendar
 - 12 Light Months (New February → New January)  
