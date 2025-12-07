@@ -10,7 +10,7 @@ This project introduces two complementary components:
 A single-hand clock with a dial that changes daily. It visualises solar time and the positions of celestial bodies.  
 Unlike ordinary clocks, which are based on man-made conventions (e.g. daylight saving time), it follows the natural rhythms of the Sun and the seasons.
 
-But it still shows the official time. 
+But it still shows the official time. It just visualises what happens.
 
 ---
 
