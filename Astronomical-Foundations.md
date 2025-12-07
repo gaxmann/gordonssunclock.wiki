@@ -23,8 +23,7 @@ Light change per day (dL/dt) explains the seasons:
 - low plateau → **Darkness**
 
 ## Lunar Basis
-Astronomical new moon & full moon from precise ephemerides  
-(no approximations, no religious rounding rules).
+Astronomical new moon & full moon from precise ephemerides.
 
 ## Purpose
 A clean, mathematically consistent calendar grounded in real celestial mechanics.
