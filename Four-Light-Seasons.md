@@ -1,8 +1,6 @@
 # The Four Light Seasons
 
-The Light Calendar divides the year into four equal-length seasons,  
-each centered between the astronomical solar events  
-(Winter Solstice → March Equinox → Summer Solstice → September Equinox → Winter Solstice).
+The Light Calendar divides the year into four equal-length seasons, each centered between the astronomical solar events (Winter Solstice → March Equinox → Summer Solstice → September Equinox → Winter Solstice).
 
 ## The Seasons
 
