@@ -16,7 +16,7 @@ The **Light Calendar** follows a different purpose: it is designed for **natural
 
 For a simple **web representation of the Light Calendar**, you can also use the PHP version:
 
-- **[PHP Light Calendar](https://axmann.eu/solcal.php?lg=en)**
+- **[PHP Light Calendar](https://axmann.eu/solkal.php?lg=en)**
 
 This version does **not** compute full astronomical precision (unlike the app), but provides a **good approximation** of all dates, seasons, and moon cycles — with times shown in **Central European Time (ME(S)Z)** for the European region.
 
