@@ -7,15 +7,15 @@ This project introduces two complementary components:
 
 ---
 
-## 🌞 1. The Sun Clock  
+## 1. The Sun Clock ☀️ 
 A single-hand clock with a dial that changes daily.  
 It visualises solar time and the positions of celestial bodies.  
 Unlike ordinary clocks, which are based on man-made conventions (e.g. daylight saving time),  
-it follows the natural rhythms of the Sun and the seasons ☀️
+it follows the natural rhythms of the Sun and the seasons 
 
 ---
 
-## ☀️ 2. The Light Calendar  
+## 2. The Light Calendar ☀️
 A redesigned year structure aligned with astronomical reality.  
 It features:
 
@@ -54,7 +54,7 @@ The system can be used in three independent stages:
 
 ---
 
-# 📚 Documentation Structure
+# Documentation Structure
 
 ## **Sun Clock**
 - Introduction  
@@ -76,7 +76,7 @@ The system can be used in three independent stages:
 
 ---
 
-# 🎯 Purpose of This Project
+# Purpose of This Project
 
 Gordon’s system aims to reconnect calendar and clock with:
 
@@ -93,7 +93,7 @@ The results are:
 
 ---
 
-# 🚀 Start Exploring
+# Start Exploring
 
 → **[Light Calendar](Light-Calendar)**  
 → **[Sun Clock](Sun-Clock)**  
