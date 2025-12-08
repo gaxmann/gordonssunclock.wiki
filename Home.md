@@ -23,9 +23,9 @@ A calendar in harmony with light, sun and moon. With a redesigned year structure
 Each defined by equal intervals between the year’s four astronomical solar events (Winter Solstice, March Equinox, Summer Solstice, September Equinox):
 
 - **Waxing Light** (*Wachsen*) – early February to early May  
-- **Light time** (*Licht*) – early May to early August  
+- **Light time** (*Lichtzeit*) – early May to early August  
 - **Waning Light** (*Schwinden*) – early August to early November  
-- **Dark time** (*Dunkelheit*) – early November to early February  
+- **Dark time** (*Dunkelzeit*) – early November to early February  
 
 The months align perfectly with the seasons and the year runs from **New February** (*Neufebruar*) to **New January** (*Neujanuar*), with harmonized lengths (29/30/31 days) following the astronomical balance.
 
