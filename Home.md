@@ -1,6 +1,6 @@
 # Gordon’s Sun Clock & Gordian Light Calendar
 
-Welcome to the official documentation of **Gordon’s Sun Clock & Gordian Light Calendar**, a natural, astronomy-based system for understanding time, seasons, and the rhythm of light.
+Welcome to the official documentation of **Gordon’s Sun Clock & Light Calendar**, a natural, astronomy-based system for understanding time, seasons, and the rhythm of light.
 
 This project introduces two complementary components:
 
@@ -23,9 +23,9 @@ A calendar in harmony with light, sun and moon. With a redesigned year structure
 Each defined by equal intervals between the year’s four astronomical solar events (Winter Solstice, March Equinox, Summer Solstice, September Equinox):
 
 - **Waxing Light** (*Wachsen*) – early February to early May  
-- **Light** (*Licht*) – early May to early August  
+- **Light time** (*Licht*) – early May to early August  
 - **Waning Light** (*Schwinden*) – early August to early November  
-- **Darkness** (*Dunkelheit*) – early November to early February  
+- **Dark time** (*Dunkelheit*) – early November to early February  
 
 The months align perfectly with the seasons and the year runs from **New February** (*Neufebruar*) to **New January** (*Neujanuar*), with harmonized lengths (29/30/31 days) following the astronomical balance.
 
