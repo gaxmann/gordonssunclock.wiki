@@ -15,7 +15,7 @@ Keep the Gregorian Calendar fully unchanged, but add natural **Light Seasons**:
 These dates may not be 100% exact, because the astronomical solstice and equinox positions shift slightly each year. However, they are a very good approximation — the real dates vary only by **±1 day** depending on the precise astronomical timing.
 
 Optional:  
-- **Moon Counter** (M1–M13, sometimes M0), independent of month structure.
+- **Moon Counter** (M1–M13, sometimes M0), independent of month structure (can be used with the gregorian year period or the light year period).
 
 **Purpose:** Gain natural orientation through daylight-based seasons without altering the Gregorian date system.
 
