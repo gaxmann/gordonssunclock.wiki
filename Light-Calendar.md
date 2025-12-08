@@ -1,4 +1,4 @@
-# The Gordian Light Calendar
+# The Light Calendar
 
 The Gordian **Light Calendar** is a solar calendar aligned with real astronomical events. It divides the year into four equal **Light Seasons**, twelve **Light Months**, and uses a simple, practical **Moon Counter** (M1–M13).
 
