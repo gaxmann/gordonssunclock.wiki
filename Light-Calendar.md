@@ -14,7 +14,7 @@ The **Light Calendar** follows a different purpose: it is designed for **natural
 
 ## Web Version (PHP)
 
-For a simple **web representation of the Light Calendar**, you can also use the PHP version:
+For a simple **web representation of the Light Calendar**, you can have a look at the PHP version of the Light Calendar:
 
 - **[PHP Light Calendar](https://axmann.eu/solkal.php?lg=en)**
 
