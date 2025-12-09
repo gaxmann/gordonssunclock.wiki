@@ -25,14 +25,15 @@ These variations arise naturally from Earth’s elliptical orbit: the planet mov
 To better reflect the **shape and rate of change** of daylight, each Light Season can be described using the following eight Light Phases:
 
 **Light Year:**  
-1. **Waxing Light (Gedeihen)** — **~91 days**  
-2.1 **Arrival into Light (Ankommen im Licht)** — **~16 days**  
-2.2 **Light Fullness (Lichtruhe)** — **~62 days**  
-2.3 **Departure from Light (Abschied vom Licht)** — **~16 days**  
-3. **Waning Light (Schwinden)** — **~92 days**  
-4.1 **Arrival into Darkness (Ankommen im Dunkeln)** — **~15 days**  
-4.2 **Dark Fullness (Dunkelruhe)** — **~59 days**  
-4.3 **Departure from Darkness (Abschied vom Dunkeln)** — **~15 days**
+
+​1. **Waxing Light (Gedeihen)** — **~91 days**  
+​2.1 **Arrival into Light (Ankommen im Licht)** — **~16 days**  
+​2.2 **Light Fullness (Lichtruhe)** — **~62 days**  
+​2.3 **Departure from Light (Abschied vom Licht)** — **~16 days**  
+​3. **Waning Light (Schwinden)** — **~92 days**  
+​4.1 **Arrival into Darkness (Ankommen im Dunkeln)** — **~15 days**  
+​4.2 **Dark Fullness (Dunkelruhe)** — **~59 days**  
+​4.3 **Departure from Darkness (Abschied vom Dunkeln)** — **~15 days**  
 
 _Total: 365 days_
 
