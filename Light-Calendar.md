@@ -25,6 +25,7 @@ This version does **not** compute full astronomical precision (unlike the app), 
 - [The Four Light Seasons](Four-Light-Seasons)
 - [The Twelve Light Months](Light-Months)
 - [Lunar Structure (M1–M13)](Lunar-Structure)
+- [[Moon‐Night-Notation]]
 - [Year Start & Leap Logic](Year-Start-and-Leap-Logic)
 - [Adoption Levels](Adoption-Levels)
 - [Comparison with Gregorian Calendar](Gregorian-Comparison)
