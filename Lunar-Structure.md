@@ -37,7 +37,7 @@ In practice, this ensures that **every date** shows a moon index (even on the fi
 
 ## Example Notation
 
-`Μ11·19(16/30)`
+`Μ11·19 (16/30)`
 
 Meaning:
 
