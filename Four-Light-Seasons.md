@@ -43,14 +43,14 @@ _Total: 365 days_
 
 - **Waxing Light (Gedeihen):** approx. 4 February – 5 May  
 - **Light Time (Lichtzeit):** approx. 6 May – 6 August  
-  - 2.1 Arrival into Light (Ankommen im Licht)  
-  - 2.2 Light Fullness (Lichtruhe)  
-  - 2.3 Departure from Light (Abschied vom Licht)  
+  - a. Arrival into Light (Ankommen im Licht)  
+  - b. Light Fullness (Lichtruhe)  
+  - c. Departure from Light (Abschied vom Licht)  
 - **Waning Light (Schwinden):** approx. 7 August – 6 November  
 - **Dark Time (Dunkelzeit):** approx. 7 November – 3 February  
-  - 4.1 Arrival into Darkness (Ankommen im Dunkeln)  
-  - 4.2 Dark Fullness (Dunkelruhe)  
-  - 4.3 Departure from Darkness (Abschied vom Dunkeln)
+  - a. Arrival into Darkness (Ankommen im Dunkeln)  
+  - b. Dark Fullness (Dunkelruhe)  
+  - c. Departure from Darkness (Abschied vom Dunkeln)
 
 Small ±1 day variations occur when translating astronomical boundaries into the Gregorian calendar.
 
