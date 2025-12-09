@@ -6,7 +6,7 @@ The system can be adopted gradually (Levels 1–3), from using just the seasons 
 
 ## How This Calendar Differs From Other Proposals
 
-There are many thoughtful and creative calendar reform ideas — some introduce 13 months, others use leap weeks or highly regular mathematical patterns. These systems can be elegant and useful, especially for administrative or accounting purposes. 
+There are many thoughtful and creative calendar reform ideas — some introduce thirteen months, others use leap weeks or highly regular mathematical patterns. These systems can be elegant and useful, especially for administrative or accounting purposes. 
 
 However, such systems also create cultural side effects — for example:  a birthday that always falls on the same weekday (not everyone wants a lifelong Monday birthday).
 
