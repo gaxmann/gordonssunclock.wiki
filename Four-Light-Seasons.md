@@ -28,11 +28,11 @@ To better reflect the **shape and rate of change** of daylight, each Light Seaso
 
 ​1. **Waxing Light (Gedeihen)** — **~91 days**  
 ​2.1 **Arrival into Light (Ankommen im Licht)** — **~16 days**  
-​2.2 **Light Fullness (Lichtruhe)** — **~62 days**  
+​2.2 **Light rest (Lichtruhe)** — **~62 days**  
 ​2.3 **Departure from Light (Abschied vom Licht)** — **~16 days**  
 ​3. **Waning Light (Schwinden)** — **~92 days**  
 ​4.1 **Arrival into Darkness (Ankommen im Dunkeln)** — **~15 days**  
-​4.2 **Dark Fullness (Dunkelruhe)** — **~59 days**  
+​4.2 **Dark rest (Dunkelruhe)** — **~59 days**  
 ​4.3 **Departure from Darkness (Abschied vom Dunkeln)** — **~15 days**  
 
 _Total: 365 days_
@@ -45,14 +45,14 @@ _Total: 365 days_
 
 - **Light Time (Lichtzeit):** approx. **6 May – 6 August**
   - a. **Arrival into Light (Ankommen im Licht):** 6 May – 20 May  
-  - b. **Light Fullness (Lichtruhe):** 21 May – 21 July  
+  - b. **Light rest (Lichtruhe):** 21 May – 21 July  
   - c. **Departure from Light (Abschied vom Licht):** 22 July – 6 August  
 
 - **Waning Light (Schwinden):** approx. **7 August – 6 November**
 
 - **Dark Time (Dunkelzeit):** approx. **7 November – 3 February**
   - a. **Arrival into Darkness (Ankommen im Dunkeln):** 7 November – 21 November  
-  - b. **Dark Fullness (Dunkelruhe):** 22 November – 19 January  
+  - b. **Dark rest (Dunkelruhe):** 22 November – 19 January  
   - c. **Departure from Darkness (Abschied vom Dunkeln):** 20 January – 3 February  
 
 Small ±1 day variations occur when translating astronomical boundaries into the Gregorian calendar.
@@ -67,7 +67,7 @@ Daylight increases rapidly. The annual curve rises steeply.
 ### **2.1 Arrival into Light (Ankommen im Licht)**  
 Light becomes dominant; the upward curve begins to flatten.
 
-### **2.2 Light Fullness (Lichtruhe)**  
+### **2.2 Light Rest (Lichtruhe)**  
 Around the solstice, daylight change slows. The light curve rests at its plateau.
 
 ### **2.3 Departure from Light (Abschied vom Licht)**  
@@ -79,7 +79,7 @@ Rapid decrease in daylight; the mirror of Waxing Light.
 ### **4.1 Arrival into Darkness (Ankommen im Dunkeln)**  
 The rate of daylight loss decreases; approaching the dark plateau.
 
-### **4.2 Dark Fullness (Dunkelruhe)**  
+### **4.2 Dark Rest (Dunkelruhe)**  
 The winter solstice region: minimal day-to-day light change.
 
 ### **4.3 Departure from Darkness (Abschied vom Dunkeln)**  
