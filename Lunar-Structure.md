@@ -12,9 +12,9 @@ The “normal” moons of a Light Year are numbered **M1–M13**. In addition, t
   - A lunar cycle belongs to the Light Year in which its **full moon** occurs.
 - Start of a lunar cycle:
   - The cycle starts at the **astronomical new moon**, rounded by a natural rule:
-    - New moon before **12:00 UTC** → previous night (start date = previous day)  
-    - New moon at/after **12:00 UTC** → same day
-- Cycle length is **29 or 30 days**.
+    - New moon before **12:00 UTC** → previous day/night (start date = previous day/night)  
+    - New moon at/after **12:00 UTC** → same day/night
+- Cycle length is **29 or 30 nights**.
 
 ---
 
@@ -23,15 +23,15 @@ The “normal” moons of a Light Year are numbered **M1–M13**. In addition, t
 To avoid gaps at the Light Year boundary, neighbouring cycles are still shown:
 
 - **M0**  
-  - Represents the **last moon of the previous Light Year**, whose cycle still extends into the first days of the new year.
+  - Represents the **last moon of the previous Light Year**, whose cycle still extends into the first nights of the new year.
   - Its full moon lies **before** the Solar New Year (before 1 New February), but its tail is still visible in the new year, so it is displayed as **M0·x**.
 
 - **M14 (very rare)**  
-  - In some years, a first moon of the *next* Light Year can already start in the last days of the current year.  
+  - In some years, a first moon of the *next* Light Year can already start in the last nights of the current year.  
   - In that case, the implementation may display it as **M14·x** as a forward spill-over.
   - Conceptually, you can still think in terms of **M0–M13**; M14 is just a rare edge case.
 
-In practice, this ensures that **every date** shows a moon index (even on the first and last days of the year), and no cycle is visually “cut off”.
+In practice, this ensures that **every date** shows a moon index (even on the first and last nights of the year), and no cycle is visually “cut off”.
 
 ---
 
@@ -42,9 +42,11 @@ In practice, this ensures that **every date** shows a moon index (even on the fi
 Meaning:
 
 - **Μ11** → 11th moon of the Light Year  
-- **19** → today is day 19 of this lunar cycle  
-- **16** → the full moon occurred on day 16 of this cycle  
+- **19** → tonight is night 19 of this lunar cycle  
+- **16** → the full moon occurred on night 16 of this cycle  
 - **30** → total length of this cycle (29 or 30 days)
+
+When displaying the notation of the 'moon nights' changes at 06:00:00 local time (when the night is usually over, instead of 12:00:00) for better orientation.   
 
 ---
 
