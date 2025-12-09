@@ -2,8 +2,9 @@
 
 The Light Calendar divides the year into four seasons, each centred between two astronomical solar events (Winter Solstice → March Equinox → Summer Solstice → September Equinox → Winter Solstice).
 
-These seasons reflect actual daylight behaviour rather than temperature or cultural convention.  
-Each of the four Light Seasons can also be subdivided into finer **Light Phases**, creating a more detailed picture of the annual daylight curve.
+These seasons reflect actual daylight behaviour rather than temperature or cultural convention. Each of the four Light Seasons can also be subdivided into finer **Light Phases**, creating a more detailed picture of the annual daylight curve.
+
+_Lighttime is displayed only for latitudes |φ| ≥ 18°, since the seasonal variation in daylight length is too small in near-equatorial regions to be perceptible in everyday life._
 
 ---
 
