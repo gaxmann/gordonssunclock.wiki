@@ -88,12 +88,4 @@ From this, you instantly know:
 
 ## **Why nights are used instead of days**
 
-Traditional lunar calendars count “days”, but:
-
-- New Moon rarely occurs at the start of a civil day,  
-- Full Moon may fall across two civil dates,  
-- and the Moon’s rhythm does not follow the clock.
-
-By counting **nights**, this system stays aligned with how the Moon actually behaves and how it is observed.
-
-It provides a clearer, more intuitive representation of the lunar cycle.
+Traditional lunar calendars count “days”, but lunar events are tied to the night. Counting **nights** keeps the lunar date aligned with the actual, observable behaviour of the Moon and provides a clearer, more intuitive representation of the lunar cycle.
