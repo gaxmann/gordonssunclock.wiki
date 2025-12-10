@@ -18,7 +18,7 @@ Each lunar month is assigned a sequential number within the current year:
 - **Μ2** = second moon of the year  
 - … and so forth
 
-This tells you *which* lunar month you are in within the Gregorian year. The numbering follows the civil year, but the boundaries of the moons do not correspond to Gregorian months.
+This tells you *which* lunar month you are in within the Gregorian (or Light) year. The numbering follows the civil year, but the boundaries of the moons do not correspond to Gregorian (or Light year) months.
 
 ---
 
@@ -61,7 +61,7 @@ Lunar months do **not** have a fixed length:
 - others have 30,  
 - and occasionally they vary even more.
 
-Unlike the Gregorian calendar — where the lengths of most months are always the same length — the duration of each lunar month changes from year to year. Providing **z** allows you to see immediately how long the current lunar month actually is.
+Unlike the normal calendar — where the lengths of most months are always the same length — the duration of each lunar month changes from year to year. Providing **z** allows you to see immediately how long the current lunar month actually is.
 
 ---
 
