@@ -46,7 +46,7 @@ Meaning:
 - **16** → the full moon occurred on night 16 of this cycle  
 - **30** → total length of this cycle (29 or 30 days)
 
-When displaying real-time information, the notation of “moon nights” switches at 06:00 local time (instead of 12:00) to better reflect the usual end of the night and provide clearer orientation.
+When displaying real-time information, the notation of “moon nights” switches at sunrise, alternatively at 06:00 local time (instead of the calculated 12:00) to better reflect the usual end of the night and provide clearer orientation.
 
 ---
 
