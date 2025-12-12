@@ -66,13 +66,13 @@ Small ±1 day variations occur when translating astronomical boundaries into the
 Daylight increases rapidly. The annual curve rises steeply.
 
 ### **2.1 Arrival into Light (Ankommen im Licht)**  
-Light becomes dominant; the upward curve begins to flatten.
+Light is dominant; the upward curve begins to flatten.
 
 ### **2.2 Light Rest (Lichtruhe)**  
 Around the solstice, daylight change slows. The light curve rests at its plateau.
 
 ### **2.3 Departure from Light (Abschied vom Licht)**  
-Still bright, but the first gentle decline begins.
+Still light, but the first gentle decline begins.
 
 ### **3. Waning Light (Schwinden)**  
 Rapid decrease in daylight; the mirror of Waxing Light.
