@@ -23,7 +23,7 @@ These variations arise naturally from Earth’s elliptical orbit: the planet mov
 
 ## Light Year Structure (8 Phases)
 
-To better reflect the **shape and rate of change** of daylight, each Light Season can be described using the following eight Light Phases:
+To better reflect the **shape and rate of change** of daylight, each Light year can be described using the following eight Light Phases:
 
 **Light Year:**  
 
