@@ -7,6 +7,7 @@
 - [[The Dial]]
 - [[Instructions]]
 - [[Temporal Hours]]
+- [[Four Light Seasons]]
 - [[Download]]
 
 ## Light Calendar
