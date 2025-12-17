@@ -75,7 +75,7 @@ The night, defined as the period from **sunset to sunrise**, was divided into **
   The watch around **midnight** (*media nox*).
 
 - **Quarta vigilia** (ca. 03:00–06:00)  
-  Associated with **cockcrow** (*gallicinium*), occurring at approximately **03:00**, indicating that the night was nearing its end.
+  Associated with **cockcrow** (*gallicinium*), occurring during this period, indicating that the night was nearing its end.
 
 ### Day (Dies)
 
