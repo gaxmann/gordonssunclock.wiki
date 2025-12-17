@@ -1,95 +1,64 @@
-# The Four Light Seasons
+## The Four Light Seasons
 
-The Light Calendar divides the year into four seasons, each centred between two astronomical solar events (Winter Solstice → March Equinox → Summer Solstice → September Equinox → Winter Solstice).
+The Light Calendar divides the year into **four light-based seasons**, defined by the solar events  
+(Winter Solstice → March Equinox → Summer Solstice → September Equinox → Winter Solstice).
 
-These seasons reflect actual daylight behaviour rather than temperature or cultural convention. Each of the four Light Seasons can also be subdivided into finer **Light Phases**, creating a more detailed picture of the annual daylight curve.
+Each season reflects the **behaviour of daylight** and is subdivided into **eight light phases** that describe the rate and shape of change across the year.
 
-_Lighttime is displayed only for latitudes |φ| ≥ 18°, since the seasonal variation in daylight length is too small in near-equatorial regions to be perceptible in everyday life._
-
----
-
-## Season Lengths (astronomical)
-
-Because Earth’s orbital speed varies throughout the year, the four seasons have slightly different lengths:
-
-- **Waxing Light (Gedeihen, Q1):** approx. **90.9 days**  
-- **Light Time (Lichtzeit, Q2):** approx. **93.2 days**  
-- **Waning Light (Schwinden, Q3):** approx. **91.8 days**  
-- **Dark Time (Dunkelzeit, Q4):** approx. **89.4 days**
-
-These variations arise naturally from Earth’s elliptical orbit: the planet moves faster near perihelion (January) and slower near aphelion (July).
+_Lighttime data is shown only for latitudes |φ| ≥ 18°, where seasonal daylight variation is perceptible._
 
 ---
 
-## Light Year Structure (8 Phases)
+### Waxing Light (Gedeihen) — ~91 days  
+**Approx. 4 February – 5 May**
 
-To better reflect the **shape and rate of change** of daylight, each Light year can be described using the following eight Light Phases:
-
-**Light Year:**  
-
-​1. **Waxing Light (Gedeihen)** — **~91 days**  
-​2.1 **Arrival in Light (Ankommen im Licht)** — **~16 days**  
-​2.2 **Light rest (Lichtruhe)** — **~62 days**  
-​2.3 **Departure from Light (Abschied vom Licht)** — **~16 days**  
-​3. **Waning Light (Schwinden)** — **~92 days**  
-​4.1 **Arrival in Darkness (Ankommen im Dunkeln)** — **~15 days**  
-​4.2 **Dark rest (Dunkelruhe)** — **~59 days**  
-​4.3 **Departure from Darkness (Abschied vom Dunkeln)** — **~15 days**  
-
-_Total: 365 days_
+- Rapid increase in daylight  
+- Steep upward slope of the annual light curve  
 
 ---
 
-## Season Boundaries (approximate dates)
+### Light Time (Lichtzeit) — ~93 days  
+**Approx. 6 May – 6 August**
 
-- **Waxing Light (Gedeihen):** approx. **4 February – 5 May**
+- **Arrival in Light (Ankommen im Licht):** 6 May – 20 May  
+  Transition into sustained high daylight
 
-- **Light Time (Lichtzeit):** approx. **6 May – 6 August**
-  - a. **Arrival in Light (Ankommen im Licht):** 6 May – 20 May  
-  - b. **Light rest (Lichtruhe):** 21 May – 21 July  
-  - c. **Departure from Light (Abschied vom Licht):** 22 July – 6 August  
+- **Light Rest (Lichtruhe):** 21 May – 21 July  
+  Solstice region; minimal day-to-day change, light plateau
 
-- **Waning Light (Schwinden):** approx. **7 August – 6 November**
-
-- **Dark Time (Dunkelzeit):** approx. **7 November – 3 February**
-  - a. **Arrival in Darkness (Ankommen im Dunkeln):** 7 November – 21 November  
-  - b. **Dark rest (Dunkelruhe):** 22 November – 19 January  
-  - c. **Departure from Darkness (Abschied vom Dunkeln):** 20 January – 3 February  
-
-Small ±1 day variations occur when translating astronomical boundaries into the Gregorian calendar.
+- **Departure from Light (Abschied vom Licht):** 22 July – 6 August  
+  Light still dominant; gradual onset of decline
 
 ---
 
-## Phase Descriptions
+### Waning Light (Schwinden) — ~92 days  
+**Approx. 7 August – 6 November**
 
-### **1. Waxing Light (Gedeihen)**  
-Daylight increases rapidly. The annual curve rises steeply.
-
-### **2.1 Arrival in Light (Ankommen im Licht)**  
-Light is dominant; the upward curve begins to flatten.
-
-### **2.2 Light Rest (Lichtruhe)**  
-Around the solstice, daylight change slows. The light curve rests at its plateau.
-
-### **2.3 Departure from Light (Abschied vom Licht)**  
-Still light, but the first gentle decline begins.
-
-### **3. Waning Light (Schwinden)**  
-Rapid decrease in daylight; the mirror of Waxing Light.
-
-### **4.1 Arrival in Darkness (Ankommen im Dunkeln)**  
-The rate of daylight loss decreases; approaching the dark plateau.
-
-### **4.2 Dark Rest (Dunkelruhe)**  
-The winter solstice region: minimal day-to-day light change.
-
-### **4.3 Departure from Darkness (Abschied vom Dunkeln)**  
-The first perceptible return of light; the upward cycle begins again.
+- Rapid decrease in daylight  
+- Mirror phase of Waxing Light  
 
 ---
 
-## Southern Hemisphere
+### Dark Time (Dunkelzeit) — ~89 days  
+**Approx. 7 November – 3 February**
 
-The Light Calendar applies identically in the Southern Hemisphere. Only the *assignment* of the seasons shifts by half a year, while the overall lengths remain constant.
+- **Arrival in Darkness (Ankommen im Dunkeln):** 7 November – 21 November  
+  Decline slows toward the dark minimum
+
+- **Dark Rest (Dunkelruhe):** 22 November – 19 January  
+  Solstice region; minimal daylight variation
+
+- **Departure from Darkness (Abschied vom Dunkeln):** 20 January – 3 February  
+  First perceptible return of light
 
 ---
+
+_Total length: 365 days  
+Small ±1-day variations occur when mapping astronomical boundaries to the Gregorian calendar._
+
+---
+
+### Southern Hemisphere
+
+The structure is identical in the Southern Hemisphere.  
+Only the **assignment of seasons shifts by half a year**; durations and phase relationships remain unchanged.
