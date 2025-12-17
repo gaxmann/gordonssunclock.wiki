@@ -1,6 +1,6 @@
 # The Twelve Light Months
 
-If you want you can also use the 12 months of the Light Calendar aligned with the Light Seasons. They run from **New February** (*Neufebruar*) to **New January** (*Neujanuar*).
+If you want you can use the 12 months of the Light Calendar. They are aligned with the Light Seasons and run from **New February** (*Neufebruar*) to **New January** (*Neujanuar*).
 
 ## Month Names (English / German)
 
