@@ -18,11 +18,15 @@ If you want you can use the 12 months of the Light Calendar. They are aligned wi
 12. **New January** (*Neujanu*) - 30/31 days (leap month)
 
 ## Month Lengths
-Balanced natural lengths:
 
-- 29, 30, or 31 days  
-- Distribution: **29–31–31 | 31–31–31 | 31–31–30 | 29–30–30/31**  
-- Leap adjustment only affects **New January**.
+The Light Calendar uses **balanced, variable month lengths** of 29, 30, or 31 days. These lengths are not assigned arbitrarily, but follow the internal symmetry of the light year.
+
+Across the four light seasons, the months form a repeating structural pattern  
+(29–31–31 | 31–31–31 | 31–31–30 | 29–30–30/31), ensuring that the calendar remains evenly distributed around the solar turning points. Leap adjustment is applied exclusively at the end of the year, in **New January**, leaving the internal structure of the year unchanged.
+
+---
 
 ## Purpose
-Months follow **light-symmetry**, not historical accidents of the Roman calendar. The four astronomical fix points are on the 16th or 17th of a month.
+
+Month lengths in the Light Calendar are determined by **light symmetry and astronomical anchoring**, not by historical contingencies inherited from the Roman calendar. As a direct consequence of the year definition, all four primary solar events occur consistently on the **16th or 17th day** of their respective Light Months.
+
