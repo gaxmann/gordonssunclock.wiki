@@ -17,4 +17,4 @@ What users are saying about Gordon's Sun Clock:
 
 ---
 
-*Have feedback? I'd love to hear from you! Leave a review on the [Play Store](https://play.google.com/store/apps/details?id=de.ax12.zunclock) or open an issue on [GitHub](https://github.com/gaxmann/suhr/issues).*
+Additional feedback is welcome via [Play Store](https://play.google.com/store/apps/details?id=de.ax12.zunclock) reviews or by email (see app). 
