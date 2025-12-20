@@ -1,29 +1,35 @@
 # Astronomical Foundations
 
-## Basis
-The Light Calendar is defined strictly through these solar events:
+The Light Calendar is defined exclusively by observable solar and lunar phenomena. Its structure is not derived from historical convention, numerical symmetry, or administrative convenience, but from the actual motion of the Earth–Sun–Moon system.
 
-- **Winter Solstice**
-- **March Equinox**
-- **Summer Solstice**
-- **September Equinox**
+---
 
-## Year Start
-The midpoint between:
-- solstice (min light)  
-- and equinox (equal light)
+## Solar Basis
 
-This produces four **equal-length light quarters**.
+The calendar year is anchored to the four primary solar events: the winter solstice, the March equinox, the summer solstice, and the September equinox. These events are defined astronomically and can be determined with high precision for any epoch.
+
+No additional correction points or artificial anchors are introduced.
+
+---
+
+## Definition of the Year
+
+The Light Year begins at the **midpoint between the winter solstice and the March equinox**, rounded down to midnight UTC. This point marks the transition from decreasing to increasing daylight and represents a natural inflection in the annual light curve.
+
+By defining the year in this way, the interval between successive solar events is divided into four **equal-length light quarters**. These quarters form the structural basis of the calendar’s seasonal system.
+
+---
 
 ## Light Dynamics
-Light change per day (dL/dt) explains the seasons:
-- rapid increase → **Waxing Light**  
-- high plateau → **Light**  
-- rapid decrease → **Waning Light**  
-- low plateau → **Darkness**
+
+Seasonal structure in the Light Calendar is derived from the **rate of change of daylight** over time rather than from temperature or cultural tradition.
+
+Periods of rapidly increasing daylight correspond to Waxing Light. Periods in which daylight remains near its annual maximum form Light Time. Rapid decrease defines Waning Light, while the extended minimum around the winter solstice constitutes Dark Time.
+
+This classification follows directly from the shape of the annual daylight curve and does not require arbitrary boundaries.
+
+---
 
 ## Lunar Basis
-Astronomical new moon & full moon from precise ephemerides.
 
-## Purpose
-A clean, mathematically consistent calendar grounded in real celestial mechanics.
+Lunar cycles are determined using astronomi
