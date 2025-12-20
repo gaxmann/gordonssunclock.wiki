@@ -6,7 +6,7 @@ The Light Calendar remains intentionally close to the Gregorian system. It does 
 
 ## Year Length
 
-The Gregorian calendar uses an average year length of **365.2425 days**, a value chosen for long-term civil stability. The Light Calendar instead adopts the current **mean tropical year**, approximately **365.2421897 days**, derived from the actual motion of the Sun.
+The Gregorian calendar uses an average year length of **365.2425 days**, a value chosen for long-term civil stability. The Light Calendar instead adopts the **mean tropical year**, currently **365.2421897 days**, derived from the actual motion of the Sun.
 
 The numerical difference is small (about 26–27 seconds per year), but cumulative. Over several millennia, the Gregorian calendar slowly drifts relative to the seasons, whereas the Light Calendar remains aligned by definition. In everyday practice, this distinction is negligible; conceptually, it is foundational.
 
