@@ -32,15 +32,3 @@ A simplified **web-based representation** of the Light Calendar is available as 
 
 This version does not perform full astronomical calculations as used in the app, but provides a reliable approximation of seasons, months, and moon cycles. Times are shown in **Central European Time (ME(S)Z)** and are intended primarily for conceptual orientation.
 
----
-
-## Contents
-
-- [The Four Light Seasons](Four-Light-Seasons)  
-- [The Twelve Light Months](Light-Months)  
-- [Lunar Structure (M1–M13)](Lunar-Structure)  
-- [Moon-Night Notation](Moon‐Night-Notation)  
-- [Year Start & Leap Logic](Year-Start-and-Leap-Logic)  
-- [Adoption Levels](Adoption-Levels)  
-- [Comparison with Gregorian Calendar](Gregorian-Comparison)  
-- [Astronomical Foundations](Astronomical-Foundations)  
