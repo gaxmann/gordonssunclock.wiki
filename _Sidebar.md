@@ -6,6 +6,7 @@
 - [[Sun Clock]]
 - [[The Dial]]
 - [[Instructions]]
+- [[GPS Synchronisation]]
 - [[Temporal Hours]]
 - [[Four Light Seasons]]
 - [[Download]]
