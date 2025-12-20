@@ -32,4 +32,12 @@ This classification follows directly from the shape of the annual daylight curve
 
 ## Lunar Basis
 
-Lunar cycles are determined using astronomi
+Lunar cycles are determined using astronomical new moon and full moon events derived from precise ephemerides. Lunar months are neither fixed nor approximated but follow the actual synodic cycle as observed.
+
+Each lunar cycle is assigned according to the occurrence of its full moon, ensuring continuity and consistency across year boundaries.
+
+---
+
+## Scope
+
+The Light Calendar is intended as a **mathematically consistent calendar system grounded in real celestial mechanics**. It deliberately avoids cultural overlays, symbolic reinterpretations, or secondary optimisation goals. Its structure is a direct expression of the geometry and dynamics of the Earth–Sun–Moon system.
