@@ -1,93 +1,55 @@
-# Comparison with Gregorian Calendar
+# Comparison with the Gregorian Calendar
 
-The Light Calendar stays close to the Gregorian year while correcting its natural inconsistencies.  
-Below is an accurate, concise comparison.
-
----
-
-## 1. Year Length
-
-| System | Length |
-|--------|--------|
-| **Gregorian** | 365.2425 days (average) |
-| **Light Calendar** | **365.2421897 days** (average) |
-
-Difference: 0.000310 days ≈ 26–27 seconds per year.
-This means that the Gregorian calendar drifts by one full day every ~3300 years relative to the actual solar year (the real motion of the Sun). The Light Calendar, by contrast, uses the true astronomical year length (currently ≈365.2421897 days) and therefore remains aligned with the seasons.
+The Light Calendar remains intentionally close to the Gregorian system. It does not seek to replace it wholesale, but to correct specific structural mismatches between civil timekeeping and astronomical reality. The following comparison highlights the relevant differences without proposing a rupture.
 
 ---
 
-## 2. Start of the Year
+## Year Length
 
-| System | Year begins |
-|--------|-------------|
-| **Gregorian** | 1 January (historical convention) |
-| **Light Calendar** | **1 New February** = midpoint between Winter Solstice and March Equinox (floored to midnight UTC) |
+The Gregorian calendar uses an average year length of **365.2425 days**, a value chosen for long-term civil stability. The Light Calendar instead adopts the current **mean tropical year**, approximately **365.2421897 days**, derived from the actual motion of the Sun.
 
-The Light Calendar uses the natural turning point of increasing daylight.
+The numerical difference is small (about 26–27 seconds per year), but cumulative. Over several millennia, the Gregorian calendar slowly drifts relative to the seasons, whereas the Light Calendar remains aligned by definition. In everyday practice, this distinction is negligible; conceptually, it is foundational.
 
 ---
 
-## 3. Month Structure
+## Start of the Year
 
-### Gregorian
-- Irregular lengths (28–31 days)  
-- Historical distortions overlap astronomical meaning 
-(e.g., Augustus wanted his month to be at least as long as Julius Caesar’s, which is why February ended up with only 28 days. The year begins on January 1 because, in 153 BC, the Roman Senate moved the start of the consular term from March 1 to January 1 in order to install a urgently needed military consul sooner.)
+The Gregorian year begins on **1 January**, a historically evolved convention without astronomical significance.
 
-### Light Calendar
-- 12 Light Months (New February → New January)  
-- Harmonised lengths: **29–31 days**  
-- Leap adjustment in **New January**
+The Light Year begins on **1 New February**, defined as the midpoint between the Winter Solstice and the March Equinox, rounded down to midnight UTC. This point marks the transition from decreasing to increasing daylight and serves as a natural anchor for the year.
 
 ---
 
-## 4. Astronomical Fixpoints
+## Month Structure
 
-In the Light Calendar, the four solar events always fall on **day 16 or 17** of their corresponding Light Months. This is a direct consequence of defining the Light Year to begin at the exact midpoint between Winter Solstice and the March Equinox.
+Gregorian months vary irregularly between 28 and 31 days, a result of layered historical decisions rather than astronomical structure. Their lengths and order carry little seasonal meaning.
 
-| Solar Event | Light Month Date |
-|-------------|------------------|
-| March Equinox | **16/17 New April** |
-| Summer Solstice | **16/17 New July** |
-| September Equinox | **16/17 New October** |
-| Winter Solstice | **16/17 New January** |
-
-The Gregorian calendar is also quite stable regarding these dates.
+The Light Calendar uses **twelve Light Months**, running from New February to New January. Month lengths are harmonised within a narrow range of **29 to 31 days**, with leap adjustment concentrated in New January. This preserves flexibility while maintaining seasonal coherence.
 
 ---
 
-## 5. Moon Integration
+## Astronomical Reference Points
 
-### Gregorian
-- No lunar structure  
-- Requires a separate moon calendar
+Because the Light Year begins at a fixed astronomical midpoint, the four primary solar events occur consistently near the middle of their respective Light Months. In practice, the solstices and equinoxes fall on **day 16 or 17** of those months.
 
-### Light Calendar
-- Integrated lunar index **M1–M13** (+ optional **M0/14**)  
-- A lunar cycle belongs to the year where its **full moon** occurs
+This regularity is a structural consequence of the system, not an imposed rule. The Gregorian calendar also keeps these dates relatively stable, but without internal symmetry or explicit anchoring.
 
 ---
 
-## 6. Date Offset Between Systems
+## Lunar Integration
 
-Typical difference between the two date systems:
+The Gregorian calendar contains no intrinsic lunar structure and requires external lunar calendars for orientation.
 
-- At Light Year start: **Light ≈ Gregorian − 2–3 days** between February and New February
-- Around mid-year: **offset grows to ~5–6 days**  
-- Toward the next New Year: **offset returns to ~2–3 days**
-
-This is expected because the Light Year aligns to the *astronomical midpoint*, not fixed civil dates.
+The Light Calendar integrates lunar cycles directly through a continuous lunar index (**M1–M13**, with optional boundary markers). Each lunar cycle belongs to the year in which its full moon occurs, maintaining continuity across year boundaries without introducing a separate calendar layer.
 
 ---
 
-## 7. Purpose
+## Date Offset Between Systems
 
-The Light Calendar improves:
+Because the Light Year is aligned to an astronomical midpoint rather than fixed civil dates, the two systems do not remain in constant phase. The offset typically ranges from **two to three days** near the start and end of the year, increasing to **five or six days** around mid-year. This variation is expected and reflects the differing reference principles.
 
-- coherence of seasons  
-- month structure  
-- astronomical alignment  
-- intuitive meaning in terms of daylight
+---
 
-while staying close enough to the Gregorian system for easy adoption.
+## Scope and Intent
+
+The Light Calendar improves seasonal coherence, month structure, and lunar integration while remaining close enough to the Gregorian system to allow parallel use. It is not intended as a disruptive replacement, but as a structurally clearer alternative grounded in astronomical reality.
