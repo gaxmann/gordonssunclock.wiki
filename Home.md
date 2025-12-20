@@ -24,28 +24,6 @@ Civil time remains readable, but the natural context becomes primary. Each of th
 
 ---
 
-# Documentation Structure
-
-## **Sun Clock**
-- Introduction  
-- Astronomical Basis  
-- Daily Light Phases  
-- Technical Implementation  
-- Display Modes  
-- Interpretations & Use Cases  
-
-## **Light Calendar**
-- Introduction  
-- The Four Light Seasons  
-- The Twelve Light Months  
-- Lunar Structure (M1–M13)  
-- Year Start & Leap Logic  
-- Adoption Levels (1–3)  
-- Comparison with Gregorian Calendar  
-- Mathematical & Astronomical Foundations  
-
----
-
 ## Purpose
 
 The aim is not to replace civil timekeeping, but to reconnect it with natural reality.
