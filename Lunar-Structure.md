@@ -1,37 +1,30 @@
 # Lunar Structure (M0–M14)
 
-The Light Calendar uses a simple lunar index. Each lunar cycle has a **home year**: it is the year in which its **full moon** occurs. Now, here you have to **decide whether you want your moons being indexed to the Gregorian year or the Light Year.** Both works well. 
+The Light Calendar uses a simple and continuous lunar index. Each lunar cycle is assigned a **home year**, defined as the year in which its **full moon** occurs. For this purpose, you can choose whether lunar cycles are indexed relative to the **Gregorian year** or to the **Light Year**. Both approaches are internally consistent and work equally well.
 
-The “normal” moons of a (Light/Gregorian) Year are numbered **M1–M13**. In addition, there can be an **M0** (and in rare cases an M14) to show spill-over cycles at the year boundaries.
-
----
-
-## Basic Rules
-
-- Home-year numbering: **M1–M13**
-  - A lunar cycle belongs to the (Light/Gregorian) Year in which its **full moon** occurs.
-- Start of a lunar cycle:
-  - The cycle starts at the **astronomical new moon**, rounded by a natural rule:
-    - New moon before **12:00 UTC** → previous day/night (start date = previous day/night)  
-    - New moon at/after **12:00 UTC** → same day/night
-- Cycle length is **29 or 30 nights**.
+The regular moons of a year are numbered **M1–M13**. In addition, an **M0** (and in rare cases an **M14**) may appear to represent lunar cycles that overlap the year boundaries.
 
 ---
 
-## Edge Moon: M0 (and possible M14)
+## Basic Structure
 
-To avoid gaps at the (Light/Gregorian) Year boundary, neighbouring cycles are still shown:
+A lunar cycle belongs to the year in which its **full moon** occurs. This rule determines the numbering M1–M13. The cycle itself begins at the **astronomical new moon**, with a simple rounding convention applied for calendar display.
 
-- **M0**  
-  - Represents the **last moon of the previous (Light/Gregorian) Year**, whose cycle still extends into the first nights of the new year.
-  - Its full moon lies **before** the (Solar/Gregorian) New Year (before 1 Jan/1 New February), but its tail is still visible in the new year, so it is displayed as **M0·x**.
+If the new moon occurs **before 12:00 UTC**, the cycle is assigned to the previous day and night. If it occurs **at or after 12:00 UTC**, the cycle begins on the same day and night. This rule avoids artificial splits and keeps the transition intuitive.
 
-- **M14 (very rare)**  
-  - In some years, a first moon of the *next* (Light/Gregorian) Year can already start in the last nights of the current year.  
-  - In that case, the implementation may display it as **M14·x** as a forward spill-over.
-  - Conceptually, you can still think in terms of **M0–M13**; M14 is just a rare edge case.
+Each lunar cycle spans **29 or 30 nights**, following the natural synodic rhythm.
 
-In practice, this ensures that **every date** shows a moon index (even on the first and last nights of the year), and no cycle is visually “cut off”.
+---
+
+## Edge Moons at the Year Boundary
+
+To maintain continuity at the transition between years, neighbouring lunar cycles are still shown even if their full moon lies outside the current year.
+
+**M0** represents the final lunar cycle of the previous year whose tail extends into the first nights of the new year. Its full moon occurred before the start of the current (Gregorian or Light) Year, but because part of the cycle is still visible, it is displayed as **M0·x**.
+
+In rare cases, the opposite situation occurs: the first lunar cycle of the *next* year may already begin during the final nights of the current year. In such cases, the implementation may display this cycle as **M14·x**. Conceptually, however, the system remains centred on **M1–M13**; M14 is merely a forward spill-over marker.
+
+This approach ensures that **every date** is associated with a lunar index and that no cycle is visually or conceptually cut off at the year boundary.
 
 ---
 
@@ -39,17 +32,12 @@ In practice, this ensures that **every date** shows a moon index (even on the fi
 
 `Μ11·19 (16/30)`
 
-Meaning:
+This notation indicates that the current night belongs to the **11th lunar cycle** of the year. It is **night 19** of that cycle. The **full moon** occurred on night **16**, and the total length of the cycle is **30 nights**.
 
-- **Μ11** → 11th moon of the (Light/Gregorian) Year  
-- **19** → tonight is night 19 of this lunar cycle  
-- **16** → the full moon occurred on night 16 of this cycle  
-- **30** → total length of this cycle (29 or 30 days)
-
-When displaying real-time information, the notation of “moon nights” switches at sunrise, alternatively at 06:00 local time (instead of the calculated 12:00) to better reflect the usual end of the night and provide clearer orientation.
+For real-time display, the transition between lunar nights occurs at sunrise, or alternatively at **06:00 local time** instead of the calculated 12:00 UTC threshold. This reflects the practical end of the night more intuitively and improves everyday orientation.
 
 ---
 
 ## Purpose
 
-The lunar index (M1–M13, plus edge moons M0 and rarely M14) provides full lunar orientation **without a separate lunar calendar**, while remaining astronomically precise and continuous at year boundaries.
+The lunar index (M1–M13, with edge moons M0 and occasionally M14) provides complete lunar orientation **without requiring a separate lunar calendar**. It remains astronomically precise, continuous across year boundaries, and simple enough to be used intuitively in daily life.
