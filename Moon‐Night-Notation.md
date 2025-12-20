@@ -1,91 +1,53 @@
-# **Moon-Night Notation**
+# Moon-Night Notation
 
-### **What *Μx·y (p/z)* represents**
+## What Μx·y (p/z) Represents
 
-The expression **Μx·y (p/z)** is a way of writing the *lunar date* — your position within the current lunar month.
+The expression **Μx·y (p/z)** denotes a *lunar date*, that is, your position within the current lunar cycle.
 
-While many lunar calendars speak of “days”, this is misleading. Lunar events are naturally tied to **nights**. For this reason, this system counts **moon-nights** instead of moon-days.
+Unlike many lunar calendars, this system does not speak of “days”. Lunar phenomena are naturally tied to the **night**, not to the civil day. For this reason, the Light Calendar counts **moon-nights** rather than moon-days. The notation reflects what is actually observable in the sky.
 
-Below is a detailed explanation of each part of the notation.
-
----
-
-## **Μx — the moon number of the year**
-
-Each lunar month is assigned a sequential number within the current year:
-
-- **Μ1** = first moon of the year  
-- **Μ2** = second moon of the year  
-- … and so forth
-
-This tells you *which* lunar month you are in within the Gregorian (or Light) year. The numbering follows the civil year, but the boundaries of the moons do not correspond to Gregorian (or Light year) months.
+Each component of the notation encodes a specific aspect of the current lunar cycle.
 
 ---
 
-## **·y — the night number within that moon**
+## Μx — Moon Number of the Year
 
-The number **y** after the dot indicates the **y-th night** of that lunar month.
+The prefix **Μx** identifies which lunar cycle of the year is currently active. Each lunar month is numbered sequentially within the chosen reference year, either the Gregorian year or the Light Year.
 
-It works similarly to a date in the civil calendar — but counted in **nights**, not days. Nights are used because the Moon’s observable cycle is tied to the night, and lunar “days” often do not align with the civil day.
-
-A common example: many calendars announce “Full Moon on Thursday”, yet the full moon may occur at **00:13 on Thursday**, which is astronomically still **Wednesday night**. Counting in nights avoids this contradiction and reflects what is actually observed in the sky.
-
-Examples:
-
-- **Μ3·1** → first night of the third moon  
-- **Μ3·12** → twelfth night of the third moon  
-
-This avoids the confusion found in many lunar calendars, where “days” do not match lunar events.
+The numbering indicates *which* moon it is within that year. The boundaries of lunar cycles do not align with civil months, and the numbering is therefore independent of calendar months.
 
 ---
 
-## **(p/z) — full moon and total length of the lunar month**
+## ·y — Night Within the Lunar Cycle
 
-### **p — the full-moon night**
-The first number in parentheses, **p**, marks the **night on which the full moon occurs**.
+The number **y** following the dot indicates the **y-th night** of the current lunar cycle.
 
-Example:  
-If the notation ends with *(15/29)*, then the full moon is on the **15th night** of that lunar month.
+Functionally, this serves a similar purpose to a calendar date, but it is counted in nights rather than days. This distinction avoids a common ambiguity found in lunar calendars. For example, a full moon may occur shortly after midnight, such as at 00:13. While civil calendars may label this as occurring on a given day, astronomically it still belongs to the preceding night. Counting nights preserves this alignment with observation.
 
-This lets you immediately see whether the moon is waxing, full, or waning.
+Thus, **Μ3·1** denotes the first night of the third moon, and **Μ3·12** the twelfth night of that same cycle.
 
 ---
 
-### **z — the total number of nights in that lunar month**
+## (p/z) — Full Moon and Cycle Length
 
-The second number, **z**, gives the **total number of nights** in that lunar month.
+The numbers in parentheses describe the internal structure of the lunar cycle.
 
-Lunar months do **not** have a fixed length:
+The first value, **p**, marks the **night on which the full moon occurs**. If the notation reads *(15/29)*, the full moon takes place on the fifteenth night of the cycle. This allows the waxing or waning state of the Moon to be inferred immediately.
 
-- many have 29 nights,  
-- others have 30,  
-- and occasionally they vary even more.
-
-Unlike the normal calendar — where the lengths of most months are always the same length — the duration of each lunar month changes from year to year. Providing **z** allows you to see immediately how long the current lunar month actually is.
+The second value, **z**, specifies the **total number of nights** in the lunar cycle. Lunar months do not have a fixed duration. Most contain 29 or 30 nights, but their exact length varies from cycle to cycle. Including this value makes the actual structure of the current lunar month explicit rather than assumed.
 
 ---
 
-## **Putting it all together**
+## Example
 
-Example:  
 **Μ5·12 (16/30)**
 
-This means:
+This indicates that the current night is the twelfth night of the fifth lunar cycle of the year. The full moon will occur on the sixteenth night, and the entire cycle spans thirty nights.
 
-- **Μ5** → the third moon of the year  
-- **·12** → the twelfth night of that moon  
-- **16** → the full moon will occur on the sixteenth night  
-- **30** → this moon cycle has a total of thirty nights  
-
-From this, you instantly know:
-
-- which moon it is,  
-- how far into it you are,  
-- when the full moon occurs,  
-- and how long the entire lunar month is.
+From this single expression, it is immediately clear which moon is current, how far it has progressed, when the full moon occurs, and how long the cycle will last.
 
 ---
 
-## **Why nights are used instead of days**
+## Why Nights Are Used Instead of Days
 
-Traditional lunar calendars count “days”, but lunar events are tied to the night. Counting **nights** keeps the lunar date aligned with the actual, observable behaviour of the Moon and provides a clearer, more intuitive representation of the lunar cycle.
+Lunar motion is governed by nighttime visibility. Counting nights rather than days keeps the lunar date aligned with observable reality and avoids contradictions introduced by civil-day boundaries. The result is a clearer, more natural representation of the lunar cycle that remains precise without unnecessary abstraction.
