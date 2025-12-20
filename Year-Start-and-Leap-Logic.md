@@ -20,4 +20,4 @@ Leap years therefore arise directly from the actual solar cycle. No fixed arithm
 
 ## Scope
 
-This year-start and leap logic ensures that the Light Calendar remains aligned with real solar mechanics while maintaining a simple, continuous civil structure. The result is a
+This year-start and leap logic ensures that the Light Calendar remains aligned with real solar mechanics while maintaining a simple, continuous civil structure. The result is a calendar whose year length adapts to astronomy rather than forcing astronomy to conform to convention.
