@@ -21,8 +21,7 @@ If you want you can use the 12 months of the Light Calendar. They are aligned wi
 
 The Light Calendar uses **balanced, variable month lengths** of 29, 30, or 31 days. These lengths are not assigned arbitrarily, but follow the internal symmetry of the light year.
 
-Across the four light seasons, the months form a repeating structural pattern  
-(29–31–31 | 31–31–31 | 31–31–30 | 29–30–30/31), ensuring that the calendar remains evenly distributed around the solar turning points. Leap adjustment is applied exclusively at the end of the year, in **New January**, leaving the internal structure of the year unchanged.
+Across the four light seasons, the months form a repeating structural pattern (29–31–31 | 31–31–31 | 31–31–30 | 29–30–30/31), ensuring that the calendar remains evenly distributed around the solar turning points. Leap adjustment is applied exclusively at the end of the year, in **New January**, leaving the internal structure of the year unchanged.
 
 ---
 
