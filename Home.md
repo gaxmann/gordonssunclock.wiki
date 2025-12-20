@@ -8,7 +8,7 @@ This project consists of two complementary components:
 
 A single-hand clock with a daily changing dial that visualises local solar time, daylight length, and the motion of major celestial bodies, while remaining compatible with official civil time.
 
-## **The Gordian Light Calendar**  
+## **The Light Calendar**  
 
 A calendar system aligned with solar and lunar cycles, restructuring the year according to measurable changes in light rather than inherited conventions.
 
