@@ -1,44 +1,39 @@
 # Adoption Levels
 
-The Light Calendar can be used in three independent stages.
+The Light Calendar is designed for **gradual and independent adoption**. Its components can be used separately or combined into a complete calendar system. This allows integration without forcing an abrupt break from the Gregorian calendar.
 
 ---
 
-## Level 1 — Use only the Light Seasons  
-Keep the Gregorian Calendar fully unchanged, but add natural **Light Seasons**:
+## Level 1 — Light Seasons Only
 
-- **Waxing Light:** ca. 4 Feb – 5 May  
-- **Light:** ca. 6 May – 6 Aug  
-- **Waning Light:** ca. 7 Aug – 6 Nov  
-- **Darkness:** ca. 7 Nov – 3 Feb  
+At the first level, the Gregorian calendar remains entirely unchanged. The Light Calendar is introduced solely through the addition of the four **Light Seasons**: Waxing Light, Light Time, Waning Light, and Dark Time.
 
-These dates may not be 100% exact, because the astronomical solstice and equinox positions shift slightly each year. However, they are a very good approximation — the real dates vary only by **±1 day** depending on the precise astronomical timing.
+These seasons are derived from the solstices and equinoxes and span approximately early February to early May, early May to early August, early August to early November, and early November to early February. Because the exact astronomical events shift slightly from year to year, seasonal boundaries may vary by up to one day. In practice, this variation remains within ±1 day and does not affect orientation.
 
-Optional:  
-- **Moon Counter** (M1–M13, sometimes M0), independent of month structure (can be used with the gregorian year period or the light year period).
+At this level, the **Moon Counter** (M1–M13, with occasional boundary markers) may optionally be used independently of any month or year restructuring.
 
-**Purpose:** Gain natural orientation through daylight-based seasons without altering the Gregorian date system.
+The purpose of Level 1 is to provide natural, daylight-based seasonal orientation while leaving the existing civil calendar intact.
 
 ---
 
-## Level 2 — Light Months  
-Keep the Gregorian year start (Jan 1), but replace the irregular or random Gregorian months with:
+## Level 2 — Light Months
 
-- **New February, New March, …, New January**  
-- Balanced month lengths (29–31 days) and starts  
-- Integrated Moon Counter
+At the second level, the Gregorian year numbering and year start on 1 January are retained, but the irregular Gregorian month structure is replaced by the **Light Months** running from New February to New January.
 
-**Purpose:** A clearer, symmetrical month structure while remaining fully compatible with Gregorian yearly numbering.
+Month lengths are balanced between 29 and 31 days and follow the internal symmetry of the light year. The lunar index is integrated directly, allowing continuous lunar orientation without a separate calendar layer.
+
+This level provides a clearer and more coherent month structure while remaining fully compatible with the Gregorian year framework.
 
 ---
 
-## Level 3 — Full Light Calendar  
-Adopt the complete structure:
+## Level 3 — Full Light Calendar
 
-- Four Light Seasons  
-- New month system  
-- Moon Counter  
-- **Year begins on 1. New February** (astronomical mid-point between Winter Solstice and March Equinox)
+At the third level, the complete Light Calendar is adopted. This includes the Light Seasons, the Light Months, and the integrated Moon Counter, with the **year beginning on 1 New February**.
 
-**Purpose:** A fully astronomical civil calendar with coherent yearly symmetry and natural rhythm.
+The year start is defined astronomically as the midpoint between the Winter Solstice and the March Equinox, rounded down to midnight UTC. At this level, the Light Calendar functions as a fully astronomical civil calendar with internally consistent year length, seasonal symmetry, and lunar integration.
 
+---
+
+## Scope
+
+The adoption levels are not transitional steps that must be followed in sequence. Each level is stable on its own and can be used permanently, depending on how far natural timekeeping is intended to replace conventional structures.
