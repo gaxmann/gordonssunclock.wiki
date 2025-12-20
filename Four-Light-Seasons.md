@@ -10,14 +10,14 @@ _Lighttime data is evaluated only for latitudes |φ| ≥ 18°, where seasonal va
 
 ---
 
-### Waxing Light (Gedeihen) — ~91 days  
+### Waxing Light (Gedeihen) – ~91 days  
 **Approx. 4 February – 5 May**
 
 Waxing Light begins shortly after the winter minimum. Daylight increases rapidly, and the annual light curve shows its steepest upward slope. This season marks the most dynamic phase of light growth.
 
 ---
 
-### Light Time (Lichtzeit) — ~93 days  
+### Light Time (Lichtzeit) – ~93 days  
 **Approx. 6 May – 6 August**
 
 Light Time encompasses the period of sustained maximum daylight around the summer solstice. While total daylight remains high, the *rate* of change varies across three internal phases.
@@ -36,14 +36,14 @@ Daylight remains dominant, but decline becomes perceptible as the curve turns do
 
 ---
 
-### Waning Light (Schwinden) — ~92 days  
+### Waning Light (Schwinden) – ~92 days  
 **Approx. 7 August – 6 November**
 
 Waning Light mirrors Waxing Light. Daylight decreases rapidly, and the annual light curve shows a steep downward slope. The seasonal dynamic is symmetrical, but reversed.
 
 ---
 
-### Dark Time (Dunkelzeit) — ~89 days  
+### Dark Time (Dunkelzeit) – ~89 days  
 **Approx. 7 November – 3 February**
 
 Dark Time surrounds the winter solstice and represents the period of minimal daylight. As with Light Time, it contains a central region of relative stability framed by transitional phases.
