@@ -1,115 +1,80 @@
 # Temporal Hours
 
-Temporal hours are unequal hours: the daylight period from sunrise to sunset is divided into twelve parts (hours), and the night is traditionally divided into four night watches (à 3 hours). Because the lengths of day and night change through the year, these divisions are not constant. Temporal hours reflect the natural rhythm of light rather than mechanical clocks.
+Temporal hours are **unequal hours**. The daylight period from sunrise to sunset is divided into twelve parts, while the night is traditionally divided into four night watches. Because the lengths of day and night change over the course of the year, these units are not constant. Temporal hours therefore reflect the natural rhythm of light rather than the fixed abstraction of mechanical clocks.
 
-## Principle of Temporal Hours
+Only around the equinoxes do temporal daylight hours approximate modern 60-minute hours.
 
-- Daylight (sunrise → sunset): 12 temporal hours  
-- Night (sunset → sunrise): 4 night watches  
-- Only at the equinoxes are daylight hours close to modern 60-minute hours.
+---
 
-A temporal hour represents *one twelfth of the actual daylight*, which means: long hours in summer, short hours in winter. Night watches behave in the opposite way.
+## Principle
 
-## Hours Oriented Toward Completion
+A temporal hour represents **one twelfth of the actual daylight** on a given day. In summer, when days are long, temporal hours are long; in winter, they are short. The night behaves inversely, expanding in winter and contracting in summer.
 
-A defining feature of ancient timekeeping is that an hour was **counted toward its completion**, not its beginning.
+This system directly encodes how much of the Sun’s daily path has been completed, rather than imposing a uniform grid on time.
 
-Example:
-- The day begins with the 1st hour
-- But it was **announced only at its completion**, i.e. when the 1st hour *ended*
+---
 
-In modern notation:
-- The sixth hour **begins at 5.1** (in Sun Clock notation)  
-- But is **proclaimed at 6.0**  
-- Meaning: “from the sixth hour onwards”
+## Hours Counted Toward Completion
 
-This principle is used exactly the same way in **Gordon’s Sun Clock**.
+A defining characteristic of ancient timekeeping is that hours were understood **in terms of their completion**, not their beginning.
 
-## Gordon’s Sun Clock Notation
+The first hour of the day begins at sunrise, but it is only *named* once it has fully elapsed. Thus, when the sixth hour is proclaimed, five full hours have already passed and the sixth has just been completed.
 
-Gordon’s Sun Clock shows temporal time as:
+In Gordon’s Sun Clock notation, the sixth hour begins at approximately **5.1**, but is announced at **6.0**, meaning “from the sixth hour onward”. This completion-based model is applied consistently throughout the system.
 
-- **ἡ** — daylight temporal hour (0.0–11.9)  
-- **φ** — night watch, subdivided into “unequal minutes” (0φ00–3φ59)
-- **ν** — night temporal hour (0.0–11.9)
+---
 
-Temporal time in the app is fully natural:
-- hours grow and shrink as daylight grows or shrinks  
-- the displayed value always reflects the *completion* model used in antiquity  
-- sunrise is 0.0, sunset is 12.0
+## Sun Clock Notation
 
-This restores an ancient and intuitive way of perceiving the day.
+Gordon’s Sun Clock represents temporal time using distinct symbols for day and night.
+
+Daylight temporal hours are shown as **ἡ**, counted from 0.0 to 11.9. Night is represented either as **φ**, denoting one of the four night watches subdivided into unequal minutes, or as **ν**, denoting temporal night hours in a twelve-part scheme.
+
+Temporal time in the application is fully dynamic. Hour lengths grow and shrink with the seasons, sunrise is defined as 0.0, and sunset as 12.0. The displayed value always reflects the historical completion principle.
+
+This restores an ancient and intuitive way of perceiving the progression of the day.
+
+---
 
 ## Historical Context
 
-### Roman System
+Before the adoption of Greek mathematical astronomy, Roman timekeeping divided the day into four broad parts—*mane*, *ad meridiem*, *de meridie*, and *suprema*—and the night into four watches (*vigiliae*). Only later did Rome adopt a twelve-hour division of daylight, introduced via Greek sundials. These hours were temporal and varied with the season.
 
-Before adopting Greek mathematical astronomy, Romans divided:
-- the **day into four coarse parts** (mane, ad meridiem, de meridie, suprema)  
-- the **night into four watches** (vigiliae)
+Terms such as *hora prima*, *hora sexta*, and *hora nona* referred to positions within the daylight period rather than to fixed durations. *Hora sexta* denoted midday not because it occurred at 12:00, but because six temporal hours had elapsed since sunrise.
 
-Only later, with Greek sundials, did Rome adopt a 12-hour daylight system. These hours were temporal, not fixed in duration.
+---
 
-Examples:
-- *hora prima* — first hour after sunrise  
-- *hora sexta* — midday  
-- *hora nona* — mid-afternoon  
+## Night Watches and Day Hours
 
-These were not 60-minute units but natural fractions of the day.
+In Roman usage, the night extended from sunset to sunrise and was divided into four watches. Each watch was nominally three hours long, but its actual duration depended on the length of the night. The end of the second watch coincided with midnight.
 
-## Division of Day and Night (Roman Usage)
+The daylight period from sunrise to sunset was divided into twelve temporal hours, whose lengths varied between *hora aestiva* and *hora brumalis*. In practice, daylight was often grouped into four functional sections corresponding roughly to morning, late morning, afternoon, and evening.
 
-Ancient Roman timekeeping divided **night and day according to natural light**, using unequal temporal units whose length varied with the seasons.
+---
 
-### Night (Nox)
+## Greek and Early Christian Use
 
-The night, defined as the period from **sunset to sunrise**, was divided into **four night watches** (*vigiliae*). Each watch was nominally three hours long, but its actual duration depended on the length of the night. The **end of the second watch coincided with midnight**.
+Greek sources distinguished between **ὥραι καιρικαί** (temporal hours) and **ὥραι ἰσομεριναί** (equal hours), the latter being rare before mechanical clocks. Early Christian liturgical time adopted temporal hours naturally, as prayer and daily life followed the rhythm of daylight.
 
-- **Prima vigilia** (ca. 18:00–21:00)  
-  Early night; also referred to as *prima nocte* or *lucernaris hora* (time of lighting lamps).
+---
 
-- **Secunda vigilia** (ca. 21:00–00:00)  
-  Also called *nox concubia* or *concubia nocte*; the time of the **first deep sleep**, shortly before midnight.
+## Mechanical Clocks and Equal Hours
 
-- **Tertia vigilia** (ca. 00:00–03:00)  
-  The watch around **midnight** (*media nox*).
+From the fourteenth century onward, mechanical clocks imposed the need for equal hours of fixed length. Over time, these replaced temporal hours in everyday life, although monastic communities preserved unequal hours much longer.
 
-- **Quarta vigilia** (ca. 03:00–06:00)  
-  Associated with **cockcrow** (*gallicinium*), occurring during this period, indicating that the night was nearing its end.
+Equal hours are a technological solution, not a natural one.
 
-### Day (Dies)
+---
 
-The day, from **sunrise to sunset**, was divided into **twelve temporal hours** (*horae*), whose length varied with the season (*hora aestiva*, *hora brumalis*). In practice, the daylight period was often grouped into four broader sections:
+## Why Temporal Hours Still Matter
 
-- **mane** — morning (sunrise to the end of the 3rd hour)  
-- **ante meridiem** — before midday (up to the 6th hour)  
-- **post meridiem / de meridie** — afternoon (up to the 9th hour)  
-- **vesper / suprema** — evening (until sunset)
+Temporal hours provide immediate insight into how much daylight remains, how far the Sun has progressed along its arc, and how dramatically day length changes across the seasons. They offer a way of reading time that is both historically grounded and perceptually meaningful.
 
-### Greek and Early Christian Use
-
-Greek terminology:  
-- **ὥραι καιρικαί** — temporal hours  
-- **ὥραι ἰσομεριναί** — equal hours (rare before mechanical clocks)
-
-Early Christianity adopted temporal hours for liturgical time. Because liturgical life followed natural light, unequal hours were ideal.
-
-### Mechanical Clocks and Equal Hours
-
-From the 14th century onward, mechanical clocks created the need for **equal hours** (60 minutes). These gradually replaced temporal hours in daily life, although monastic communities preserved them far longer.
-
-## Why Temporal Hours Matter Today
-
-Temporal hours give a direct sense of:
-- how much daylight remains  
-- how far the Sun has progressed along its arc  
-- how dramatically day length changes with the seasons  
-
-This provides an intuitively natural and historically faithful sense of time.
+---
 
 ## Sources
 
-Historical background based on:
+Historical background is based on the following references:
 
 - Imperium Romanum – Zeitmessung  
   https://www.imperiumromanum.com/kultur/kalender/kalender_zeitmessung_01.htm
@@ -119,4 +84,3 @@ Historical background based on:
 
 - Latein-Grammatik.at – *Tages- und Nachteinteilung*  
   https://www.latein-grammatik.at/Tageseinteilung.htm
-
