@@ -38,5 +38,7 @@ The system allows you to see:
 
 # Start Exploring
 
+For natigation see section on the right or use these links:
+
 → **[Sun Clock](Sun-Clock)**  
 → **[Light Calendar](Light-Calendar)**  
