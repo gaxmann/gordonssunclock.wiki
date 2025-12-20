@@ -9,6 +9,7 @@
 - [[GPS Synchronisation]]
 - [[Temporal Hours]]
 - [[Four Light Seasons]]
+- [[Voices on Sun Clock]]
 - [[Download]]
 
 ## Light Calendar
