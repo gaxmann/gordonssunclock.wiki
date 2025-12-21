@@ -4,11 +4,11 @@ Welcome to the official documentation of **Gordon’s Sun Clock & Light Calendar
 
 This project consists of two complementary components:
 
-## **Gordon’s Sun Clock**  
+## 1. **Gordon’s Sun Clock**  
 
 A single-hand clock with a daily changing dial that visualises local solar time, daylight length, and the motion of major celestial bodies, while remaining compatible with official civil time.
 
-## **The Light Calendar**  
+## 2. **The Light Calendar**  
 
 A calendar system aligned with solar and lunar cycles, restructuring the year according to measurable changes in light rather than arbitrary month beginnings.
 
@@ -40,5 +40,5 @@ The system allows you to see:
 
 For navigation, see the navigation section on the right or use the following links:
 
-→ **[Sun Clock](Sun-Clock)**  
-→ **[Light Calendar](Light-Calendar)**  
+→ **[Sun Clock](1. Sun-Clock)**  
+→ **[Light Calendar](2. Light-Calendar)**  
