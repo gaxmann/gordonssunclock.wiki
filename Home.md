@@ -10,17 +10,17 @@ A single-hand clock with a daily changing dial that visualises local solar time,
 
 ## **The Light Calendar**  
 
-A calendar system aligned with solar and lunar cycles, restructuring the year according to measurable changes in light rather than inherited conventions.
+A calendar system aligned with solar and lunar cycles, restructuring the year according to measurable changes in light rather than arbitrary month beginnings.
 
 Both systems are designed to make astronomical reality visible and intuitively understandable without abandoning practical usability.
 
 ---
 
-Modern clocks and calendars rely on fixed units that are only loosely connected to astronomical reality. Noon rarely coincides with the Sun’s culmination, months do not correspond to seasonal light behaviour, and daylight saving introduces artificial discontinuities.
+Modern clocks and calendars rely on fixed units that are only loosely connected to astronomical reality. Noon rarely coincides with the Sun’s culmination, sunrise and sunset isn't easily accessible and months do not correspond to seasonal light behaviour. Additionally daylight saving introduces artificial discontinuities.
 
 This project follows a different principle: astronomical events define structure, and changing daylight defines rhythm.
 
-Civil time remains readable, but the natural context becomes primary. Each of the year’s 12–13 moons is numbered (M1–M13), providing lunar orientation without needing a separate lunar calendar.
+Civil time remains readable, but the natural context becomes primary. Additionally the moon nights calendar provides clear lunar orientation within the current calendar.
 
 ---
 
