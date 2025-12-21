@@ -4,11 +4,11 @@
 
 ## Sun Clock
 - [[Sun Clock]]
-- [[The Dial]]
-- [[Instructions]]
-- [[GPS Synchronisation]]
-- [[Temporal Hours]]
-- [[Four Light Seasons]]
+  - [[The Dial]]
+  - [[Instructions]]
+    - [[GPS Synchronisation]]
+    - [[Temporal Hours]]
+    - [[Four Light Seasons]]
 - [[Voices on Sun Clock]]
 - [[Download]]
 
