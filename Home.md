@@ -12,7 +12,7 @@ A single-hand clock with a daily changing dial that visualises local solar time,
 
 A calendar system aligned with solar and lunar cycles, restructuring the year according to measurable changes in light rather than arbitrary month beginnings.
 
-Both systems are designed to make astronomical reality visible and intuitively understandable without abandoning practical usability.
+Both systems are designed to make astronomical reality visible and intuitively understandable without abandoning practical usability. Parts of the Light calendar are included in Gordon's Sun Clock (the Light seasons and the Moon night calendar).
 
 ---
 
