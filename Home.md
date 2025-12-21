@@ -40,5 +40,5 @@ The system allows you to see:
 
 For navigation, see the navigation section on the right or use the following links:
 
-→ **[Sun Clock](1. Sun-Clock)**  
-→ **[Light Calendar](2. Light-Calendar)**  
+→ **[1. Sun Clock](Sun-Clock)**  
+→ **[2. Light Calendar](Light-Calendar)**  
