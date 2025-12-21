@@ -14,13 +14,13 @@
 
 ## Light Calendar
 - [[Light Calendar]]
-- [[Four Light Seasons]]
-- [[Light Months]]
-- [[Lunar Structure]]
-- [[Moon‐Night-Notation]]
+  - [[Four Light Seasons]]
+  - [[Light Months]]
+  - [[Lunar Structure]]
+  - [[Moon‐Night-Notation]]
 - [[Adoption Levels]]
-- [[Gregorian Comparison]]
-- [[Astronomical Foundations]]
-- [[Year Start and Leap Logic]]
+  - [[Gregorian Comparison]]
+  - [[Astronomical Foundations]]
+  - [[Year Start and Leap Logic]]
 
 
