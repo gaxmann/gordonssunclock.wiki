@@ -18,9 +18,9 @@ This system directly encodes how much of the Sun’s daily path has been complet
 
 A defining characteristic of ancient timekeeping is that hours were understood **in terms of their completion**, not their beginning.
 
-The first hour of the day begins at sunrise, but it is only *proclaimed* once it has fully elapsed. Thus, when the sixth hour is proclaimed, five full hours have already passed and the sixth has just been completed.
+The first hour of the day begins at sunrise, but it is only *proclaimed* once it has fully elapsed. Thus, when the sixth hour is proclaimed, six full hours have already passed.
 
-The sixth hour begins at approximately **5.1**, but is announced at **6.0**, meaning “from the sixth hour onward”. This completion-based model is applied consistently throughout the system.
+The sixth hour begins at approximately **5.1**, but is announced at **6.0**, meaning “from the sixth hour onward”.
 
 ---
 
