@@ -23,9 +23,10 @@ The **"+" symbol** next to the Agnihotra times confirms that both the location a
 ## How to enable GPS synchronisation
 
 1. Open **Settings** in Sun Clock
-2. Enable **"Auto location"**
+2. Enable **"Location/Auto-locate"**  
 3. Grant location permissions when prompted
-4. The app will now use GPS for time and location synchronisation
+4. Enable **"Modes/Agnihotra (GPS)"**
+5. The app will now use GPS for time and location synchronisation
 
 ---
 
