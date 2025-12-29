@@ -21,9 +21,8 @@ I hope you enjoy this clock and that it helps you reconnect with your local sola
 3. <a href="https://github.com/gaxmann/suhr/releases/download/v2.xxx/zunclock.apk" target="_blank">Download APK</a>  
    Version: **V2** &nbsp;/&nbsp; 139 MiB
 
-4. <i>
-   <a href="https://github.com/gaxmann/suhr/blob/master/WHATSNEW.md" target="_blank">Changelog</a> --  
-   (<a href="https://github.com/gaxmann/suhr/releases/tag/v2.xxx" target="_blank">APKs for very old devices</a>)
+4. <a href="https://github.com/gaxmann/suhr/blob/master/WHATSNEW.md" target="_blank">Changelog</a> --  
+   <i>(<a href="https://github.com/gaxmann/suhr/releases/tag/v2.xxx" target="_blank">APKs for very old devices</a>)
    </i>
 
 ---
