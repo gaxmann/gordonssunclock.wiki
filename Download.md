@@ -15,7 +15,7 @@ I hope you enjoy this clock and that it helps you reconnect with your local sola
 
 1. <a href="https://play.google.com/store/apps/details?id=de.ax12.zunclock" target="_blank"><b>Play Store</b> – Download, 78 MiB</a>
 
-2. **Aurora Store**  
+2. ***Aurora Store***  
    Available under the name *Gordon's Sun Clock*
 
 3. <a href="https://github.com/gaxmann/suhr/releases/download/v2.xxx/zunclock.apk" target="_blank">Download APK</a>  
