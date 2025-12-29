@@ -22,8 +22,8 @@ I hope you enjoy this clock and that it helps you reconnect with your local sola
    Version: **V2** &nbsp;/&nbsp; 139 MiB
 
 4. <i>
-   <a href="https://github.com/gaxmann/suhr/blob/master/WHATSNEW.md" target="_blank">Changelog</a>  
-   with APKs for <a href="https://github.com/gaxmann/suhr/releases/tag/v2.xxx" target="_blank">very old devices</a>
+   a) <a href="https://github.com/gaxmann/suhr/blob/master/WHATSNEW.md" target="_blank">Changelog</a> --  
+   b) <a href="https://github.com/gaxmann/suhr/releases/tag/v2.xxx" target="_blank">APKs for very old devices</a>
    </i>
 
 ---
