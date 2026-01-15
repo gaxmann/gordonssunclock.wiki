@@ -16,6 +16,8 @@ The prefix **Μx** identifies which lunar cycle of the year is currently active.
 
 The numbering indicates *which* moon it is within that year. The boundaries of lunar cycles do not align with civil months, and the numbering is therefore independent of calendar months.
 
+If the new moon occurs **before 12:00 UTC**, the cycle is assigned to the previous day and night. If it occurs **at or after 12:00 UTC**, the cycle begins on the same day and night. This rule avoids artificial splits and keeps the transition intuitive.
+
 ---
 
 ## ·y — Night Within the Lunar Cycle
