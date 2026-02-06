@@ -12,16 +12,16 @@ If you want you can use the 12 months of the Light Calendar. They are aligned wi
 6. **New July** (*Neujul*) - 31 days
 7. **New August** (*Neuaugus*) - 31 days
 8. **New September** (*Neusepte*) - 31 days
-9. **New October** (*Neuokto*) - 30 days
-10. **New November** (*Neunove*) - 29 days
+9. **New October** (*Neuokto*) - 31 days
+10. **New November** (*Neunove*) - 28 days
 11. **New December** (*Neudeze*) - 30 days
 12. **New January** (*Neujanu*) - 30/31 days (leap month)
 
 ## Month Lengths
 
-The Light Calendar uses **balanced, variable month lengths** of 29, 30, or 31 days. These lengths are not assigned arbitrarily, but follow the internal symmetry of the light year.
+The Light Calendar uses **balanced, variable month lengths** of 28-31 days. These lengths are not assigned arbitrarily, but follow the internal symmetry of the light year.
 
-Across the four light seasons, the months form a repeating structural pattern (29–31–31 | 31–31–31 | 31–31–30 | 29–30–30/31), ensuring that the calendar remains evenly distributed around the solar turning points. Leap adjustment is applied exclusively at the end of the year, in **New January**, leaving the internal structure of the year unchanged.
+Across the four light seasons, the months form a repeating structural pattern (29–31–31 | 31–31–31 | 31–31–31 | 28–30–30/31), ensuring that the calendar remains evenly distributed around the solar turning points. Leap adjustment is applied exclusively at the end of the year, in **New January**, leaving the internal structure of the year unchanged.
 
 ---
 
