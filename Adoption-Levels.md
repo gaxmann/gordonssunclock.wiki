@@ -20,7 +20,7 @@ The purpose of Level 1 is to provide natural, daylight-based seasonal orientatio
 
 At the second level, the Gregorian year start on 1 January is retained, but the Gregorian month structure is replaced by the **Light Months** running from New February to New January.
 
-Month lengths are balanced between 29 and 31 days and follow the internal symmetry of the light year. The lunar index is integrated directly, allowing continuous lunar orientation without a separate calendar layer.
+Month lengths are balanced between 28 and 32 days and follow the internal symmetry of the light year. The lunar index is integrated directly, allowing continuous lunar orientation without a separate calendar layer.
 
 This level provides a clearer and more coherent month structure while remaining fully compatible with the Gregorian year framework.
 
