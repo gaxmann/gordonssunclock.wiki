@@ -4,7 +4,7 @@ The Light Calendar uses a simple and continuous lunar index. Each lunar cycle is
 
 The regular moons of a year are numbered **M1–M13**. In addition, an **M0** (and in rare cases an **M14**) may appear to represent lunar cycles that overlap the year boundaries.
 
-The lunar index is not a lunar calendar. It is a notation layer within the Light Calendar: lunar cycles are observed and numbered relative to the Light Year, but the calendar's structure, rhythm, and meaning remain entirely solar. The full moon serves as an anchor point, as the theme is light – consistent with the Light Calendar's central theme of light as an experiential and measurable phenomenon.
+The lunar index is not a lunar calendar. It is a notation layer within the Light Calendar: lunar cycles are observed and numbered relative to the Light Year, but the calendar's structure, rhythm, and meaning remain entirely solar. The full moon serves as the anchor point, because it represents the light maximum of the lunar cycle – consistent with the Light Calendar's central theme of light as an experiential and measurable phenomenon.
 
 ---
 
