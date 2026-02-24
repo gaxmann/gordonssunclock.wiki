@@ -10,7 +10,7 @@ At the first level, the Gregorian calendar remains entirely unchanged. The Light
 
 These seasons are derived from the solstices and equinoxes and span approximately early February to early May, early May to early August, early August to early November, and early November to early February. Because the exact astronomical events shift slightly from year to year. In practice, this variation remains within ±1 day and does not affect orientation.
 
-At this level, the **Moon Counter** (M1–M13) may optionally be used independent of month structure (can be used with the gregorian year period or the light year period).
+At this level, the **Moon Counter** (M1–M13) may optionally be used independent of month structure (could also be used with the gregorian year period, but the light year period is preferred).
 
 The purpose of Level 1 is to provide natural, daylight-based seasonal orientation while leaving the existing civil calendar intact.
 
