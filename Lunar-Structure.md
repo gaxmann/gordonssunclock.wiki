@@ -10,11 +10,9 @@ The lunar index is not a lunar calendar. It is a notation layer within the Light
 
 ## Basic Structure
 
-A lunar cycle belongs to the year in which its **full moon** occurs (analogous to ISO 8601 calendar week). This rule determines the numbering M1–M13. The cycle itself begins at the **astronomical new moon**, with a simple rounding convention applied for calendar display.
+Each lunar cycle begins at the **astronomical new moon** (with the 12:00 UTC rounding rule for calendar display, see below). For year assignment and numbering (M1–M13), however, a cycle is assigned to the year in which its full moon occurs – analogous to ISO 8601 calendar weeks, where the week belongs to the year containing its midpoint. The full moon serves as this midpoint, it is the **light maximum** of the lunar cycle, consistent with the Light Calendar's light-based framing.
 
-If the new moon occurs **before 12:00 UTC**, the cycle is assigned to the previous day and night. If it occurs **at or after 12:00 UTC**, the cycle begins on the same day and night. This rule avoids artificial splits and keeps the transition intuitive.
-
-Each lunar cycle spans **29 or 30 nights**, following the natural synodic rhythm.
+If the new moon occurs before 12:00 UTC, the cycle is assigned to the previous day and night. If it occurs at or after 12:00 UTC, the cycle begins on the same day and night. Each lunar cycle spans **29 or 30 nights,** following the natural synodic rhythm.
 
 ---
 
