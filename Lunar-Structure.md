@@ -8,7 +8,7 @@ The regular moons of a year are numbered **M1–M13**. In addition, an **M0** (a
 
 ## Basic Structure
 
-A lunar cycle belongs to the year in which its **full moon** occurs. This rule determines the numbering M1–M13. The cycle itself begins at the **astronomical new moon**, with a simple rounding convention applied for calendar display.
+A lunar cycle belongs to the year in which its **full moon** occurs (analogous to ISO 8601 calendar week). This rule determines the numbering M1–M13. The cycle itself begins at the **astronomical new moon**, with a simple rounding convention applied for calendar display.
 
 If the new moon occurs **before 12:00 UTC**, the cycle is assigned to the previous day and night. If it occurs **at or after 12:00 UTC**, the cycle begins on the same day and night. This rule avoids artificial splits and keeps the transition intuitive.
 
