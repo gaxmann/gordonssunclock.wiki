@@ -10,17 +10,19 @@ The moon calendar counts nights instead of days and follows the actual lunar cyc
 
 Temporal hours divide daylight and night into twelve equal parts each. Because the length of day and night changes throughout the year, the length of these hours changes as well.
 
-This was a common way of measuring time before mechanical clocks standardized the hour. 
+This was a common way of measuring time before mechanical clocks standardized the hour. See also: 
+
+- [[Temporal Hours]]
 
 ## Why do temporal hours appear as “6.2ἡ ≈ ¼7”?
 
-Temporal hours in Sun Clock are counted from **0.0 to 11.9**. Historically, hours were usually announced **after they had begun**. If people said “we meet at the sixth hour”, the meeting actually took place **at the beginning of that hour**, not after it had finished.
+In Sun Clock, temporal hours are shown on a 0.0–11.9 scale. The value is a running counter where the integer marks the most recently completed (announced) temporal hour, and the decimal part shows progress towards the next announcement in tenths.
 
-To avoid this ambiguity, Sun Clock counts the temporal hour internally from 0.0 upward. The sixth hour therefore **begins shortly after 5.9 and is announced at 6.0**.
+Historically, hour numbers were commonly announced (called out publicly) only once the hour had completed. With this logic, “the sixth hour” refers to the moment the counter reaches 6.0. In Sun Clock this means: the sixth temporal hour begins at 5.1 and is announced at 6.0. After that, values 6.1–6.9 describe the approach towards 7.0.
 
-For orientation, the display also shows an approximate familiar expression. For example: 6.2ἡ ≈ ¼7 . This means: a quarter after the beginning of the sixth temporal hour. A similar counting logic still exists in some German dialects (and in Russian): “half three” means 14:30, “quarter three” means 14:15, and “three quarters three” means 14:45. These expressions describe the **approach toward the completion of the next hour** rather than the hour just passed.
+The additional hint (≈ ¼7, ½7, ¾7) is an orientation aid that uses “towards the next hour” wording. It names the upcoming hour (here: 7) and expresses how far you are on the way to it. This is the same counting logic still used in German dialects (and in Russian): “half three” means 14:30, “quarter three” means 14:15, and “three quarters three” means 14:45 — all referencing the approach towards completion of the next hour (“three”).
 
-See also: [[Temporal Hours]]
+So “6.2ἡ ≈ ¼7” means: you are a short way past 6.0 and roughly a quarter of the way from 6.0 to 7.0 (rounded to the nearest familiar fraction).
 
 ## Why is the app so large?
 
