@@ -41,7 +41,7 @@ Because of this, the app does not depend on external servers or internet access 
 
 ## Can I use Sun Clock to observe the real sky?
 
-Yes. If you face south (on the northern hemisphere) and hold the device in front of you, the sky on the dial corresponds to the real sky.
+Absolutely. If you face south (on the northern hemisphere) and hold the device in front of you, the sky on the dial corresponds to the real sky.
 
 Objects that appear higher on the screen are higher above the horizon. Objects on the left are to the left of you, and objects on the right are to the right of you.
 
