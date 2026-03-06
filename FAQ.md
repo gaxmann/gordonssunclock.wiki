@@ -2,20 +2,15 @@
 
 Sun Clock divides the year into eight phases of increasing and decreasing daylight. These “light seasons” are calculated astronomically and shift slightly from year to year.
 
-The moon calendar counts nights instead of days and follows the actual lunar cycle.
-
-For details see:
+The moon calendar counts nights instead of days and follows the actual lunar cycle. For details see:
 - [[Four Light Seasons]]
-- [[Light Months]]
 - [[Lunar Structure]]
 
 ## What are temporal hours?
 
 Temporal hours divide daylight and night into twelve equal parts each. Because the length of day and night changes throughout the year, the length of these hours changes as well.
 
-This was a common way of measuring time before mechanical clocks standardized the hour.
-
-See also:
+This was a common way of measuring time before mechanical clocks standardized the hour. See also:
 - [[Temporal Hours]]
 
 ## Why is the app so large?
