@@ -12,6 +12,9 @@
 - [[Voices on Sun Clock]]
 - [[Download]]
 
+## FAQ
+- [[FAQ]]
+
 ## Light Calendar
 - [[Light Calendar]]
   - [[Four Light Seasons]]
