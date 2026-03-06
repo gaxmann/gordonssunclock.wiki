@@ -8,6 +8,10 @@ This project consists of two complementary components:
 
 A single-hand clock with a daily changing dial that visualises local solar time, daylight length, and the motion of major celestial bodies, while remaining compatible with official civil time.
 
+## 1b. **FAQ - Sun Clock**  
+
+Frequent questions I get.
+
 ## 2. **The Light Calendar**  
 
 A calendar system aligned with solar and lunar cycles, restructuring the year according to measurable changes in light rather than arbitrary month beginnings.
@@ -41,4 +45,6 @@ The system allows you to see:
 For navigation, see section on the right/below or use the following links:
 
 → **[1. Sun Clock](Sun-Clock)**  
+→ **[1b. FAQ Sun Clock](FAQ)**  
 → **[2. Light Calendar](Light-Calendar)**  
+
