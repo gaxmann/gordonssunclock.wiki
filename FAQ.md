@@ -16,13 +16,13 @@ This was a common way of measuring time before mechanical clocks standardized th
 
 ## Why do temporal hours appear as “6.2ἡ ≈ ¼7”?
 
-In Sun Clock, temporal hours are shown on a 0.0–11.9 scale. The value is a running counter where the integer marks the most recently completed (announced) temporal hour, and the decimal part shows progress towards the next announcement in tenths.
+Temporal hours in Sun Clock are counted from **0.0 to 11.9**. The full number shows the most recently completed (announced) hour, and the decimal part shows the progress toward the next one.
 
-Historically, hour numbers were commonly announced (called out publicly) only once the hour had completed. With this logic, “the sixth hour” refers to the moment the counter reaches 6.0. In Sun Clock this means: the sixth temporal hour begins at 5.1 and is announced at 6.0. After that, values 6.1–6.9 describe the approach towards 7.0.
+Historically, hours were announced only after completion. Thus “the sixth hour” corresponds to **6.0**, while **6.1–6.9** describe the approach toward **7.0**.
 
-The additional hint (≈ ¼7, ½7, ¾7) is an orientation aid that uses “towards the next hour” wording. It names the upcoming hour (here: 7) and expresses how far you are on the way to it. This is the same counting logic still used in German dialects (and in Russian): “half three” means 14:30, “quarter three” means 14:15, and “three quarters three” means 14:45 — all referencing the approach towards completion of the next hour (“three”).
+The notation (≈ ¼7, ½7, ¾7) expresses this progress: it names the **next hour** and indicates how far the current hour has advanced. This is the same counting logic still used in German dialects (and e.g. in Russian): “half three” means 14:30, “quarter three” means 14:15, and “three quarters three” means 14:45 — all referencing the approach towards completion of the next hour (“three”).
 
-So “6.2ἡ ≈ ¼7” means: you are a short way past 6.0 and roughly a quarter of the way from 6.0 to 7.0 (rounded to the nearest familiar fraction).
+So **6.2ἡ ≈ ¼7** means you are shortly after **6.0**, about a quarter of the way from **6** to **7**.
 
 ## Why is the app so large?
 
