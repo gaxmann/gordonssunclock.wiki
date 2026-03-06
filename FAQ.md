@@ -10,8 +10,7 @@ The moon calendar counts nights instead of days and follows the actual lunar cyc
 
 Temporal hours divide daylight and night into twelve equal parts each. Because the length of day and night changes throughout the year, the length of these hours changes as well.
 
-This was a common way of measuring time before mechanical clocks standardized the hour. See also:
-- [[Temporal Hours]]
+This was a common way of measuring time before mechanical clocks standardized the hour. 
 
 ## Why do temporal hours appear as “6.2ἡ ≈ ¼7”?
 
