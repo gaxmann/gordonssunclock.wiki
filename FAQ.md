@@ -13,6 +13,16 @@ Temporal hours divide daylight and night into twelve equal parts each. Because t
 This was a common way of measuring time before mechanical clocks standardized the hour. See also:
 - [[Temporal Hours]]
 
+## Why do temporal hours appear as “6.2ἡ ≈ ¼7”?
+
+Temporal hours in Sun Clock are counted from **0.0 to 11.9**. Historically, hours were usually announced **after they had begun**. If people said “we meet at the sixth hour”, the meeting actually took place **at the beginning of that hour**, not after it had finished.
+
+To avoid this ambiguity, Sun Clock counts the temporal hour internally from 0.0 upward. The sixth hour therefore **begins shortly after 5.9 and is announced at 6.0**.
+
+For orientation, the display also shows an approximate familiar expression. For example: 6.2ἡ ≈ ¼7 . This means: a quarter after the beginning of the sixth temporal hour. A similar counting logic still exists in some German dialects (and in Russian): “half three” means 14:30, “quarter three” means 14:15, and “three quarters three” means 14:45. These expressions describe the **approach toward the completion of the next hour** rather than the hour just passed.
+
+See also: [[Temporal Hours]]
+
 ## Why is the app so large?
 
 Gordon’s Sun Clock is designed to work completely offline.
