@@ -32,7 +32,7 @@ Because of this, the app does not depend on external servers or internet access 
 
 Yes. If you face south (on the northern hemisphere) and hold the device in front of you, the sky on the dial corresponds to the real sky.
 
-Objects that appear higher on the screen are higher above the horizon. Objects on the left are left of you, and objects on the right are right of you.
+Objects that appear higher on the screen are higher above the horizon. Objects on the left are to the left of you, and objects on the right are to the right of you.
 
 The dial shows the sky as a cylindrical silhouette. Because a 3-D sky is mapped onto a flat screen, distances near the left and right edges appear compressed compared to reality.
 
