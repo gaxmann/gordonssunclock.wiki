@@ -4,6 +4,13 @@ Gordon’s Sun Clock works especially well as a living wall clock on an Android 
 
 Unlike a conventional wall clock, the dial is not static. It adjusts every day to your location and to the actual path of the sun. This means the clock does not only show the official time, but also where you are within the natural course of the day.
 
+<p float="left">
+  <!-- <img src="../../_gitdesign/sunclock_1.png" width="250" /> -->
+  <img src="_gitdesign/tablet.jpg" width="250" />
+  <!-- <img src="_gitdesign/screen_3b.png" width="250" /> -->
+  <!-- <img src="_gitdesign/eink.jpg" width="250" /> -->
+</p>
+
 ### Advantages
 
 - **Living daily dial**: the clock face changes with the seasons and with your location
