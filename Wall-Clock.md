@@ -6,7 +6,7 @@ Unlike a conventional wall clock, the dial is not static. It adjusts every day t
 
 <p float="left">
   <!-- <img src="../../_gitdesign/sunclock_1.png" width="250" /> -->
-  <img src="[//raw.githubusercontent.com/gaxmann/gordonssunclock/master/_gitdesign/tablet.jpg" width="250" />
+  <img src="//raw.githubusercontent.com/gaxmann/gordonssunclock/master/_gitdesign/tablet.jpg" width="250" />
   <!-- <img src="_gitdesign/screen_3b.png" width="250" /> -->
   <!-- <img src="_gitdesign/eink.jpg" width="250" /> -->
 </p>
