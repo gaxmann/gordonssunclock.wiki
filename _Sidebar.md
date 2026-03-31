@@ -4,7 +4,7 @@
 
 ## Sun Clock
 - [[Sun Clock]]
-  - [[Instructions|The Dial]]
+  - [[Instructions (the dial)|The Dial]]
   - [[Setup|Instructions]]
     - [[GPS Synchronisation]]
     - [[Temporal Hours]]
