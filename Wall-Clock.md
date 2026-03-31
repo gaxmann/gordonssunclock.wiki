@@ -40,5 +40,5 @@ There is an optional protection feature for public installations: This is releva
 
 ## Device note
 
-The app is currently available for Android only. A used Android tablet is sufficient for wall clock use, if they have at least Android 7 (as of April 2026)
+The app is currently available for Android only. A used Android tablet is sufficient for wall clock use, if they have at least Android 7 (as of 2026)
 
