@@ -25,7 +25,7 @@ Unlike a conventional wall clock, the dial is not static. It adjusts every day t
 
 Wall clock mode can be enabled in the app settings:
 
-Go to the Settings page (= page nr. 2) → under "4. Wall clock mode" click checkbox
+Go to the Settings page → under "4. Wall clock mode" click checkbox
 
 When enabled, the app switches to fullscreen and prevents the screen from turning off.
 
