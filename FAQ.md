@@ -24,6 +24,10 @@ The notation (≈ ¼7, ½7, ¾7) expresses this progress: it names the **next ho
 
 So **6.2ἡ ≈ ¼7** means you are shortly after **6.0**, about a quarter of the way from **6** to **7**.
 
+## How do I use Sun Clock as a wall clock?
+
+Sun Clock works especially well as a living wall clock on an Android tablet. See [[Wall Clock]] for setup and recommendations.
+
 ## Why is the app so large?
 
 Gordon’s Sun Clock is designed to work completely offline.
