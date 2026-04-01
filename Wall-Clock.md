@@ -25,7 +25,7 @@ Unlike a conventional wall clock, the dial is not static. It adjusts every day t
 
 Wall clock mode can be enabled in the app settings:
 
-Go to the Settings page → under "4. Wall clock mode" click checkbox
+Settings page under 4. Functions, enable "Wall clock mode"
 
 When enabled, the app switches to fullscreen and prevents the screen from turning off.
 
@@ -33,19 +33,19 @@ When enabled, the app switches to fullscreen and prevents the screen from turnin
 
 For wall use, the following setup is usually practical:
 
-- use a tablet with a stable power supply. It’s best to use a timer that switches on the tablet’s charger for about 1–3 hours in the morning and evening
-- disable alerts and sounds
-- set the correct coordinates or place name or use location services
+- set the correct coordinates/place name or use location services
+- if your device supports a battery protection mode (charging only up to 80% when permanently connected), enable it — no timer needed in that case. Otherwise, a inexpensive plug-in timer switching the charger on for about 1–3 hours in the morning and evening works well
 - set the correct screen brightness or auto brightness of your device
 - if necessary, enable eye-friendly mode permanently or at night
+- disable alerts and sounds
 
 ### Public display
 
-Wall clock mode is also suitable for semi-public or public installations, for example in waiting areas, studios, community rooms, or exhibition contexts.
+Wall clock mode is also suitable for public or shared spaces, for example in waiting areas, studios, community rooms, or exhibition contexts.
 
 There is an optional protection feature for public installations: This is relevant if the device is mounted in a place where other people can touch the screen and should not be able to open configuration pages. If you want to use it, please message me and I will give you the details.
 
 ## Device note
 
-The app is currently available for Android only. A used Android tablet is sufficient for wall clock use, if they have at least Android 7 (as of 2026)
+The app is currently available for Android only. A used Android tablet is sufficient for wall clock use, Android 7 or higher is sufficient (as of 2026).
 
