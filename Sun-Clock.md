@@ -19,16 +19,19 @@ The sun's path functions as a clock face: hour marks indicate the time of day. A
 - Reconnection to natural rhythms – not just daily, but seasonally  
 - Children intuitively understand the movements of stars and celestial bodies  
 - Wall clock: Hang it on the wall and observe the natural change of time daily  
-- Astronomy: Observe conditions for solar eclipses, full/new moons, and planetary positions  
+- Observe conditions for full/new moons, solar eclipses, and planetary positions  
 
 ## Special features
 
-- Precise calculations accurate to 0.0005 arcseconds (Skyfield)  
-- Location-dependent: Works worldwide with your coordinates  
-- Offline: No internet connection needed after initial setup (GPS time sync available)  
-- Optional second-precise Agnihotra times with countdown  
-- Temporal hours display: 12 unequal daytime hours & 4 night watches – historical time system  
-- Free, ad-free, privacy-friendly: no tracking, no data collection  
+- Precise calculations using JPL ephemerides (almanac-level accuracy)
+- Location-dependent: Works worldwide with your coordinates
+- Offline: No internet connection needed after initial setup (GPS time sync available)
+- Time travel: Explore past and future – even the sky at your birth
+- Meteor showers: The five major showers with viewing area and radiant
+- Optional second-precise Agnihotra times with countdown
+- Optional weather display with a calm, icon-based daily overview
+- Temporal hours display: 12 unequal daytime hours & 4 night watches – historical time system
+- Free, ad-free, privacy-friendly
 
 ## Seven years of experience
 
