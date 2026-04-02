@@ -14,6 +14,11 @@ What users are saying about Gordon's Sun Clock:
 - *"Thank you very much. An app as it should be. Functional, simple and ad-free", Ftoth*
 - *"Heard about this app on kivy Reddit. Love it, very simple and informative", Terry*
 - *"I live in China, and with the single time zone, it's often hard to know when the sun rises at a certain location. That's why I love this app", prana*
+- *"That is a neat clock! […] It is so simple, most people would just understand it intuitively", J.*
+- *"I finally installed it and figured out how it works — not bad at all 👍", Heinz*
+- *"That's amazing! Thanks!", Nascent, Reddit*
+- *"Wow. Very nice", raun, Reddit*
+- *"This solar clock feels like magic", Harjjot, Reddit*
 
 ---
 
