@@ -13,17 +13,16 @@ I hope you enjoy this clock and that it helps you reconnect with your local sola
 
 ## Download Options
 
-1. <a href="https://play.google.com/store/apps/details?id=de.ax12.zunclock" target="_blank"><b>Play Store</b> – Download, 78 MiB</a>
+1. <a href="https://play.google.com/store/apps/details?id=de.ax12.zunclock" target="_blank"><b>Play Store</b> – Download</a> - _automatic updates_
 
-2. ***Aurora Store***  
+2. ***Aurora Store*** - _automatic updates_  
    Available under the name *Gordon's Sun Clock*
 
-3. <a href="https://github.com/gaxmann/suhr/releases/download/v2.xxx/zunclock.apk" target="_blank">Download APK</a>  
-   Version: **V2** &nbsp;/&nbsp; 139 MiB
+3. <a href="https://github.com/gaxmann/gordonssunclock/releases/latest/" target="_blank">Download APK</a>  
+   Versions available: (a) Android 7+, (b) Android 5+ 
 
 4. <a href="https://github.com/gaxmann/suhr/blob/master/WHATSNEW.md" target="_blank">Compact WhatsNew</a>  
-   <a href="https://github.com/gaxmann/suhr/blob/master/CHANGELOG.md" target="_blank">Long Changelog</a> and <i><a href="https://github.com/gaxmann/suhr/releases/tag/v2.xxx" target="_blank">APKs for very old devices</a>
-   </i>
+   <a href="https://github.com/gaxmann/suhr/blob/master/CHANGELOG.md" target="_blank">Long Changelog</a>
 
 ---
 
