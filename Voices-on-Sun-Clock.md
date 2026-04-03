@@ -19,6 +19,11 @@ What users are saying about Gordon's Sun Clock:
 - *"That's amazing! Thanks!", Nascent, Reddit*
 - *"Wow. Very nice", raun, Reddit*
 - *"This solar clock feels like magic", Harjjot, Reddit*
+- *"Thank you for the sun clock. […] A wonderful project", Marion*
+
+---
+
+*“Sun clock, my contribution to a way of representing local solar time.” — Gordon*
 
 ---
 
