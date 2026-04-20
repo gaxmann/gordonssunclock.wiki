@@ -10,7 +10,7 @@ A single-hand clock with a daily changing dial that visualises local solar time,
 
 ## 1b. **FAQ - Sun Clock**  
 
-Frequent questions I get.
+Frequent questions I get
 
 ## 2. **The Light Calendar**  
 
