@@ -41,7 +41,7 @@ The app contains:
 - high-resolution images of the planets
 - several font sets
 
-Because of this, the app does not depend on external servers or internet access once installed and runs completely offline (except for additional functionality like local weather).
+Because of this, the app does not depend on external servers or internet access once installed and runs completely offline (except for optional, additional functionality like local weather).
 
 ## Can I use Sun Clock to observe the real sky?
 
