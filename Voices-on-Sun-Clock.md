@@ -20,6 +20,7 @@ What users are saying about Gordon's Sun Clock:
 - *"I downloaded it […] a long time ago and probably use it at least once or twice a week. I've shown other people and they downloaded it too because they thought it was cool. Keep it up!", Havea, 2026*
 - *"Nice, works perfectly", recent, Reddit, 2026*
 - *"Wow — this is a nice one — thank you so much for this wonderful app!", taral, Reddit, 2026*
+- *"I love this clock! Thanks for building it and continuing to update it", pseudo, Reddit, 2026* 
 
 ---
 
