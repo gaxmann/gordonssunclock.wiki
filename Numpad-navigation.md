@@ -19,7 +19,7 @@ Zoom mode only works on the dial page.
 | `5` | Toggle zoom mode |
 | `1`–`9` | Pan the view |
 | `+` / `-` | Zoom in / out |
-| `Enter` or `5` | Recenter and exit zoom mode |
+| `Enter` | Reset clock: exit all modes and return to centered dial |
 
 ### Time control
 
@@ -31,3 +31,4 @@ Time control mode only works on the dial page.
 | `1` / `3` | Move time backward / forward by 1 hour |
 | `4` / `6` | Move time backward / forward by 1 day |
 | `7` / `9` | Move time backward / forward by 28 days |
+| `Enter` | Reset clock: exit all modes and return to centered dial |
