@@ -10,6 +10,7 @@
     - [[Temporal Hours]]
     - [[Four Light Seasons]]
   - [[Wall Clock use|Wall Clock]]
+  - [[Numpad use|Numpad Navigation]]
 - [[Voices on Sun Clock]]
 - [[Download]]
 
