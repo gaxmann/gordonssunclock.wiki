@@ -7,8 +7,8 @@ Numpad/keypad navigation is available on Linux systems when a numeric keypad or 
 |---|---|
 | `4` / `6` | Previous / next page |
 | `8` / `2` | Scroll up / down |
-| `Enter` | Return to the dial |
 | `/` | Update the dial |
+| `Enter` | Reset clock = return to the dial |
 
 ### Zoom mode
 
@@ -19,7 +19,7 @@ Zoom mode only works on the dial page.
 | `5` | Toggle zoom mode |
 | `1`–`9` | Pan the view |
 | `+` / `-` | Zoom in / out |
-| `Enter` | Reset clock: exit all modes and return to centered dial |
+| `Enter` | Reset clock = exit all modes and return to centered dial |
 
 ### Time control
 
@@ -31,4 +31,4 @@ Time control mode only works on the dial page.
 | `1` / `3` | Move time backward / forward by 1 hour |
 | `4` / `6` | Move time backward / forward by 1 day |
 | `7` / `9` | Move time backward / forward by 28 days |
-| `Enter` | Reset clock: exit all modes and return to centered dial |
+| `Enter` | Reset clock = exit all modes and return to centered dial |
