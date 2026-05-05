@@ -1,0 +1,33 @@
+
+Numpad/keypad navigation is available on Linux systems when a numeric keypad or compatible keypad input is present. (Linux support is currently not enabled in the public release.)
+
+### General navigation
+
+| Key | Action |
+|---|---|
+| `4` / `6` | Previous / next page |
+| `8` / `2` | Scroll up / down |
+| `Enter` | Return to the dial |
+| `/` | Update the dial |
+
+### Zoom mode
+
+Zoom mode only works on the dial page.
+
+| Key | Action |
+|---|---|
+| `5` | Toggle zoom mode |
+| `1`–`9` | Pan the view |
+| `+` / `-` | Zoom in / out |
+| `Enter` or `5` | Recenter and exit zoom mode |
+
+### Time control
+
+Time control mode only works on the dial page.
+
+| Key | Action |
+|---|---|
+| `*` | Toggle time control |
+| `1` / `3` | Move time backward / forward by 1 hour |
+| `4` / `6` | Move time backward / forward by 1 day |
+| `7` / `9` | Move time backward / forward by 28 days |
