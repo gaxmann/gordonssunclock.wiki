@@ -17,7 +17,7 @@ These controls only work on the dial page.
 |---|---|
 | `5` | Toggle zoom mode (see below) |
 | `*` | Toggle time control (see below) |
-| `/` | Update the dial (only necessary when something is off) |
+| `/` | Force dial update (only necessary when something is off) |
 | `Enter` | Reset clock = exit all modes and return to the centred dial |
 
 ### Zoom mode
