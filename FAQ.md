@@ -28,6 +28,14 @@ So **6.2ἡ ≈ ¼7** means you are shortly after **6.0**, about a quarter of th
 
 Sun Clock works especially well as a living wall clock on an Android tablet. See [[Wall Clock]] for setup and recommendations.
 
+## What is the dashed area?
+
+During major meteor showers, Sun Clock marks the part of the sky where meteors are especially likely to appear. Meteors can still appear elsewhere.
+
+Red means good viewing conditions; grey means limited conditions. Below the horizon, the area is not visible from your position.
+
+The small red square with a letter marks the radiant, the point from which the meteors appear to originate. The letter identifies the shower, such as [P] Perseids or [G] Geminids.
+
 ## Why is the app so large?
 
 Gordon’s Sun Clock is designed to work completely offline.
