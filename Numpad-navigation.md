@@ -1,4 +1,4 @@
-Numpad/keypad navigation is available on Linux systems when a numeric keypad or compatible keypad input is present. **_(Linux support is currently not enabled in the public release.)_**
+Numpad/keypad navigation is available on systems when a numeric keypad or compatible keypad input is present.
 
 ### General navigation
 
