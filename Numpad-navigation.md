@@ -38,6 +38,7 @@ Time control mode only works on the dial page.
 | Key | Action |
 |---|---|
 | `*` | Toggle time control |
+| `0` / `,` | Move time backward / forward by 1 minute |
 | `1` / `3` | Move time backward / forward by 1 hour |
 | `4` / `6` | Move time backward / forward by 1 day |
 | `7` / `9` | Move time backward / forward by 28 days |
