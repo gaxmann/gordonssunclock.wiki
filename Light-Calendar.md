@@ -2,7 +2,7 @@
 
 The Gordian **Light Calendar** is a solar calendar aligned with measurable astronomical reality. It divides the year into four equal **Light Seasons** defined by the solstices and equinoxes, and integrates a simple, continuous **Moon Counter** (M1–M13).
 
-The system is designed for gradual adoption. It can be used alongside the Gregorian calendar or, at its fullest level, as a complete year structure beginning on **1. New February** (*1. Neufebruar*).
+The system is designed for gradual adoption. It can be used alongside the Gregorian calendar or, at its fullest level, as a complete year structure beginning on **New February 1st** (*1. Neufebruar*).
 
 ---
 
