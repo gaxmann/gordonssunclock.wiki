@@ -36,6 +36,14 @@ Red means good viewing conditions; grey means limited conditions. Below the hori
 
 The small red square with a letter marks the radiant, the point from which the meteors appear to originate. The letter identifies the shower, such as [P] Perseids or [G] Geminids.
 
+## Why does the Sun detach from its pointer near the horizon, and why do Sun and Moon cross so quickly?
+
+Sun Clock draws the Sun and Moon around 5 times larger than they appear in the real sky, so that rise and set remain clearly visible on the dial.
+
+The pointer marks the astronomical position of the object’s centre. Near the horizon, however, the enlarged disc is moved separately and slightly delayed. This lets its visible edge touch and cross the horizon at the correct rise or set moment, according to its depicted size, instead of sinking halfway through the horizon.
+
+The underlying astronomical calculation is not changed; only the enlarged visual disc is adjusted near the horizon.
+
 ## Why is the app so large?
 
 Gordon’s Sun Clock is designed to work completely offline.
