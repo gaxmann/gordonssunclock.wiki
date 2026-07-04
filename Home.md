@@ -1,10 +1,10 @@
 # Gordon’s Sun Clock & Gordian Light Calendar
 
-Welcome to the official documentation of **Gordon’s Sun Clock & Light Calendar**, a natural, astronomy-based system for understanding time, seasons, and the rhythm of light.
+Welcome to the official documentation of **Sun Clock & Light Calendar**, a natural, astronomy-based system for understanding time, seasons, and the rhythm of light. – The light-weight web version of this clock is called **Astronomical Clock**. It basicly does the same things, just faster and less precise and it itsn' that well suited to be used as a 24/7 wall clock as the Android version.
 
 This project consists of two complementary components:
 
-## 1. **Gordon’s Sun Clock**  
+## 1. **Gordon’s Sun Clock/Astronomical Clock**  
 
 A single-hand clock with a daily changing dial that visualises local solar time, daylight length, and the motion of major celestial bodies, while remaining compatible with official civil time.
 
