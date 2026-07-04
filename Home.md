@@ -4,7 +4,7 @@ Welcome to the official documentation of **Sun Clock & Light Calendar**, a natur
 
 This project consists of two complementary components:
 
-## 1. **Gordon’s Sun Clock/Astronomical Clock**  
+## 1. **Sun Clock/Astronomical Clock**  
 
 A single-hand clock with a daily changing dial that visualises local solar time, daylight length, and the motion of major celestial bodies, while remaining compatible with official civil time.
 
