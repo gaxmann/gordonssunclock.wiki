@@ -34,7 +34,7 @@ When enabled, the app switches to fullscreen and prevents the screen from turnin
 For wall use, the following setup is usually practical:
 
 - set the correct coordinates/place name or use location services
-- if your device supports a battery protection mode (charging only up to 80% when permanently connected), enable it — no timer needed in that case. Otherwise, a inexpensive plug-in timer switching the charger on for about 1–3 hours in the morning and evening works well
+- if your device supports a battery protection mode (charging only up to 60 or 80% when permanently connected), enable it — no timer needed in that case. Otherwise, an inexpensive plug-in timer switching the charger on for about 1–3 hours in the morning and evening works well
 - set the correct screen brightness or auto brightness of your device
 - if necessary, enable eye-friendly mode permanently or at night
 - disable alerts and sounds
@@ -43,7 +43,9 @@ For wall use, the following setup is usually practical:
 
 Wall clock mode is also suitable for public or shared spaces, for example in waiting areas, studios, community rooms, or exhibition contexts.
 
-There is an optional protection feature for public installations: This is relevant if the device is mounted in a place where other people can touch the screen and should not be able to open configuration pages. If you want to use it, please message me and I will give you the details.
+There is an optional protection feature for public installations: This is relevant if the device is mounted in a place where other people can touch the screen and should not be able to open configuration pages. You touch the middle of the screen for about 10 seconds without moving your finger; when a red border blinks twice, protection mode is enabled. Thereafter only the dial (page 0) and page 1 and page 3 is shown. – To disable protection mode repeat this procedure; a red border will blink one long blink as a confirmation. 
+
+The clock automatically resets to displaying the dial after 5 minutes of non usage (regardless of the mode chosen). 
 
 ## Device note
 
