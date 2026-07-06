@@ -64,7 +64,7 @@ The rate of daylight loss slows as the dark minimum approaches.
 **4b. Dark Rest (Dunkelruhe)**  
 *Approx. 22 November – 19 January*  
 **PH6 = 240°**  
-The central low-light region. Daylight length changes very little, forming a dark plateau.
+The central low-light region. Daylight length changes very little, forming a dark valley.
 
 **4c. Departure from Darkness (Abschied vom Dunkeln)**  
 *Approx. 20 January – 3 February*  
