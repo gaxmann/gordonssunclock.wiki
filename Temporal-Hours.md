@@ -28,7 +28,7 @@ The sixth hour begins at approximately **5.1**, but is announced at **6.0**, mea
 
 Gordon’s Sun Clock represents temporal time using distinct symbols for day and night.
 
-Daylight temporal hours are shown as **ἡ**, counted from 0.0 to 11.9. Night is represented either as **φ**, denoting one of the four night watches subdivided into unequal minutes, or as **ν**, denoting temporal night hours in a twelve-part scheme.
+Daylight temporal hours are shown as **ἡ** (ἡμέρα – hēmera), counted from 0.0 to 11.9. Night is represented either as **φ** (φυλακή – phylakē), denoting one of the four night watches subdivided into unequal minutes, or as **ν** (νύξ – nyx), denoting temporal night hours in a twelve-part scheme.
 
 Temporal time in the application is fully dynamic. Hour lengths grow and shrink with the seasons, sunrise is defined as 0.0, and sunset as 12.0. The displayed value always reflects the historical completion principle.
 
