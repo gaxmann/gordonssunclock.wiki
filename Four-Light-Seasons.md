@@ -11,7 +11,7 @@ _Lighttime data is evaluated only for latitudes |φ| ≥ 18°, where seasonal va
 
 ---
 
-### Waxing Light (Gedeihen) – ~90 days  
+### 1. Waxing Light (Gedeihen) – ~90 days  
 **Approx. 4 February – 4 May**  
 **PH0 = 315°**
 
@@ -19,7 +19,7 @@ Waxing Light begins at PH0 (≈ 315° solar longitude), shortly after the annual
 
 ---
 
-### Light Time (Lichtzeit) – ~94 days  
+### 2. Light Time (Lichtzeit) – ~94 days  
 **Approx. 5 May – 6 August**  
 **PH1 = 45°**
 
@@ -42,7 +42,7 @@ Daylight remains dominant, but decline becomes perceptible as the annual curve b
 
 ---
 
-### Waning Light (Schwinden) – ~93 days  
+### 3. Waning Light (Schwinden) – ~93 days  
 **Approx. 7 August – 7 November**  
 **PH4 = 135°**
 
@@ -50,7 +50,7 @@ Waning Light mirrors Waxing Light in reverse. Daylight decreases rapidly, and th
 
 ---
 
-### Dark Time (Dunkelzeit) – ~88 days  
+### 4. Dark Time (Dunkelzeit) – ~88 days  
 **Approx. 8 November – 3 February**  
 **PH5 = 225°**
 
