@@ -59,7 +59,7 @@ The app contains:
 
 Because of this, the app does not depend on external servers or internet access once installed and runs completely offline (except for optional, additional functionality like local weather).
 
-## I do not have an Android device
+## I do not have an Android device and do not plan to buy a used Android tablet as a wall clock.
 
 There is also a web version of Sun Clock, called [Astronomical Clock](https://astronomicalclock.eu/), which runs on all operating systems. It doesn't compute with the JPL precision, but is faster and lighter and for normal use should be sufficiently accurate.  
 
