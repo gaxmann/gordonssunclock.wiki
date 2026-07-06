@@ -6,7 +6,7 @@ The Light Calendar is designed for **gradual and independent adoption**. Its com
 
 ## Level 1 — Light Seasons Only
 
-At the first level, the Gregorian calendar remains entirely unchanged. The Light Calendar is introduced solely through the addition of the four **Light Seasons**: Waxing Light, Light Time, Waning Light, and Dark Time.
+At the first level, the Gregorian calendar remains entirely unchanged. The Light Calendar is introduced solely through the addition of the four **Light Seasons**: 1. Waxing Light, 2.a/b/c Light Time, 3. Waning Light, and 4.a/b/c Dark Time.
 
 These seasons are derived from the solstices and equinoxes and span approximately early February to early May, early May to early August, early August to early November, and early November to early February. Because the exact astronomical events shift slightly from year to year. In practice, this variation remains within ±1 day and does not affect orientation.
 
