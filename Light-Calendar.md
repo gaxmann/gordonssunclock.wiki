@@ -29,6 +29,7 @@ The Light Calendar follows a different goal. It is designed to remain **anchored
 A simplified **web-based representation** of the Light Calendar is available as a PHP application:
 
 - **[PHP Light Calendar](https://axmann.eu/solkal.php?lg=en)**
+- **[Astronomical Clock](https://astronomicalclock.eu/)** – Calendar on data page (use [i] button)
 
 This version does not perform full astronomical calculations as used in the app, but provides a reliable approximation of seasons, months, and moon cycles. Times are shown in **Central European Time (ME(S)Z)** and are intended primarily for conceptual orientation.
 
