@@ -50,7 +50,7 @@ Waning Light mirrors Waxing Light in reverse. Daylight decreases rapidly, and th
 
 ---
 
-### 4. Dark Time (Dunkelzeit) – ~88 days  
+### 4. Dark Time (Dunkelzeit) – ~88/89 days  
 **Approx. 8 November – 3 February**  
 **PH5 = 225°**
 
