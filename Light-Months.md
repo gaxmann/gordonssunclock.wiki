@@ -4,16 +4,16 @@ If you want you can use the 12 months of the Light Calendar. They are aligned wi
 
 ## Month Names (English / German)
 
-1. **New February** (*Neufebru*) - 29 days
+1. **New February** (*Neufebru*) - 29 days _(Start of Early Spring in total ~90 days)_
 2. **New March** (*Neumärz*) - 31 days
 3. **New April** (*Neuapril*) - 30 days
-4. **New May** (*Neumai*) - 32 days
+4. **New May** (*Neumai*) - 32 days _(Start of Early Summer ~94 days)_
 5. **New June** (*Neujuni*) - 31 days
 6. **New July** (*Neujul*) - 31 days
-7. **New August** (*Neuaugus*) - 31 days
+7. **New August** (*Neuaugus*) - 31 days _(Start of Early Autumn ~93 days)_
 8. **New September** (*Neusepte*) - 31 days
 9. **New October** (*Neuokto*) - 31 days
-10. **New November** (*Neunove*) - 28 days
+10. **New November** (*Neunove*) - 28 days _(Start of Early Winter ~88/89 days)_
 11. **New December** (*Neudeze*) - 30 days
 12. **New January** (*Neujanu*) - 30/31 days (leap month)
 
