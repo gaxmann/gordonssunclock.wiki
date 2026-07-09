@@ -23,6 +23,9 @@ What users are saying about Gordon's Sun Clock:
 - *"Nice, works perfectly", recent, Reddit, 2026*
 - *"Wow — this is a nice one — thank you so much for this wonderful app!", taral, Reddit, 2026*
 - *"I love this clock! Thanks for building it and continuing to update it", pseudo, Reddit, 2026* 
+- *"I enjoy your Sun Clock app/project very much", Rus, 2026*
+- *"This is genuinely one of the coolest Android projects I've seen. It feels really thoughtful", crock, Reddit, 2026*
+- *"Thank you very much for all the work that has gone into the software. I think it's a great idea to demonstrate what actually lies behind 'clock' time. [...] I'll certainly keep coming back to it from time to time", Stone, 2026*
 
 ---
 
