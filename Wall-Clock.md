@@ -43,7 +43,7 @@ For wall use, the following setup is usually practical:
 
 Wall clock mode is also suitable for public or shared spaces, for example in waiting areas, studios, community rooms, or exhibition contexts.
 
-There is an optional protection feature for public installations: This is relevant if the device is mounted in a place where other people can touch the screen and should not be able to open configuration pages. You touch the middle of the screen for about 10 seconds without moving your finger; when a red border blinks twice, protection mode is enabled. Thereafter only the dial (page 0) and page 1 and page 3 is shown. – To disable protection mode repeat this procedure; a red border will blink one long blink as a confirmation. 
+There is an optional protection feature for public installations: This is relevant if the device is mounted in a place where other people can touch the screen and should not be able to open configuration pages. How do you activate it? You touch a certain area of the screen for about 10 seconds without moving your finger; when a red border blinks twice, protection mode is enabled. Thereafter only the dial (page 0) and page 1 and page 3 is shown. – To disable protection mode repeat this procedure; a red border will blink one long blink as a confirmation. 
 
 The clock automatically resets to displaying the dial after 5 minutes of non usage (regardless of the mode chosen). 
 
