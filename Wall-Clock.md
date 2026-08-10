@@ -23,7 +23,7 @@ Unlike a conventional wall clock, the dial is not static. It adjusts every day t
 
 ## Which device to use?
 
-If you want to experience it as a wall clock – which is arguably its most enjoyable use –, a used Android tablet seems to be the best solution. If you don't have one you can buy one from $50 second hand (Android 7 is sufficient), e.g. a Huawei MediaPad M5 (Lite) 10, Samsung Galaxy Tab A7, Lenovo Tab P11 (11.5 inches), HONOR Pad 8 (12 inches), Huawei MatePad SE 11, [Samsung Tab A SM-T510/515 (32 bit)]).
+If you want to experience it as a wall clock – which is arguably its most enjoyable use –, a used Android tablet seems to be the best solution. If you don't have one you can buy one from $50 second hand (Android 7 is sufficient), e.g. a Huawei MediaPad M5 (Lite) 10, Samsung Galaxy Tab A7, Lenovo Tab P11 (11.5 inches, comes with battery protection mode, so you don't need a plug-in timer), HONOR Pad 8 (12 inches), Huawei MatePad SE 11, [Samsung Tab A SM-T510/515 (32 bit)]).
 
 ## How to enable wall clock mode
 
