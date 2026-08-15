@@ -43,7 +43,9 @@ The clock automatically returns to the dial after 5 minutes of inactivity, regar
 
 ## Which devices?
 
-If you don't have an Android device, there is also a [web version](https://astronomicalclock.eu/). For permanent use as a wall clock, however, an Android tablet is the better solution, as the app is designed for continuous operation.
+For permanent use as a wall clock, an (used) Android tablet is arguably the best solution.
 
 **A used Android tablet is perfectly sufficient – Android 7 or higher is enough (as of 2026), and suitable devices can often be found very cheaply second-hand, starting at around $50.** Examples include the Huawei MediaPad M5 (Lite) 10, Samsung Galaxy Tab A7, Lenovo Tab P11 (11.5 inches, with battery protection mode, so no plug-in timer is needed), HONOR Pad 8 (12 inches), Huawei MatePad SE 11, or Samsung Tab A SM-T510/515 (32-bit).
+
+If you don't have an Android device, there is also a [web version](https://astronomicalclock.eu/). 
 
