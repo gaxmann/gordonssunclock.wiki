@@ -22,4 +22,4 @@ Gordon's Sun Clock will then appear on your Home Screen and can be opened direct
 
 Gordon's Sun Clock will then be available from your Home Screen or app launcher.
 
-_P.S. Or you use the Android app from the Store or Github._
+_P.S. Or you use the Android app from the [Store or Github](Download)._
