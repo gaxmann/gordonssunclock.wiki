@@ -1,4 +1,4 @@
-# Gordon’s Sun Clock & Gordian Light Calendar
+# Gordon’s Sun Clock & Light Calendar
 
 Welcome to the official documentation of **Sun Clock & Light Calendar**, a natural, astronomy-based system for understanding time, seasons, and the rhythm of light. – The light-weight web version of this clock is called **Astronomical Clock**. It basicly does the same things, just faster and less precise and it itsn' that well suited to be used as a 24/7 wall clock as the Android version.
 
