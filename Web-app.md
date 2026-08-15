@@ -1,6 +1,6 @@
 # Web App
 
-If you want to start quickly and keep things simple, or if you do not have an Android device, you can use **Gordon's Sun Clock** or *Astronomical Clock*** as a web app.
+If you want to start quickly and keep things simple, or if you do not have an Android device, you can use **Gordon's Sun Clock** or **Astronomical Clock*** as a [web app](https://astronomicalclock.eu/).
 
 The web app runs directly in your browser. On Android and iPhone, you can also add it to your Home Screen, so it is available very much like a regular app.
 
