@@ -1,4 +1,5 @@
 # Wall clock
+<img src="https://github.com/gaxmann/gordonssunclock/raw/master/_gitdesign/tablet.jpg" width="250" align="right">
 
 Gordon’s Sun Clock works especially well as a living wall clock on an Android tablet. In this mode, the app stays visible continuously and shows the daily-changing solar dial as a permanent time display for your room, kitchen, hallway, studio, classroom, or public space.
 
