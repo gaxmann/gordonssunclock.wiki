@@ -21,7 +21,10 @@ I hope you enjoy this clock and that it helps you reconnect with your local sola
 3. <a href="https://github.com/gaxmann/gordonssunclock/releases/latest/" target="_blank">Download APK</a>  
    (a) Android 7+, (b) Android 5+
 
-4. <a href="https://github.com/gaxmann/suhr/blob/master/WHATSNEW.md" target="_blank">Compact WhatsNew</a>  
+4. Web App (PWA)
+   If you prefer the quickest and simplest way to use Gordon's Sun Clock, or if you do not have an Android device, you can also use the [web app](Web-App) directly in your browser. It can be added to the Home Screen on Android and iPhone for easy access.
+
+5. <a href="https://github.com/gaxmann/suhr/blob/master/WHATSNEW.md" target="_blank">Compact WhatsNew</a>  
    <a href="https://github.com/gaxmann/suhr/blob/master/CHANGELOG.md" target="_blank">Long Changelog</a>
 
 ---
