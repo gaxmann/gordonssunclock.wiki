@@ -27,6 +27,13 @@ What users are saying about Gordon's Sun Clock:
 - *"I love this clock! Thanks for building it and continuing to update it", pseudo, Reddit, 2026* 
 - *"I enjoy your Sun Clock app/project very much", Rus, 2026*
 - *"This is genuinely one of the coolest Android projects I've seen. It feels really thoughtful", crock, Reddit, 2026*
+- *"Honestly I love this take. […] First light, sunrise, sunset, and last light are really useful markers of time in This Day, Right Now. Anyone who spends time outdoors cares about these markers of what Day they’re living in", Addy, Reddit, 2026*
+- *"Sometimes I’m inside where there are no windows for an extended period of time, and I get caught off guard when I emerge at how dark it’s gotten. […] Our circadian rhythm is determined by the cycle of light and dark, while modern life often offsets our activity schedule from it", Devvie, Reddit, 2026*
+- *"This is interesting. […] Clocks are an interesting metric for this, because they are an attempt to dominate the rhythm of day-to-day life, but don’t account for that rhythm in their design", WaterBottle, Reddit, 2026*
+- *"I would pay a modest amount for this app on my phone", Verbal, Reddit, 2026*
+- *"While the purpose of a clock is to show time of day, […] the motion of the sun is not something that should be ignored", Kalma, Reddit, 2026*
+- *"This is in no way useful to me but it’s super neat", irrelevant, Reddit, 2026*
+- *"I appreciate your advocacy for a system of 'time-keeping' […] that served us humans well for countless millennia. And I appreciate your generosity in offering a tool for those of us interested in trying it", Pete, Reddit, 2026*
 - *"What an amazing work brother. Just loved it. I wish in future there should be devices for such astronomical clocks […] I am all ready to open this PWA several times in the day. Thank you so much", Chaudh, Reddit, 2026*
 - *"Thank you very much for all the work that has gone into the software. I think it's a great idea to demonstrate what actually lies behind 'clock' time. [...] I'll certainly keep coming back to it from time to time", Stone, 2026*
 
