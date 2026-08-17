@@ -19,12 +19,17 @@ I hope you enjoy this clock and that it helps you reconnect with your local sola
    Available under the name *Gordon's Sun Clock*
 
 3. <a href="https://github.com/gaxmann/gordonssunclock/releases/latest/" target="_blank">Download APK</a>  
-   (a) Android 7+, (b) Android 5+
 
-4. Web App (PWA)
+4. **Astronomical Clock – Android App**  
+   The lightweight web version is also available as a separate Android app. It is currently in closed Google Play testing.
+
+   *Join:* https://groups.google.com/g/zunclock-testers  
+   *Thereafter please wait a bit; then you can install:* https://play.google.com/store/apps/details?id=eu.astronomicalclock.live
+
+5. **Astronomical Sun Clock – Web App (PWA)**  
    If you prefer the quickest and simplest way to use Gordon's Sun Clock, or if you do not have an Android device, you can also use the [web app](Web-App) directly in your browser. It can be added to the Home Screen on Android and iPhone for easy access.
 
-5. <a href="https://github.com/gaxmann/suhr/blob/master/WHATSNEW.md" target="_blank">Compact WhatsNew</a>  
+6. <a href="https://github.com/gaxmann/suhr/blob/master/WHATSNEW.md" target="_blank">Compact WhatsNew</a>  
    <a href="https://github.com/gaxmann/suhr/blob/master/CHANGELOG.md" target="_blank">Long Changelog</a>
 
 ---
