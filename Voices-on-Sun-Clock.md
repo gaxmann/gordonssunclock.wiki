@@ -35,6 +35,7 @@ What users are saying about Gordon's Sun Clock:
 - *"This is in no way useful to me but it’s super neat", irrelevant, Reddit, 2026*
 - *"I appreciate your advocacy for a system of 'time-keeping' […] that served us humans well for countless millennia. And I appreciate your generosity in offering a tool for those of us interested in trying it", Pete, Reddit, 2026*
 - *"What an amazing work brother. Just loved it. I wish in future there should be devices for such astronomical clocks […] I am all ready to open this PWA several times in the day. Thank you so much", Chaudh, Reddit, 2026*
+- *"Sundial upgrades just loaded bro", PlasticS, Reddit, 2026*
 - *"Thank you very much for all the work that has gone into the software. I think it's a great idea to demonstrate what actually lies behind 'clock' time. [...] I'll certainly keep coming back to it from time to time", Stone, 2026*
 
 ---
