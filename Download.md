@@ -21,10 +21,10 @@ I hope you enjoy this clock and that it helps you reconnect with your local sola
 
 ---
 
-4. **Astronomical Clock** (Android App)
-   The lightweight web version is available as a separate Android app. It is currently in closed Google Play testing.
+4. **Astronomical Clock** (Android App)  
+   The lightweight web version is available as a separate Android app. It is currently in closed Google Play testing:
 
-   *Join:* https://groups.google.com/g/zunclock-testers  
+   *Join testing:* https://groups.google.com/g/zunclock-testers  
    *Thereafter please wait a bit; then you can install:* https://play.google.com/store/apps/details?id=eu.astronomicalclock.live
 
 5. **Astronomical Sun Clock – Web App (PWA)**  
