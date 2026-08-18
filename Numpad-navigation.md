@@ -7,6 +7,7 @@ Numpad/keypad navigation is available on systems when a numeric keypad or compat
 | `4` / `6` | Previous / next page |
 | `8` / `2` | Scroll up / down on non-dial pages |
 | `5` | Jump to top of page on non-dial pages |
+| `+` | Toggles the weather section open and closed |
 | `Enter` | Return to the dial |
 
 ### Dial page controls
