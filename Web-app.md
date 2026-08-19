@@ -1,4 +1,4 @@
-# Web App
+# Web App PWA
 
 If you want to start quickly and keep things simple, or if you do not have an Android device, you can use **Gordon's Sun Clock** or **Astronomical Clock** as a [web app](https://astronomicalclock.eu/).
 
