@@ -11,7 +11,7 @@ The web app runs directly in your browser. On Android and iPhone, you can also a
 3. Select **Add to Home Screen**.
 4. Tap **Add**.
 
-Gordon's Sun Clock will then appear on your Home Screen and can be opened directly from there.
+Astronomical Sun Clock (AstrClck) will then appear on your Home Screen and can be opened directly from there.
 
 ## Android
 
@@ -20,6 +20,6 @@ Gordon's Sun Clock will then appear on your Home Screen and can be opened direct
 3. Select **Add to Home screen** or **Install app**, depending on your browser version. *(On Firefox: More / Add to Home screen.)* 
 4. Confirm.
 
-Gordon's Sun Clock will then be available from your Home Screen or app launcher.
+Astronomical Sun Clock (AstrClck) will then be available from your Home Screen or app launcher.
 
 _P.S. Or you use the Android app from the [Store or Github](Download)._
