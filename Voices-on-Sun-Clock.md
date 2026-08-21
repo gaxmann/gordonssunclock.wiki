@@ -32,6 +32,8 @@ What users are saying about Gordon's Sun Clock:
 - *"This is interesting. […] Clocks are an interesting metric for this, because they are an attempt to dominate the rhythm of day-to-day life, but don’t account for that rhythm in their design", WaterBottle, Reddit, 2026*
 - *"I would pay a modest amount for this app on my phone", Verbal, Reddit, 2026*
 - *"While the purpose of a clock is to show time of day, […] the motion of the sun is not something that should be ignored", Kalma, Reddit, 2026*
+- *"Very well designed, this clock. At a glance, you can see where everything is. If I could have this clock as the wallpaper on my phone,I'd use it in a heartbeat.", Brico, Astrosurf, 2026*
+- *"Very interesting", serge, Astrosurf, 2026*
 - *"This is in no way useful to me but it’s super neat", irrelevant, Reddit, 2026*
 - *"I appreciate your advocacy for a system of 'time-keeping' […] that served us humans well for countless millennia. And I appreciate your generosity in offering a tool for those of us interested in trying it", Pete, Reddit, 2026*
 - *"What an amazing work brother. Just loved it. I wish in future there should be devices for such astronomical clocks […] I am all ready to open this PWA several times in the day. Thank you so much", Chaudh, Reddit, 2026*
