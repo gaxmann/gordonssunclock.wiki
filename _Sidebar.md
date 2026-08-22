@@ -19,7 +19,7 @@
 - [[FAQ]]
 
 ## Light Seasons & Calendar
-- [[Light Calendar|Overview]]
+- [[Overview|Light Calendar]]
   - [[Four Light Seasons]]
   - [[Astronomical Foundations]]
   - [[Light through the Year]]
