@@ -1,55 +1,55 @@
 # Comparison with the Gregorian Calendar
 
-The Light Calendar remains intentionally close to the Gregorian system. It does not seek to replace it wholesale, but to correct specific structural mismatches between civil timekeeping and astronomical reality. The following comparison highlights the relevant differences without proposing a rupture.
+This page compares the two calendar systems mainly as an aid to orientation.
 
----
+## Different reference points
 
-## Year Length
+The Gregorian year begins on 1 January.
 
-The Gregorian calendar uses an average year length of **365.2425 days**, a value chosen for long-term civil stability. The Light Calendar instead adopts the **mean tropical year**, currently **365.2421897 days**, derived from the actual motion of the Sun.
+The Light Year begins at the solar-longitude boundary of **315°**, near the beginning of February. In the calendar representation, that civil day becomes **1 New February**.
 
-The numerical difference is small (about 26–27 seconds per year), but cumulative. Over several millennia, the Gregorian calendar slowly drifts relative to the seasons, whereas the Light Calendar remains aligned by definition. In everyday practice, this distinction is negligible; conceptually, it is foundational.
+The two systems therefore start from different reference points. A Gregorian date gives a position in the civil year; a Light Calendar date keeps the position within the light year visible as well.
 
----
+## Months
 
-## Start of the Year
+Gregorian months have conventional lengths of 28 to 31 days.
 
-The Gregorian year begins on **1 January**, a historically evolved convention without astronomical significance.
+The twelve Light Months use a defined pattern of 28 to 32 days. Their arrangement is part of the calendar representation built around the Light Seasons and the main solar points.
 
-The Light Year begins on **1 New February**, defined as the midpoint between the Winter Solstice and the March Equinox, rounded down to midnight UTC. This point marks the transition from decreasing to increasing daylight and serves as a natural anchor for the year.
+The Light Months run from **New February** to **New January**.
 
----
+Their structure is described on the [Light Months](Light-Months) page.
 
-## Month Structure
+## Solstices, equinoxes and Light Season boundaries
 
-Gregorian months vary irregularly between 28 and 31 days, a result of layered historical decisions rather than astronomical structure. Their lengths and order carry little seasonal meaning.
+In the Gregorian calendar, the solstices and equinoxes occur on familiar dates in March, June, September and December, with small variations from year to year.
 
-The Light Calendar uses **twelve Light Months**, running from New February to New January. Month lengths are harmonised within a narrow range of **29 to 31 days**, with leap adjustment concentrated in New January. This preserves flexibility while maintaining seasonal coherence.
+In the Light Calendar, the solar structure is part of the design. The Light Season boundaries at 315°, 45°, 135° and 225° and the solstices and equinoxes at 0°, 90°, 180° and 270° remain recurring reference points within the Light Year.
 
----
+With the current month layout, the solstices and equinoxes normally fall around day **16 or 17** of their respective Light Months.
 
-## Astronomical Reference Points
+## The offset is not constant
 
-Because the Light Year begins at a fixed astronomical midpoint, the four primary solar events occur consistently near the middle of their respective Light Months. In practice, the solstices and equinoxes fall on **day 16 or 17** of those months.
+A Light Calendar date cannot be converted to a Gregorian date by adding or subtracting one fixed number of days.
 
-This regularity is a structural consequence of the system, not an imposed rule. The Gregorian calendar also keeps these dates relatively stable, but without internal symmetry or explicit anchoring.
+The year begins at an astronomical event rather than on a permanently fixed civil date, and the Light Months divide the year differently from Gregorian months. The offset between the two date systems therefore changes during the year.
 
----
+For practical use, Gordon's Sun Clock and the web version calculate the correspondence for the selected year.
 
-## Lunar Integration
+## Year length and leap day
 
-The Gregorian calendar contains no intrinsic lunar structure and requires external lunar calendars for orientation.
+Both systems have to express an astronomical year using whole civil days.
 
-The Light Calendar integrates lunar cycles directly through a continuous lunar index (**M1–M13**, with optional boundary markers). Each lunar cycle belongs to the year in which its full moon occurs, maintaining continuity across year boundaries without introducing a separate calendar layer.
+The Gregorian calendar uses its arithmetic leap-year rule.
 
----
+The Light Calendar instead determines the civil length of a year from two consecutive crossings of the **315°** year boundary. The resulting Light Year contains either 365 or 366 civil days. When a 366th day is required, it is added at the end of **New January**.
 
-## Date Offset Between Systems
+The exact rule is described on [Year Start and Leap Logic](Year-Start-and-Leap-Logic).
 
-Because the Light Year is aligned to an astronomical midpoint rather than fixed civil dates, the two systems do not remain in constant phase. The offset typically ranges from **two to three days** near the start and end of the year, increasing to **five or six days** around mid-year. This variation is expected and reflects the differing reference principles.
+## Lunar notation
 
----
+The Gregorian calendar contains no lunar count as part of its ordinary date notation.
 
-## Scope and Intent
+The Light Calendar experiment also offers a separate lunar index. This is optional and does not alter the solar structure of the Light Seasons or the twelve Light Months.
 
-The Light Calendar improves seasonal coherence, month structure, and lunar integration while remaining close enough to the Gregorian system to allow parallel use. It is not intended as a disruptive replacement, but as a structurally clearer alternative grounded in astronomical reality.
+See [Lunar Structure](Lunar-Structure) and [Moon-Night-Notation](Moon-Night-Notation).

@@ -18,15 +18,16 @@
 ## FAQ
 - [[FAQ]]
 
-## Light Calendar
-- [[Light Calendar]]
+## Light Seasons & Calendar
+- [[Light Calendar|Overview]]
   - [[Four Light Seasons]]
-  - [[Light Months]]
-  - [[Lunar Structure]]
-    - [[Moon‐Night-Notation]]
-- [[Adoption Levels]]
-  - [[Gregorian Comparison]]
   - [[Astronomical Foundations]]
+  - [[Light through the Year]]
+  - [[Climate and Phenology]]
+  - [[Historical and Cultural Parallels]]
+- **Calendar representation**
+  - [[Light Months]]
+  - [[Gregorian Comparison]]
   - [[Year Start and Leap Logic]]
-
-
+  - [[Lunar Structure]]
+    - [[Moon-Night-Notation]]

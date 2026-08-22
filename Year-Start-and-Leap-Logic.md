@@ -1,23 +1,48 @@
-# Year Start & Leap Logic
+# Year Start and Leap Logic
 
-## Year Start
+This page describes the civil-calendar rules used by the Light Calendar representation.
 
-The Light Calendar year begins at the **midpoint between the preceding Winter Solstice and the following March Equinox**. This midpoint represents the natural transition from decreasing to increasing daylight.
+The astronomical definition comes first; the calendar date is derived from it.
 
-For calendrical use, this moment is floored to **midnight UTC**. The resulting date defines **1 New February** (*1. Neufebruar*) as the first day of the Light Year.
+## Year start
 
-This definition is purely astronomical and does not rely on inherited civil conventions.
+The Light Year begins when the Sun reaches **315° apparent ecliptic longitude**.
 
----
+This is the boundary at which **Waxing light** begins in the Northern Hemisphere. In the Southern Hemisphere the Light Season names are shifted by half a year, but the calendar representation keeps the same 315° year boundary.
 
-## Leap Logic
+The year start is therefore not defined as the temporal midpoint between the winter solstice and the March equinox. The two descriptions are close in the calendar, but they are not mathematically identical.
 
-A Light Year is considered a leap year when the interval between two consecutive year starts spans **366 civil days** rather than 365. In such years, an additional day is inserted at the end of the year, in **New January**.
+## Mapping the event to a civil day
 
-Leap years therefore arise directly from the actual solar cycle. No fixed arithmetic rule comparable to the Gregorian 4/100/400 system is imposed; the leap pattern follows the natural variation of the tropical year.
+The 315° crossing is an astronomical instant.
 
----
+For the Light Calendar's civil-day representation, the implementation maps that instant to a UTC calendar day by flooring it to **00:00 UTC**. That day is **1 New February**.
 
-## Scope
+The exact instant and the displayed civil date should therefore be kept conceptually separate:
 
-This year-start and leap logic ensures that the Light Calendar remains aligned with real solar mechanics while maintaining a simple, continuous civil structure. The result is a calendar whose year length adapts to astronomy rather than forcing astronomy to conform to convention.
+- **315° solar longitude** defines the astronomical boundary;
+- **1 New February** is the calendar day assigned to that boundary.
+
+## Length of the Light Year
+
+The next year's 315° crossing is calculated in the same way.
+
+The interval between the two resulting UTC civil dates is either **365 or 366 days**. This determines the length of the Light Year.
+
+There is no separate arithmetic Light Calendar leap-year rule comparable to the Gregorian 4/100/400 rule.
+
+Instead, the extra civil day follows from mapping successive astronomical year boundaries to whole UTC dates.
+
+## Placement of the additional day
+
+The regular Light Month structure is left unchanged through the year.
+
+If the Light Year contains 366 civil days, the additional day is placed at the end of **New January**, making that month 31 days instead of 30.
+
+The next year then starts normally with **1 New February**.
+
+## Why this distinction matters
+
+The astronomical cycle is continuous, while a calendar has to divide it into whole days.
+
+The leap logic belongs to that civil representation. It should not be confused with the Light Season boundaries themselves, which are defined directly by solar longitude and do not require a leap-year concept.

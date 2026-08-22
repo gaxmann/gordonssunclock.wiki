@@ -46,5 +46,4 @@ For navigation, see section on the right/below or use the following links:
 
 → **[1. Sun Clock](Sun-Clock)**  
 → **[1b. FAQ Sun Clock](FAQ)**  
-→ **[2. Light Calendar](Light-Calendar)**  
-
+→ **[2. Light Seasons & Light Calendar](Light-Calendar)**

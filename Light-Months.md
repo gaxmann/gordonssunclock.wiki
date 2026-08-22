@@ -1,31 +1,63 @@
 # The Twelve Light Months
 
-If you want you can use the 12 months of the Light Calendar. They are aligned with the Light Seasons and run from **New February** (*Neufebruar*) to **New January** (*Neujanuar*).
+The Light Months are the calendar representation built around the Light Seasons.
 
-## Month Names (English / German)
+They are not needed in order to use or observe the Light Seasons. They are an additional experiment: what a twelve-month calendar looks like when its year begins at the **315°** light-season boundary and its internal structure is arranged around the solar year.
 
-1. **New February** (*Neufebru*) - 29 days _(Start of Early Spring in total ~90 days)_
-2. **New March** (*Neumärz*) - 31 days
-3. **New April** (*Neuapril*) - 30 days
-4. **New May** (*Neumai*) - 32 days _(Start of Early Summer ~94 days)_
-5. **New June** (*Neujuni*) - 31 days
-6. **New July** (*Neujul*) - 31 days
-7. **New August** (*Neuaugus*) - 31 days _(Start of Early Autumn ~93 days)_
-8. **New September** (*Neusepte*) - 31 days
-9. **New October** (*Neuokto*) - 31 days
-10. **New November** (*Neunove*) - 28 days _(Start of Early Winter ~88/89 days)_
-11. **New December** (*Neudeze*) - 30 days
-12. **New January** (*Neujanu*) - 30/31 days (leap month)
+The Light Year runs from **New February** to **New January**.
 
-## Month Lengths
+## Month names and lengths
 
-The Light Calendar uses **balanced, variable month lengths** of 28-32 days. These lengths are not assigned arbitrarily, but follow the internal symmetry of the light year.
+| No. | English | German | Length |
+| ---: | --- | --- | ---: |
+| 1 | **New February** | *Neufebru* | 29 days |
+| 2 | **New March** | *Neumärz* | 31 days |
+| 3 | **New April** | *Neuapril* | 30 days |
+| 4 | **New May** | *Neumai* | 32 days |
+| 5 | **New June** | *Neujuni* | 31 days |
+| 6 | **New July** | *Neujul* | 31 days |
+| 7 | **New August** | *Neuaugus* | 31 days |
+| 8 | **New September** | *Neusepte* | 31 days |
+| 9 | **New October** | *Neuokto* | 31 days |
+| 10 | **New November** | *Neunove* | 28 days |
+| 11 | **New December** | *Neudeze* | 30 days |
+| 12 | **New January** | *Neujanu* | 30 or 31 days |
 
-Across the four light seasons, the months form a repeating structural pattern (29–31–30 | 32–31–31 | 31–31–31 | 28–30–30/31), ensuring that the calendar remains evenly distributed around the solar turning points. Leap adjustment is applied exclusively at the end of the year, in **New January**, leaving the internal structure of the year unchanged.
+The normal pattern is therefore:
 
----
+**29–31–30 | 32–31–31 | 31–31–31 | 28–30–30/31**
+
+The final month receives the additional day when the interval between two consecutive Light Year starts spans 366 civil days.
+
+## Relation to the Light Seasons
+
+For the Northern Hemisphere, the starts of New February, New May, New August and New November lie near the four main Light Season boundaries:
+
+- **New February** — Waxing light
+- **New May** — Arrival in light
+- **New August** — Waning light
+- **New November** — Arrival in darkness
+
+The exact astronomical boundaries are defined by solar longitude, not by the month names.
+
+The Southern Hemisphere uses the same calendar dates and year structure, while the Light Season assignment is shifted by half a year.
+
+## Solar points within the months
+
+The month lengths were chosen so that the four familiar solar points remain near the middle of their corresponding Light Months.
+
+In the current structure, the equinoxes and solstices normally occur on day **16 or 17** of those months.
+
+This is a property of the calendar representation, not a separate astronomical rule.
+
+## Civil dates
+
+The Light Year does not begin on one permanently fixed Gregorian date.
+
+Its astronomical start is the crossing of **315° solar longitude**. Once that event has been assigned to a civil day, the defined month-length pattern determines the remaining Light Calendar dates for that year.
+
+For conversion to Gregorian dates, the calculated calendar in Gordon's Sun Clock or the web version should be used rather than assuming a fixed offset.
 
 ## Purpose
 
-Month lengths in the Light Calendar are determined by **light symmetry and astronomical anchoring**, not by historical contingencies inherited from the Roman calendar. As a direct consequence of the year definition, all four primary solar events occur consistently on the **16th or 17th day** of their respective Light Months.
-
+The Light Months make the Light Seasons readable in a familiar month-and-day form. They are intentionally secondary to the Light Seasons themselves. Nothing in the astronomical or observational idea requires replacing ordinary Gregorian dates.

@@ -1,28 +1,44 @@
 # The Light Calendar
 
-The Gordian **Light Calendar** is a solar calendar aligned with measurable astronomical reality. It divides the year into four equal **Light Seasons** defined by the solstices and equinoxes, and integrates a simple, continuous **Moon Counter** (M1–M13).
+The Light Calendar is an attempt to look at the year through the annual cycle of sunlight rather than through civil months alone.
 
-The system is designed for gradual adoption. It can be used alongside the Gregorian calendar or, at its fullest level, as a complete year structure beginning on **New February 1st** (*1. Neufebruar*).
+The calendar part is only one way of representing that idea. The more important part is the **Light Seasons**: four sections of the solar year whose boundaries lie halfway, in solar longitude, between the solstices and equinoxes.
 
----
+The familiar astronomical year has four main reference points:
 
-## Concept
+- March equinox
+- summer solstice
+- September equinox
+- winter solstice
 
-The Light Calendar is not a mathematical abstraction imposed on the year. Its structure emerges directly from observable phenomena: the Sun’s turning points, the changing speed of daylight, and the recurring lunar cycle.
+The Light Seasons add the four intermediate points. Together, these eight positions give a simple framework for following the increase and decrease of daylight through the year.
 
-Rather than optimising for administrative regularity, the calendar prioritises **natural coherence**. Seasons, months, and moons remain meaningfully connected to what happens in the sky and in lived experience.
+They are not additional astronomical events. They are fixed positions within a continuous annual cycle. Their value is that they make changes in daylight easier to notice and place within the year.
 
----
+This also makes the structure useful for comparisons beyond astronomy. Seasonal temperature, plant development and traditional festivals do not follow solar longitude exactly, but many of them occupy recognisable parts of the same annual cycle.
 
-## How This Calendar Differs from Other Proposals
+## Light Seasons
 
-Numerous calendar reform proposals exist. Some introduce thirteen fixed months, others rely on leap weeks or highly regular numerical patterns. These approaches can be elegant and effective for accounting or scheduling purposes.
+- [Four Light Seasons](Four-Light-Seasons)
+- [Astronomical Foundations](Astronomical-Foundations)
+- [Light through the Year](Light-Through-the-Year)
+- [Climate and Phenology](Climate-and-Phenology)
+- [Historical and Cultural Parallels](Historical-and-Cultural-Parallels)
 
-However, such systems often introduce cultural and perceptual side effects. Birthdays may fall permanently on the same weekday, seasonal boundaries drift away from lived light experience, and the calendar becomes further detached from the solar cycle.
+## Calendar representation
 
-The Light Calendar follows a different goal. It is designed to remain **anchored in astronomical reality**, without enforcing rigid mathematical symmetry. Its structure reflects how light actually behaves over the year and is intended to feel intuitive, seasonally grounded, and human-scaled.
+The same structure can be written as a calendar with its own year start, months and notation. This is a secondary part of the project: useful for making the light year concrete, but not necessary for using or observing the Light Seasons.
 
----
+The experimental calendar representation also includes twelve Light Months and a lunar index. These parts are described separately and are not required for the Light Seasons themselves.
+
+The technical calendar pages describe that representation:
+
+- [Light Months](Light-Months)
+- [Gregorian Comparison](Gregorian-Comparison)
+- [Year Start and Leap Logic](Year-Start-and-Leap-Logic)
+- [Lunar Structure](Lunar-Structure)
+- [Moon-Night Notation](Moon-Night-Notation)
+
 
 ## Web Version (PHP)
 
@@ -32,4 +48,3 @@ A simplified **web-based representation** of the Light Calendar is available as 
 - **[Astronomical Clock](https://astronomicalclock.eu/)** – Calendar on data page (use [i] button)
 
 This version does not perform full astronomical calculations as used in the app, but provides a reliable approximation of seasons, months, and moon cycles. Times are shown in **Central European Time (ME(S)Z)** and are intended primarily for conceptual orientation.
-
