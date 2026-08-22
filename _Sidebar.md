@@ -25,7 +25,7 @@
   - [[Light through the Year]]
   - [[Climate and Phenology]]
   - [[Historical and Cultural Parallels]]
-- **Calendar representation**
+  - **Calendar representation:**
   - [[Light Months]]
   - [[Gregorian Comparison]]
   - [[Year Start and Leap Logic]]
