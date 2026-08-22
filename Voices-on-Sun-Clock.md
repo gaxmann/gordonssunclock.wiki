@@ -23,6 +23,7 @@ What users are saying about Gordon's Sun Clock:
 - *"Nice, works perfectly", recent, Reddit, 2026*
 - *"How lovely — it even gets dark after sunset!! Wonderful", pisel, Reddit, 2026*
 - *"Awesome!", Alternative, Reddit, 2026*
+- *"I've adopted it. When you've lost track a little of what's happening up there after several cloudy days, or you're too tired to go outside on an otherwise favourable evening, one glance tells you what you need to know.", Brico, Astrosurf, 2026*
 - *"Wow — this is a nice one — thank you so much for this wonderful app!", taral, Reddit, 2026*
 - *"I love this clock! Thanks for building it and continuing to update it", pseudo, Reddit, 2026* 
 - *"I enjoy your Sun Clock app/project very much", Rus, 2026*
