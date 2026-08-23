@@ -43,4 +43,4 @@ The interactive PHP calendar and the technical details are collected on:
 - [Lunar Structure](Lunar-Structure)
 - [Moon-Night Notation](Moon-Night-Notation)
 
-[The Four Light Seasons >](Four-Light-Seasons)
+The Light Seasons themselves are described first in [The Four Light Seasons](Four-Light-Seasons).

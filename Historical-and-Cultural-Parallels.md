@@ -142,4 +142,4 @@ In that limited sense, the Light Seasons arrived independently at something very
 - [National Museum of Denmark: The old Nordic religion today](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/the-old-nordic-religion-today/)
 - [C. Philipp E. Nothaft: The Origins of the Christmas Date: Some Recent Trends in Historical Research](https://www.jstor.org/stable/23358685)
 
-[Calendar Representation >](Calendar-Representation)
+For a calendar view of the same solar structure, see [Calendar Representation](Calendar-Representation).

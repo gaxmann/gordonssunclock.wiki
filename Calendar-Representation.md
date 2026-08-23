@@ -46,4 +46,4 @@ The calendar is therefore best understood as a way of making the light year visi
 - [Lunar Structure](Lunar-Structure)
   - [Moon-Night-Notation](Moon-Night-Notation)
 
-[Light Months >](Light-Months)
+The calendar structure starts with the [Light Months](Light-Months).
