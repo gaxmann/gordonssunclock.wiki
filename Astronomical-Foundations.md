@@ -87,18 +87,20 @@ Equal angles do not mean equal durations.
 
 The Earth's orbit is slightly elliptical and its orbital speed varies during the year. The Sun therefore does not appear to move through every 90° section of longitude in exactly the same number of days.
 
-For the four 90° Light Seasons, the approximate astronomical durations are:
+For the four 90° Light Seasons, the mean durations calculated over the Light Years **1800–2200** are:
 
-| Light Season | Approximate duration |
-| --- | ---: |
-| Waxing light | **90.67 days** |
-| light season | **94.01 days** |
-| Waning light | **91.90 days** |
-| dark season | **88.65 days** |
+| Light Season | Mean duration | Range in the test period |
+| --- | ---: | ---: |
+| Waxing light | **90.675 days** | 90.517–90.834 days |
+| light season | **94.007 days** | 93.950–94.062 days |
+| Waning light | **91.904 days** | 91.739–92.066 days |
+| dark season | **88.656 days** | 88.606–88.712 days |
 
-Together they make roughly one tropical year.
+Together the mean values amount to about **365.243 days**.
 
-The Light Seasons are regular in **solar angle**, not in elapsed civil time. The whole-day values used by the Light Calendar are a separate calendar representation of these continuous durations.
+The calculation used apparent geocentric ecliptic solar longitude with Swiss Ephemeris 2.10.03. These values document the unequal elapsed times of the four equal-angle sections; they are not calendar month lengths.
+
+The Light Seasons are regular in **solar angle**, not in elapsed civil time. The whole-day values used by the Light Calendar are a separate calendar representation of these continuous durations. The calendar fitting and its 1800–2200 validation are described under [Light Months](Light-Months).
 
 ## Latitude
 
@@ -116,7 +118,7 @@ In the Southern Hemisphere the same solar positions apply, but the daylight cycl
 
 A solar-longitude crossing is an instant.
 
-The calendar representation has to assign that instant to a civil day. In Gordon's Sun Clock, the **315°** crossing is mapped to a UTC calendar day and that day becomes **1 New February**.
+The calendar representation has to assign that instant to a civil day. In the Light Calendar model described here, the UTC civil day containing the **315°** crossing becomes **1 New February**.
 
 The astronomical definition and the civil date should therefore remain separate:
 

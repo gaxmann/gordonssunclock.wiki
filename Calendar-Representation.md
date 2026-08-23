@@ -21,7 +21,7 @@ Among other things, it shows:
 
 This makes it possible to move through a year and see how different systems overlap: the Light Seasons, the Light Months, the Moon, familiar festivals and the Gregorian calendar.
 
-The web representation does not perform the full astronomical calculations used by Gordon's Sun Clock. It is intended mainly for orientation and for exploring the structure of the calendar. Times are shown in **Central European Time (ME(S)Z)**.
+The web representation does not perform the full astronomical calculations used for the Light Seasons. It is intended mainly for orientation and for exploring the structure of the calendar. Its dates should therefore be read as a practical approximation, while the solar-longitude crossings remain the astronomical reference. Times are shown in **Central European Time (ME(S)Z)**.
 
 ## From Light Seasons to a calendar
 

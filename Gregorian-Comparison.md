@@ -14,7 +14,7 @@ The two systems therefore start from different reference points. A Gregorian dat
 
 Gregorian months have conventional lengths of 28 to 31 days.
 
-The twelve Light Months use a defined pattern of 28 to 32 days. Their arrangement is part of the calendar representation built around the Light Seasons and the main solar points.
+The twelve Light Months use a defined pattern of **29 to 32 days**. Their arrangement is part of the calendar representation built around the Light Seasons and the main solar points.
 
 The Light Months run from **New February** to **New January**.
 
@@ -26,7 +26,9 @@ In the Gregorian calendar, the solstices and equinoxes occur on familiar dates i
 
 In the Light Calendar, the solar structure is part of the design. The Light Season boundaries at 315°, 45°, 135° and 225° and the solstices and equinoxes at 0°, 90°, 180° and 270° remain recurring reference points within the Light Year.
 
-With the current month layout, the solstices and equinoxes normally fall around day **16 or 17** of their respective Light Months.
+With the validated month layout, the solstices and equinoxes fall on day **16 or 17** of their respective middle Light Months, while the 45°, 135° and 225° Light Season transitions fall on the **last day of the preceding month or the 1st day of the following month**.
+
+This was checked for every Light Year from **1800 through 2200** using UTC civil-day assignment. The astronomical crossings themselves remain the exact reference; the calendar positions are their whole-day representation.
 
 ## The offset is not constant
 
@@ -34,7 +36,7 @@ A Light Calendar date cannot be converted to a Gregorian date by adding or subtr
 
 The year begins at an astronomical event rather than on a permanently fixed civil date, and the Light Months divide the year differently from Gregorian months. The offset between the two date systems therefore changes during the year.
 
-For practical use, Gordon's Sun Clock and the web version calculate the correspondence for the selected year.
+For orientation, the simplified web calendar shows the correspondence for a selected year. The exact Light Season boundaries remain astronomical calculations rather than fixed civil dates.
 
 ## Year length and leap day
 

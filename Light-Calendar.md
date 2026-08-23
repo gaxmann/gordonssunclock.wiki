@@ -34,6 +34,8 @@ The Light Calendar is an additional representation built around the Light Season
 
 It gives the light year a year start, twelve Light Months, a date notation and an optional lunar index. None of this is required in order to observe or use the Light Seasons themselves.
 
+Because astronomical crossings are instants while calendar dates are whole civil days, the calendar is necessarily a representation rather than the definition of the Light Seasons. In the validated month layout, the 45°, 135° and 225° transitions fall on the **last day / 1st day** of the neighbouring months, while equinoxes and solstices fall on **day 16 or 17** of the middle month. The calculation was checked for the Light Years **1800–2200**.
+
 The interactive PHP calendar and the technical details are collected on:
 
 - [Calendar Representation](Calendar-Representation)
