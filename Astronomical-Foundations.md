@@ -87,7 +87,18 @@ Equal angles do not mean equal durations.
 
 The Earth's orbit is slightly elliptical and its orbital speed varies during the year. The Sun therefore does not appear to move through every 90° section of longitude in exactly the same number of days.
 
-The Light Seasons are regular in **solar angle**, not in elapsed civil time.
+For the four 90° Light Seasons, the approximate astronomical durations are:
+
+| Light Season | Approximate duration |
+| --- | ---: |
+| Waxing light | **90.67 days** |
+| light season | **94.01 days** |
+| Waning light | **91.90 days** |
+| dark season | **88.65 days** |
+
+Together they make roughly one tropical year.
+
+The Light Seasons are regular in **solar angle**, not in elapsed civil time. The whole-day values used by the Light Calendar are a separate calendar representation of these continuous durations.
 
 ## Latitude
 

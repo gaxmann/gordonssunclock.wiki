@@ -44,15 +44,28 @@ The Southern Hemisphere uses the same calendar dates and year structure, while t
 
 ## Solar points within the months
 
-The four Light Seasons do not contain the same number of civil days. Their approximate lengths are **90, 94, 93 and 88/89 days**, reflecting the varying orbital speed of the Earth.
+The astronomical Light Seasons do not have equal durations. Their approximate lengths are:
 
-The month-length pattern therefore has to add up to those different season lengths:
+- **Waxing light:** 90.67 days
+- **light season:** 94.01 days
+- **Waning light:** 91.90 days
+- **dark season:** 88.65 days
+
+These values are continuous astronomical durations. A calendar, however, has to work with whole civil days.
+
+The current three-month blocks of the Light Calendar contain:
+
+**90 | 94 | 93 | 88/89 days**
+
+and are distributed as:
 
 **29–31–30 | 32–31–31 | 31–31–31 | 28–30–30/31**
 
-The 32-day month is simply a consequence of fitting three whole calendar months into the 94-day Light Season. Likewise, the shorter dark season requires a shorter three-month total.
+These calendar totals should not be confused with the exact astronomical durations above. They are the whole-day layout used by the calendar representation.
 
-Separately from this, the equinoxes and solstices normally occur on day **16 or 17** of the middle month of each Light Season.
+The 94-day block necessarily requires at least one month longer than 31 days when it is divided into three whole months; in the current layout this gives **32–31–31**.
+
+Separately from the block lengths, the equinoxes and solstices normally occur on day **16 or 17** of the middle month of each three-month block.
 
 That centring is a useful property of the calendar layout, but it is not the reason for the 32-day or 28-day months.
 

@@ -37,11 +37,11 @@ Instead, the extra civil day follows from mapping successive astronomical year b
 
 ## Placement of the additional day
 
-The regular Light Month structure is left unchanged through the year.
+The astronomical calculation determines only whether the civil Light Year contains 365 or 366 days. It does not prescribe where the additional calendar day has to be placed.
 
-If the Light Year contains 366 civil days, the additional day is placed at the end of **New January**, making that month 31 days instead of 30.
+The **current implementation** places it at the end of **New January**, making that month 31 days instead of 30. The next year then starts normally with **1 New February**.
 
-The next year then starts normally with **1 New February**.
+This placement is a calendar convention rather than an astronomical requirement. Moving the additional day to another month would not change the solar-longitude boundaries themselves.
 
 ## Why this distinction matters
 
