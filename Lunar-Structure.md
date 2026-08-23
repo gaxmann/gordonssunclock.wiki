@@ -51,8 +51,8 @@ This means:
 
 - **Μ11** – the 11th lunar cycle assigned to the reference year;
 - **·19** – the 19th night of that cycle;
-- **16** – the full moon falls on night 16;
-- **30** – the cycle contains 30 nights in total.
+- **(16** – the full moon falls on night 16;
+- **30)** – the cycle contains 30 nights in total.
 
 The notation is described in more detail on [Moon-Night-Notation](Moon-Night-Notation).
 
