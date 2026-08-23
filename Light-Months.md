@@ -4,7 +4,7 @@ The Light Months are the calendar representation built around the Light Seasons.
 
 They are not needed in order to use or observe the Light Seasons. They are an additional experiment: what a twelve-month calendar looks like when its year begins at the **315°** light-season boundary and its internal structure is arranged around the solar year.
 
-The Light Year runs from **New February** to **New January**.
+The Light Year runs from **New February** to **New January**. **1 New February** is tied to the 315° solar-longitude boundary, which normally falls around **3–4 February** in the Gregorian calendar.
 
 ## Month names and lengths
 

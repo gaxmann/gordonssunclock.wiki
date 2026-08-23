@@ -8,6 +8,8 @@ The astronomical definition comes first; the calendar date is derived from it.
 
 The Light Year begins when the Sun reaches **315° apparent ecliptic longitude**.
 
+In the current Gregorian calendar, this normally occurs around **3–4 February**. The exact instant, and therefore the corresponding local civil date, varies slightly from year to year and with time zone.
+
 This is the boundary at which **Waxing light** begins in the Northern Hemisphere. In the Southern Hemisphere the Light Season names are shifted by half a year, but the calendar representation keeps the same 315° year boundary.
 
 The year start is therefore not defined as the temporal midpoint between the winter solstice and the March equinox. The two descriptions are close in the calendar, but they are not mathematically identical.

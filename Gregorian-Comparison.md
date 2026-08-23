@@ -6,7 +6,7 @@ This page compares the two calendar systems mainly as an aid to orientation.
 
 The Gregorian year begins on 1 January.
 
-The Light Year begins at the solar-longitude boundary of **315°**, near the beginning of February. In the calendar representation, that civil day becomes **1 New February**.
+The Light Year begins at the solar-longitude boundary of **315°**, normally around **3–4 February** in the Gregorian calendar. In the calendar representation, the assigned civil day becomes **1 New February**.
 
 The two systems therefore start from different reference points. A Gregorian date gives a position in the civil year; a Light Calendar date keeps the position within the light year visible as well.
 

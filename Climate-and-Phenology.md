@@ -56,4 +56,4 @@ The connection is more basic: the same annual solar cycle used to define the Lig
 
 ## Observing the layers together
 
-The differences between these layers from year to year are part of what can be observed and bringt insight.
+The differences between these layers from year to year are part of what can be observed. Their offsets and variations are often as interesting as the points where they happen to coincide.

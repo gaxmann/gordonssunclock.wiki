@@ -4,7 +4,7 @@ The Light Seasons are easiest to understand by watching daylight over several we
 
 From one day to the next, the difference is often small. Over a week, however, the change can be striking. Sunrise moves, sunset moves, the Sun reaches a different height at midday, and the amount of usable daylight changes noticeably.
 
-The Light Seasons give names and fixed positions to these broader changes.
+The Light Seasons give names and fixed positions to these broader changes, especially to the **transitions** where the behaviour of the day-length curve changes from one mode to another.
 
 ## The changing speed of daylight
 
@@ -12,7 +12,7 @@ Day length does not increase or decrease at the same rate throughout the year.
 
 Near a solstice, the change from one day to the next is small. Moving towards an equinox, the daily difference becomes progressively larger. Around the equinoxes, day length changes particularly quickly. Afterwards, the rate slows again towards the next solstice.
 
-This changing rate is an important part of the Light Seasons.
+This changing rate is the starting point of the Light Seasons. The solstices and equinoxes describe important extrema and steep regions of the curve; the Light Season boundaries mark the transitions between them.
 
 Around the winter solstice, the day-length curve is almost flat. The shortest day is an astronomical turning point, but in terms of changing daylight it is also the part of the year when very little happens from one day to the next.
 
@@ -34,7 +34,7 @@ The total day length gives the overall pattern, while sunrise and sunset show ho
 
 The Light Seasons do not depend on noticing a particular event on the day of a boundary.
 
-Their usefulness lies in following the development around it.
+Their usefulness lies in following the development around it. The transition is not a sudden switch on one morning; it is the point used to mark a change of behaviour that becomes visible across the surrounding days and weeks.
 
 A few minutes of additional daylight are easy to ignore. Over a week or two, the accumulated change can be obvious. Morning light returns at a familiar time. Evenings remain bright noticeably longer. Shadows change, the midday Sun climbs or falls, and the colour and direction of light shift with the season.
 

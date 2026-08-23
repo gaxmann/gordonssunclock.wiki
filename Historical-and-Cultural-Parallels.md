@@ -4,7 +4,9 @@ The Light Seasons were not built from an older calendar or festival cycle. Their
 
 Only afterwards did some older parallels become apparent.
 
-That order is important here. The similarities are interesting because they were found after the Light Seasons had already been worked out, not because the older systems were used to construct them.
+That order matters. The Light Season transitions had already been worked out from the day-length curve before the older systems were compared with them.
+
+What became especially interesting was not only the familiar attention given to solstices and equinoxes, but the repeated appearance of **seasonal transition points between them**. Several old systems and festivals place important beginnings or changes in the same parts of the year where the Light Seasons place their transitions.
 
 The examples on this page are mainly from the **Northern Hemisphere**. In the Southern Hemisphere the Light Season assignment is reversed by half a year.
 
@@ -33,7 +35,18 @@ The complete Jieqi system is much finer than the Light Seasons and serves a diff
 
 Gordon's Sun Clock does not attempt to reproduce all 24 Jieqi. In the Chinese interface, Jieqi names are used selectively where they fit the existing Light Season structure. **Lixia, Xiazhi, Dashu, Lidong, Dongzhi and Dahan** appear alongside the corresponding light phases, while Waxing light and Waning light use broader spring and autumn wording.
 
-The overlap is therefore not a claim that the systems are the same. What is striking is that a structure developed from the day-length curve independently arrived at several of the same positions in the solar year.
+The overlap is therefore not a claim that the systems are the same.
+
+The most striking comparison is with the four Jieqi whose names themselves mark seasonal beginnings:
+
+- **Lichun 立春** at 315°
+- **Lixia 立夏** at 45°
+- **Liqiu 立秋** at 135°
+- **Lidong 立冬** at 225°
+
+These are exactly the four main Light Season transition longitudes.
+
+The Light Seasons were not derived from them. The correspondence was noticed later, after the transition structure had already been developed from the day-length curve.
 
 ## The Irish quarter days
 
@@ -48,7 +61,9 @@ The National Museum of Ireland describes four quarter days marking the beginning
 | 1 August | **Lúnasa / Lughnasadh** | beginning of the harvest season | **Waning light**, around early August |
 | 1 November | **Samhain** | beginning of the dark season | **Arrival in darkness**, around early November |
 
-These dates are not defined by solar longitude, and they do not fall exactly on the Light Season boundaries. They are nevertheless remarkably close to the four 45° intermediate points of the solar year.
+These dates are not defined by solar longitude, and they do not fall exactly on the Light Season boundaries. They are nevertheless remarkably close to the four main transition points of the Light Seasons.
+
+That is the interesting comparison here: all four festivals mark changes in the seasonal year, and all four cluster near the same parts of the solar cycle in which the Light Seasons place a change of light regime.
 
 The Irish festivals also belonged to the practical yearly cycle. The National Museum describes them in connection with the annual routine of work, the farmstead, the land and the community.
 
@@ -111,7 +126,9 @@ A festival associated with light or fire near a solstice is a **cultural paralle
 
 Keeping those distinctions makes the comparisons more useful. There is no need for the traditions to share a common origin for the pattern itself to be worth noticing.
 
-In that limited sense, the Light Seasons arrived independently at something very old: certain parts of the solar year have repeatedly been noticed, named and given importance.
+The recurring theme is the importance of **transitions**: the point where the year begins to behave differently, where work changes, where light is returning or receding, or where a new seasonal phase is named.
+
+In that limited sense, the Light Seasons arrived independently at something very old: people have repeatedly noticed and marked not only the extrema of the solar year, but also the passages between them.
 
 ## Sources and further reading
 

@@ -1,75 +1,114 @@
 # Astronomical Foundations
 
-The Light Seasons are based on the annual change of daylight and use the Sun's apparent position on the ecliptic as a fixed astronomical reference.
+The Light Seasons describe the annual change of daylight and use the Sun's apparent position on the ecliptic as their fixed astronomical reference.
 
-The familiar astronomical year has four principal points:
+Their origin is easier to understand from the **day-length curve** than from a calendar.
 
-| Event | Solar longitude |
-| --- | ---: |
-| March equinox | 0° |
-| Summer solstice | 90° |
-| September equinox | 180° |
-| Winter solstice | 270° |
+## The day-length curve
 
-The four intermediate positions are:
+At a fixed latitude, day length follows a smooth annual curve. It is often drawn as a sinus-like wave, although the real curve is not a perfect sine because of orbital and geometrical effects.
 
-| Intermediate point | Solar longitude |
-| --- | ---: |
-| between winter solstice and March equinox | 315° |
-| between March equinox and summer solstice | 45° |
-| between summer solstice and September equinox | 135° |
-| between September equinox and winter solstice | 225° |
+Two properties are important:
 
-Together with the solstices and equinoxes, these positions divide the solar orbit into steps of 45°.
+1. **day length itself** — how high or low the curve is;
+2. **its slope** — how quickly day length is changing.
 
-In the **Northern Hemisphere**, the points at 315°, 45°, 135° and 225° mark the starts of Waxing light, Arrival in light, Waning light and Arrival in darkness respectively. In the **Southern Hemisphere**, the phase names are shifted by 180° because the daylight cycle is reversed.
+The solstices are the turning points of the curve:
 
-## Change in day length
+- at the summer solstice, day length is at its maximum;
+- at the winter solstice, day length is at its minimum;
+- near both points, the slope is close to zero.
 
-Day length does not change at a constant rate through the year.
+The equinoxes lie near the steep parts of the curve:
 
-Around the solstices, the difference from one day to the next is small. Towards the equinoxes, the daily change becomes much greater. Around the equinoxes, day length changes particularly quickly. Afterwards, the rate slows again towards the next solstice.
+- around the March equinox, day length is increasing particularly quickly;
+- around the September equinox, it is decreasing particularly quickly.
 
-This changing rate was the starting point for the Light Seasons. They grew out of looking at the slope of the annual day-length curve rather than simply adding extra dates between the solstices and equinoxes.
+This gives a different way of reading the astronomical year. If the solstices and equinoxes are used as season **boundaries**, the boundaries fall near the centres of the four most characteristic modes of the light curve.
 
-The resulting transitions were then compared with the Sun's position and fixed at the 45° intermediate positions in solar longitude. Solar longitude is therefore the practical astronomical definition used by the system.
+The Light Seasons instead look for the **transitions between those modes**.
+
+## From slope to solar longitude
+
+The transition structure was first identified by examining how the slope of day length changes through the year.
+
+Once the transitions had been found in the light curve, they were compared with the Sun's position and expressed as fixed solar longitudes.
+
+The four main transition points are:
+
+| Transition | Solar longitude | Approximate Gregorian date |
+| --- | ---: | --- |
+| start of Waxing light | **315°** | **3–4 February** |
+| start of the light season | **45°** | **5–6 May** |
+| start of Waning light | **135°** | **7–8 August** |
+| start of the dark season | **225°** | **7–8 November** |
+
+The corresponding familiar astronomical points sit between them:
+
+| Astronomical point | Solar longitude | Role in the light curve |
+| --- | ---: | --- |
+| March equinox | **0°** | near strongest positive slope |
+| summer solstice | **90°** | upper extremum, slope ≈ 0 |
+| September equinox | **180°** | near strongest negative slope |
+| winter solstice | **270°** | lower extremum, slope ≈ 0 |
+
+Together, the four transitions and the four familiar astronomical points form a sequence in steps of 45° around the ecliptic.
+
+The 45° spacing is therefore the clean astronomical expression of a structure that was first approached through the behaviour of daylight.
+
+## The finer phases
+
+The light and dark plateaus are divided more finely into **Arrival**, **Repose** and **Departure**:
+
+- Arrival in light: **45°–60°**
+- Light repose: **60°–120°**
+- Departure from light: **120°–135°**
+- Arrival in darkness: **225°–240°**
+- Dark repose: **240°–300°**
+- Departure from darkness: **300°–315°**
+
+These names refer to the slope and shape of the light curve rather than to temperature or conventional seasons.
+
+The central repose phases contain the solstices. Waxing light and Waning light contain the equinoxes.
 
 ## Solar longitude
 
 Solar longitude, usually written as **λ**, describes the Sun's apparent position along the ecliptic from 0° to 360°.
 
-Using solar longitude has an advantage over fixed calendar dates: it refers directly to the annual position of the Earth and Sun.
+Using solar longitude avoids tying the definition to a fixed Gregorian date.
 
-A Light Season therefore begins when the Sun reaches its specified longitude, not on a permanently fixed Gregorian date.
+A Light Season boundary occurs when the Sun reaches the specified longitude. The corresponding civil date can vary by about a day with year and time zone.
 
-The corresponding civil date can vary slightly from year to year.
+For example, the Light Year boundary at **315°** normally falls around **3–4 February** in the current Gregorian calendar.
 
 ## Angle and elapsed time
 
-An interval of 90° in solar longitude is not exactly the same as one quarter of a year measured in days.
+Equal angles do not mean equal durations.
 
-The Earth's orbit is slightly elliptical, and its orbital speed varies during the year. The Sun therefore does not appear to move through every 90° section of the ecliptic in exactly the same amount of time.
+The Earth's orbit is slightly elliptical and its orbital speed varies during the year. The Sun therefore does not appear to move through every 90° section of longitude in exactly the same number of days.
 
-The four Light Seasons are equal in angular extent, not in duration.
+The Light Seasons are regular in **solar angle**, not in elapsed civil time.
 
-## Daylight and latitude
+## Latitude
 
 The annual pattern of daylight depends strongly on latitude.
 
-At temperate latitudes, the changing length of the day is one of the most obvious effects of the solar year. The increase and decrease of daylight forms a clear annual curve, and the changes in its slope are what originally led to the Light Seasons.
+At temperate latitudes, the rise and fall of day length forms a pronounced annual curve. Near the equator, day length remains close to twelve hours and the slope changes that motivated the Light Seasons become much less conspicuous.
 
-Closer to the equator, this pattern becomes much weaker. Day length remains close to twelve hours throughout the year, and the changes that define the Light Seasons are far less pronounced.
-
-For this reason, Gordon's Sun Clock does not display the Light Seasons between 18° south and 18° north latitude.
-
-The astronomical positions themselves still exist there, but the Light Season model is intended for latitudes where the annual change in daylight is substantial enough to be meaningful.
+For this reason, Gordon's Sun Clock does not display the Light Seasons between **18° south and 18° north latitude**.
 
 The 18° limit is a practical boundary used by the app, not an astronomical division of the Earth.
 
-## Exact event and calendar date
+In the Southern Hemisphere the same solar positions apply, but the daylight cycle is reversed. The Light Season names are therefore shifted by 180°.
 
-Astronomically, a boundary is an instant: the moment at which the Sun reaches the specified longitude.
+## Astronomical event and calendar day
 
-A calendar representation has to assign that instant to a civil date. That is a separate step and depends on the chosen time standard and calendar rules.
+A solar-longitude crossing is an instant.
 
-Keeping these two things separate avoids a common ambiguity: **315° is the astronomical definition; a date such as 3 or 4 February is only its occurrence in a particular year and time zone.**
+The calendar representation has to assign that instant to a civil day. In Gordon's Sun Clock, the **315°** crossing is mapped to a UTC calendar day and that day becomes **1 New February**.
+
+The astronomical definition and the civil date should therefore remain separate:
+
+- **315° solar longitude** defines the boundary;
+- **1 New February** is the Light Calendar date assigned to it;
+- in the Gregorian calendar this normally corresponds to **3 or 4 February**.
