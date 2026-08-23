@@ -23,11 +23,11 @@ The following dates are approximate. Solar longitude is the definition; the corr
 
 | Phase | Solar longitude | Approximate Gregorian period |
 | --- | ---: | --- |
-| **1. Waxing light** | 315°–45° | **3/4 February – 5/6 May** |
+| **1. Waxing** | 315°–45° | **3/4 February – 5/6 May** |
 | **2a. Arrival in light** | 45°–60° | **5/6 May – 20/21 May** |
 | **2b. Light repose** | 60°–120° | **20/21 May – 22/23 July** |
 | **2c. Departure from light** | 120°–135° | **22/23 July – 7/8 August** |
-| **3. Waning light** | 135°–225° | **7/8 August – 7/8 November** |
+| **3. Waning** | 135°–225° | **7/8 August – 7/8 November** |
 | **4a. Arrival in darkness** | 225°–240° | **7/8 November – 22/23 November** |
 | **4b. Dark repose** | 240°–300° | **22/23 November – 20/21 January** |
 | **4c. Departure from darkness** | 300°–315° | **20/21 January – 3/4 February** |
@@ -36,9 +36,7 @@ The following dates are approximate. Solar longitude is the definition; the corr
 
 **315° to 45°**
 
-Waxing light begins around **3–4 February**, well after the winter solstice.
-
-This delay matters. Around the winter solstice itself, the day-length curve is almost flat. Astronomically, the Sun has turned; in everyday light, however, the first gains are small.
+Waxing begins around **3–4 February**, well after the winter solstice. Around the winter solstice itself, the day-length curve is almost flat. Astronomically, the Sun has turned; in everyday light, however, the first gains are small.
 
 During **Departure from darkness** the return of light becomes perceptible. At 315°, Waxing light begins: the slope is now clearly positive, and the daily gain continues to strengthen towards the March equinox.
 
@@ -78,7 +76,7 @@ The days have already begun to shorten after the solstice. During Departure from
 
 **135° to 225°**
 
-Waning light begins around **7–8 August**.
+Waning begins around **7–8 August**.
 
 Day length is now decreasing at an increasingly strong rate towards the September equinox. Around the equinox the downward slope is near its strongest.
 
