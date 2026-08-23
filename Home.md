@@ -20,9 +20,9 @@ The **Light Seasons** grew out of looking at the annual day-length curve and, in
 
 The **Light Calendar** is a secondary experiment built around that structure. It expresses the light year as months and dates and adds an optional lunar index. The Light Seasons themselves can be used and observed without adopting the calendar representation.
 
-## Why look at the year this way?
+## Why?
 
-Civil time and the Gregorian calendar are practical standards, but they do not show much of the changing solar context directly. The Sun Clock and the Light Seasons make it possible to see when true local noon occurs, how much daylight remains, whether day length is changing slowly or rapidly, where the year stands within the annual light cycle, and how lunar cycles run alongside the solar year.
+The Sun Clock and the Light Seasons make it possible to see when true local noon occurs, how much daylight remains, whether day length is changing slowly or rapidly, where the year stands within the annual light cycle, and how lunar cycles run alongside the solar year.
 
 They add the astronomical cycle as a visible layer alongside ordinary clocks and calendars.
 
