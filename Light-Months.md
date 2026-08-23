@@ -29,6 +29,18 @@ The normal pattern is therefore:
 
 The final month receives the additional day when the interval between two consecutive Light Year starts spans 366 civil days.
 
+## Why the month lengths are uneven
+
+The uneven month lengths are deliberate.
+
+An earlier version used a smoother distribution, but this moved the astronomical fixed points away from the centre of the middle month of each Light Season.
+
+In the current layout, each Light Season consists of three Light Months, and its solstice or equinox normally falls on **day 16 or 17 of the middle month**. Keeping that alignment produces the pattern:
+
+**29–31–30 | 32–31–31 | 31–31–31 | 28–30–30/31**
+
+The 28-day and 32-day months are therefore a consequence of fitting the calendar to the actual durations of the four 90° sections of the solar year, rather than forcing those sections into a more regular-looking month pattern.
+
 ## Relation to the Light Seasons
 
 For the Northern Hemisphere, the starts of New February, New May, New August and New November lie near the four main Light Season boundaries:
@@ -44,9 +56,7 @@ The Southern Hemisphere uses the same calendar dates and year structure, while t
 
 ## Solar points within the months
 
-The month lengths were chosen so that the four familiar solar points remain near the middle of their corresponding Light Months.
-
-In the current structure, the equinoxes and solstices normally occur on day **16 or 17** of those months.
+The equinoxes and solstices normally occur on day **16 or 17** of the middle month of each Light Season.
 
 This is a property of the calendar representation, not a separate astronomical rule.
 
