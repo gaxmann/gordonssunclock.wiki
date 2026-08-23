@@ -14,17 +14,17 @@ What users are saying about Gordon's Sun Clock:
 - *"I live in China, and with the single time zone, it's often hard to know when the sun rises at a certain location. That's why I love this app", prana, 2025*
 - *"The topic of natural rhythms really interests me, so it’s great that there’s an app for it", Sweet, 2025*
 - *"That is a neat clock! […] It is so simple, most people would just understand it intuitively", Jeff, 2026*
-- *"I finally installed it and figured out how it works — not bad at all 👍", Heinz, 2026 (which already counts as very high praise in Germany)*
+- *"I finally installed it and figured out how it works – not bad at all 👍", Heinz, 2026 (which already counts as very high praise in Germany)*
 - *"That's amazing! Thanks!", Nascent, Reddit, 2026*
 - *"Wow. Very nice", raun, Reddit, 2026*
 - *"This solar clock feels like magic", Harjjot, Reddit, 2026*
 - *"Thank you for the sun clock. […] A wonderful project", Marion, 2026*
 - *"I downloaded it […] a long time ago and probably use it at least once or twice a week. I've shown other people and they downloaded it too because they thought it was cool. Keep it up!", Havea, 2026*
 - *"Nice, works perfectly", recent, Reddit, 2026*
-- *"How lovely — it even gets dark after sunset!! Wonderful", pisel, Reddit, 2026*
+- *"How lovely – it even gets dark after sunset!! Wonderful", pisel, Reddit, 2026*
 - *"Awesome!", Alternative, Reddit, 2026*
 - *"I've adopted it. When you've lost track a little of what's happening up there after several cloudy days, or you're too tired to go outside on an otherwise favourable evening, one glance tells you what you need to know.", Brico, Astrosurf, 2026*
-- *"Wow — this is a nice one — thank you so much for this wonderful app!", taral, Reddit, 2026*
+- *"Wow – this is a nice one – thank you so much for this wonderful app!", taral, Reddit, 2026*
 - *"I love this clock! Thanks for building it and continuing to update it", pseudo, Reddit, 2026* 
 - *"I enjoy your Sun Clock app/project very much", Rus, 2026*
 - *"This is genuinely one of the coolest Android projects I've seen. It feels really thoughtful", crock, Reddit, 2026*
@@ -43,7 +43,7 @@ What users are saying about Gordon's Sun Clock:
 
 ---
 
-*“Sun clock, my contribution to a way of representing local solar time.” — Gordon*
+*“Sun clock, my contribution to a way of representing local solar time.” – Gordon*
 
 ---
 

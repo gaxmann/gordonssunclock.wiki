@@ -3,7 +3,7 @@
 A simplified web representation of the Light Calendar is available here:
 
 - **[PHP Light Calendar](https://axmann.eu/solkal.php?lg=en)**
-- **[Astronomical Clock](https://astronomicalclock.eu/)** – Calendar on the data page (use the [i] button)
+- **[Astronomical Clock](https://astronomicalclock.eu/)**, calendar on the data page (use the [i] button)
 
 The PHP calendar is useful as an interactive view of the Light Calendar. It shows the structure of a complete Light Year without requiring the calendar to be used as an everyday date system.
 
@@ -13,7 +13,7 @@ The calendar displays the twelve Light Months together with several reference po
 
 Among other things, it shows:
 
-- the four transitional parts of the year — **early spring, early summer, early autumn and early winter** — with different colours;
+- the four transitional parts of the year, **early spring, early summer, early autumn and early winter**, with different colours;
 - the principal astronomical fixed points within the Light Months;
 - the lunar cycles and their relevant nights;
 - **Easter** and **Christmas** within the Light Calendar;

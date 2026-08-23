@@ -1,42 +1,32 @@
 # Gordon's Sun Clock – Natural Time
 
-A single-hand clock with a daily-changing dial – aligned with the rhythms of celestial bodies and nature (shows solar position and starry sky)
+Gordon's Sun Clock is the Android/Python implementation of the Sun Clock. It is a single-hand clock whose dial is recalculated for the selected location and date from the actual geometry of the sky.
 
-## Why Sun Clock?
+The clock always displays the **official civil time** of the selected time zone. What changes is the dial on which that time is shown. Sunrise, sunset, solar noon and the Sun's daily path are placed where they actually occur, so 12 o'clock is not automatically solar noon and the shape of the dial changes through the year.
 
-I was dissatisfied with standard time, recurring daylight saving changes, and the fact that noon is rarely at 12 o'clock. My solution: an organic dial that displays true local solar time.
+## The dial
 
-It shows when true noon occurs and how much daylight remains – for your individual location. No artificial railway time, no time shifts, just solar time.
+The horizon divides the screen. Above it is the visible sky with the Sun, Moon, planets and **22 bright stars**, the 21 brightest stars plus Polaris. Below it are celestial bodies on the other side of the Earth. The Sun moves from east to west along its marked daily path, with the direction reversed where necessary in the Southern Hemisphere; the Moon, planets and stars are shown in the same sky geometry.
 
-## What do you see?
+The Sun's path also carries the civil hour marks. This allows official time and the natural solar position to be read from the same display. The dial shows how much daylight remains, where the Sun stands in relation to sunrise, noon and sunset, and how the daily path changes with the seasons.
 
-The horizon divides the screen. Above it: the sky with sun, moon, planets, and the ten brightest stars. Below: celestial bodies on the other side of Earth. The sun travels throughout the day from left (east) to right (west) along its marked path, just like in the real sky (reversed in Southern Hemisphere). The moon has its own orbit. Planets and stars show their positions.
+## Functions
 
-The sun's path functions as a clock face: hour marks indicate the time of day. At a glance, you see how long the day is, when night falls, and how this changes with the seasons.
+- location-dependent astronomical dial, usable worldwide;
+- offline operation after setup, apart from optional online functions such as weather;
+- time travel through past and future dates;
+- **eight major meteor showers**, with viewing area and radiant;
+- optional Agnihotra times with countdown and GPS time correction;
+- optional near-term weather analysis and a collapsible nine-day outlook;
+- temporal hours, with twelve unequal daylight hours and the historical four night watches, plus an optional twelve-part night display;
+- Sun-based one-off alarms for sunrise, sunset, nightfall and Agnihotra times;
+- wall-clock mode for permanent display on an Android tablet;
+- free of charge, without ads and without user tracking.
 
-## What is Sun Clock for?
+The Android version uses Skyfield and, in the JPL build, DE440 ephemerides. The related browser/PWA implementation is [Astronomical Sun Clock / Astronomical Clock](Web-app); it uses VSOP87 and IAU 2000B, is lighter and faster, and provides nearly the same functions.
 
-- Reconnection to natural rhythms – not just daily, but seasonally  
-- Children intuitively understand the movements of stars and celestial bodies  
-- Wall clock: Hang it on the wall and observe the natural change of time daily  
-- Observe conditions for full/new moons, solar eclipses, and planetary positions  
+## Background
 
-## Special features
-
-- Precise calculations using JPL ephemerides (almanac-level accuracy)
-- Location-dependent: Works worldwide with your coordinates
-- Offline: No internet connection needed after initial setup (GPS time sync available)
-- Time travel: Explore past and future – even the sky at your birth
-- Meteor showers: The five major showers with viewing area and radiant
-- Optional second-precise Agnihotra times with countdown
-- Optional weather display with a calm, icon-based daily overview
-- Temporal hours display: 12 unequal daytime hours & 4 night watches – historical time system
-- Free, ad-free, privacy-friendly
-
-## Seven years of experience
-
-I've lived with this clock for seven years. It taught me to connect more with natural rhythms. The changing paths of sun and moon show me how short winter days are, how lunar phases work, etc. I recognize the angle of sunlight and see the starry sky.
-
-This app is my gift to the world.
+The clock has been in development since 2019. The original motivation was simple: ordinary clocks show civil time very well, but they do not show where that time sits within the local solar day. A dial based on the actual sky makes sunrise, sunset, solar noon, changing day length and the motion of celestial bodies visible without giving up civil time.
 
 [The Dial >](The-Dial)

@@ -78,7 +78,7 @@ The same principle applies to the central points. The calendar does not define a
 
 The month pattern was checked independently with **Swiss Ephemeris 2.10.03** using apparent geocentric ecliptic solar longitude.
 
-For each Light Year from **1800 through 2200 inclusive** — **401 Light Years** — the crossings at 315°, 0°, 45°, 90°, 135°, 180°, 225° and 270° were calculated. The UTC civil date containing the 315° crossing was taken as **1 New February**, and the civil-day offsets of the remaining events were then measured from that date.
+For each Light Year from **1800 through 2200 inclusive** – **401 Light Years** – the crossings at 315°, 0°, 45°, 90°, 135°, 180°, 225° and 270° were calculated. The UTC civil date containing the 315° crossing was taken as **1 New February**, and the civil-day offsets of the remaining events were then measured from that date.
 
 Across the complete test period, only the following offsets occurred:
 
@@ -119,10 +119,10 @@ The twelve years originally used as a sample check give:
 
 For the Northern Hemisphere, the month boundaries around New February, New May, New August and New November correspond to the four main Light Season transitions:
 
-- **315°** — start of Waxing light — **1 New February**
-- **45°** — start of the light season — **31 New April / 1 New May**
-- **135°** — start of Waning light — **31 New July / 1 New August**
-- **225°** — start of the dark season — **30 New October / 1 New November**
+- **315°** – start of Waxing light – **1 New February**
+- **45°** – start of the light season – **31 New April / 1 New May**
+- **135°** – start of Waning light – **31 New July / 1 New August**
+- **225°** – start of the dark season – **30 New October / 1 New November**
 
 The exact astronomical boundary is always the solar-longitude crossing. The pair of possible calendar dates is the consequence of representing an instant with whole civil days.
 

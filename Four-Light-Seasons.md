@@ -1,19 +1,12 @@
 # The Four Light Seasons
 
-The Light Seasons began with the **shape of the annual day-length curve**, not with a wish to divide the year into four equal calendar blocks.
+The Light Seasons began with the **shape and slope of the annual day-length curve**. The important question was not where the conventional astronomical seasons begin, but where the behaviour of daylight changes from one mode to another.
 
-The familiar astronomical seasons usually begin at a solstice or equinox. That convention is useful, but it describes the light curve in an unusual place if the question is: **when does the behaviour of daylight change?**
+The conventional astronomical season boundaries are unusual when read on that curve. The **solstices** are the extrema, where day length is longest or shortest and the daily change is close to zero. The **equinoxes** lie near the inflection points, where daylight is increasing or decreasing most rapidly. A conventional season therefore begins at a point that is better described as the centre of a characteristic light phase than as a transition into it. Summer begins at the annual maximum of day length, just as the days begin to shorten again; spring begins near the strongest part of the annual increase, after that increase has already been under way for weeks.
 
-On the day-length curve:
+The Light Seasons place their boundaries between these characteristic points. In the current definition the four main boundaries are fixed at **315°, 45°, 135° and 225°** solar longitude.
 
-- the **solstices** are the extrema, where the curve turns and the daily change in day length becomes very small;
-- the **equinoxes** lie near the steepest parts of the curve, where day length is increasing or decreasing most rapidly.
-
-Seen this way, these famous astronomical points are closer to the **centres of characteristic light phases** than to their transitions.
-
-The Light Seasons put the boundaries between those phases.
-
-The transition points were first approached by looking at the changing **slope** of the day-length curve and were then expressed as fixed positions in solar longitude. The four main boundaries fall at **315°, 45°, 135° and 225°**.
+The model was developed in stages. The first version used the day-length curve and its changing slope, with the main boundaries placed at **time-based midpoints between the solstices and equinoxes**. Arrival, Repose and Departure were divided proportionally within those intervals. The system was later changed from elapsed time to fixed solar longitude, which gives the present angular definition. Only after that change was the exact correspondence with the 15° Jieqi structure noticed; the Jieqi were not used to construct the model.
 
 Here, “between” means between the astronomical fixed points in **solar longitude**. It does not mean an equal number of elapsed days.
 
@@ -52,13 +45,13 @@ The light season surrounds the summer maximum and is divided into three phases.
 
 ### 2a. Arrival in light
 
-**45° to 60° — around 5/6 May to 20/21 May**
+**45° to 60°, around 5/6 May to 20/21 May**
 
 Days are already long. Their growth continues, but the rate of increase is slowing as the curve approaches its upper plateau.
 
 ### 2b. Light repose
 
-**60° to 120° — around 20/21 May to 22/23 July**
+**60° to 120°, around 20/21 May to 22/23 July**
 
 This is the broad high-light region around the summer solstice.
 
@@ -68,7 +61,7 @@ The solstice is therefore the centre of Light repose, not the beginning of the l
 
 ### 2c. Departure from light
 
-**120° to 135° — around 22/23 July to 7/8 August**
+**120° to 135°, around 22/23 July to 7/8 August**
 
 The days have already begun to shorten after the solstice. During Departure from light the loss becomes increasingly noticeable and leads into the rapid decline of Waning light.
 
@@ -92,13 +85,13 @@ The dark season surrounds the winter minimum.
 
 ### 4a. Arrival in darkness
 
-**225° to 240° — around 7/8 November to 22/23 November**
+**225° to 240°, around 7/8 November to 22/23 November**
 
 Daylight is still being lost, but the rate of loss is beginning to slow as the year approaches the winter plateau.
 
 ### 4b. Dark repose
 
-**240° to 300° — around 22/23 November to 20/21 January**
+**240° to 300°, around 22/23 November to 20/21 January**
 
 This is the broad low-light region around the winter solstice.
 
@@ -108,7 +101,7 @@ This is why the solstice itself can feel surprisingly uneventful in terms of cha
 
 ### 4c. Departure from darkness
 
-**300° to 315° — around 20/21 January to 3/4 February**
+**300° to 315°, around 20/21 January to 3/4 February**
 
 The days are already growing longer again, but at first only gently.
 
@@ -120,7 +113,7 @@ The names describe **what the light curve is doing**.
 
 **Waxing** and **Waning** are the two periods dominated by rapid change. **Light repose** and **Dark repose** surround the two extrema, where the curve becomes comparatively flat. **Arrival** and **Departure** describe the shorter transition phases into and out of those plateaus.
 
-This is the central idea of the Light Seasons: the most interesting seasonal markers are not necessarily the highest and lowest points themselves, but the places where one mode of change gives way to another.
+The Light Season boundaries mark the places where one mode of change gives way to another, rather than using the extrema and steepest parts of the curve as the beginnings of new seasons.
 
 Once those transitions have names, they become easier to notice. The return of morning and evening light, the slowing near midsummer, the rapid loss around autumn, and the first clear departure from midwinter darkness can be followed as parts of one continuous curve.
 

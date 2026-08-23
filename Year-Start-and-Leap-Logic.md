@@ -18,7 +18,7 @@ The year start is therefore not defined as the temporal midpoint between the win
 
 The 315° crossing is an astronomical instant.
 
-For the Light Calendar's civil-day representation, the UTC date containing that instant is used as **1 New February**. In other words, the event is assigned to its UTC civil day, whose calendar boundary begins at **00:00 UTC**.
+For the Light Calendar's civil-day representation, the UTC date containing that instant is used as **1 New February**. The event is assigned to its UTC civil day, whose calendar boundary begins at **00:00 UTC**.
 
 The exact instant and the displayed civil date should therefore be kept conceptually separate:
 

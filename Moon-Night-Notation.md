@@ -4,7 +4,7 @@ The notation **Μx·y (p/z)** describes a position within the current lunar cycl
 
 It uses nights rather than civil days because a night provides a useful observational unit for the Moon. This is a presentation choice, not a statement that the Moon is only a night-time object; the Moon is of course also visible during daylight.
 
-## Μx — lunar cycle number
+## Μx – lunar cycle number
 
 **Μx** identifies the lunar cycle assigned to the selected reference year.
 
@@ -12,18 +12,18 @@ The reference can be either the Gregorian year or the Light Year. The cycle itse
 
 The normal sequence is **M1–M13**. The boundary markers **M0** and, occasionally, **M14** are explained on [Lunar Structure](Lunar-Structure).
 
-## ·y — night within the cycle
+## ·y – night within the cycle
 
 The number after the dot gives the current night of the lunar cycle.
 
 For example:
 
-- **Μ3·1** — first night of the third lunar cycle;
-- **Μ3·12** — twelfth night of the same cycle.
+- **Μ3·1** – first night of the third lunar cycle;
+- **Μ3·12** – twelfth night of the same cycle.
 
 For the displayed notation, a night ends at **sunrise**. This keeps an event that occurs after civil midnight but before sunrise within the same observational night.
 
-## (p/z) — full moon and cycle length
+## (p/z) – full moon and cycle length
 
 The values in parentheses describe two properties of the current cycle.
 

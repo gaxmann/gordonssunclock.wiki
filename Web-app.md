@@ -1,27 +1,29 @@
 # Web App PWA
 
-If you want to start quickly and keep things simple, or if you do not have an Android device, you can use **Gordon's Sun Clock** or **Astronomical Clock** as a [web app](https://astronomicalclock.eu/).
+**Astronomical Sun Clock**, usually shortened to **Astronomical Clock**, is the browser/PWA implementation of the Sun Clock. It runs directly in the browser, performs its astronomical calculations locally in JavaScript and can work offline after installation.
 
-The web app runs directly in your browser. On Android and iPhone, you can also add it to your Home Screen, so it is available very much like a regular app.
+The PWA has nearly the same function set as Gordon's Sun Clock. It uses **VSOP87 and IAU 2000B** instead of Skyfield with JPL DE440 ephemerides, so it is considerably lighter and starts faster. It also allows live time travel through past and future dates. Sun-based alarms are still missing in the web implementation.
+
+The PWA can be used directly at [astronomicalclock.eu](https://astronomicalclock.eu/) and can be installed on the Home Screen on phones and tablets.
 
 ## iPhone / iPad
 
-1. Open the web app in **Safari**(!).
+1. Open the web app in **Safari**.
 2. Tap the **Share** button.
 3. Select **Add to Home Screen**.
 4. Tap **Add**.
 
-Astronomical Sun Clock (AstrClck) will then appear on your Home Screen and can be opened directly from there.
+Astronomical Sun Clock (AstrClck) will then appear on the Home Screen and can be opened like a normal app.
 
 ## Android
 
-1. Open the web app in **Chrome** *(or Firefox)*.
-2. Tap the **three-dot menu** in the top-right corner.
-3. Select **Add to Home screen** or **Install app**, depending on your browser version. *(On Firefox: More / Add to Home screen.)* 
+1. Open the web app in **Chrome** or **Firefox**.
+2. Open the browser menu.
+3. Select **Add to Home screen** or **Install app**, depending on the browser. In Firefox, use **More / Add to Home screen**.
 4. Confirm.
 
-Astronomical Sun Clock (AstrClck) will then be available from your Home Screen or app launcher.
+Astronomical Sun Clock (AstrClck) will then be available from the Home Screen or app launcher.
 
-_P.S. Or you use the Android app from the [Store or Github](Download)._
+There is also a separate Android package of Astronomical Clock; see [Download](Download). The original Android/Python implementation is **Gordon's Sun Clock**.
 
 [Light Seasons & Light Calendar >](Light-Calendar)

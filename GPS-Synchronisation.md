@@ -1,37 +1,29 @@
 # GPS Time & Location Synchronisation
 
-Gordon's Sun Clock can optionally use **GPS** to synchronise **time** and **location**. This is primarily relevant for devices without internet access and for applications that require precise local solar timing.
+Gordon's Sun Clock can optionally use **GPS** for location and for correcting the time displayed by the app. This is mainly useful on devices without a network connection, or where precise local sunrise and sunset timing is required.
 
-> **Note:** GPS synchronisation is optional. The app works fully without it.
+> **Note:** GPS synchronisation is optional. The app works without it.
 
----
+## GPS location
 
-## Why use GPS synchronisation?
+With **Auto location** enabled, GPS provides the current coordinates used for the astronomical calculations. In Agnihotra mode this gives the app the location needed for precise local sunrise and sunset times.
 
-### For wall clocks without internet
-Devices without network access can use GPS to synchronise the system clock. This keeps your Sun Clock accurate and fully functional even offline.
+## GPS time correction
 
-### For Agnihotra practitioners
-With "Auto location" enabled, GPS determines your exact coordinates to calculate precise sunrise and sunset times for your specific location. 
+The app does **not** set or alter the Android system clock. When Auto location and Agnihotra mode are enabled, it can use GPS time as an independent reference and correct the **time shown inside Sun Clock** if the device clock is slightly wrong. This is useful for tablets that remain offline for long periods and therefore cannot synchronise their system clock through the network.
 
-At the same time, your device's system clock is synchronised with the atomic clock network via GPS. I've experienced deviations of up to 2 seconds between device time and atomic-clock time, which GPS sync automatically corrects. 
-
-The **"+" symbol** next to the Agnihotra times confirms that both the location and time sync are less than three minutes old.
-
----
+The **"+" symbol** next to the Agnihotra times indicates that the last GPS position is less than three minutes old.
 
 ## How to enable GPS synchronisation
 
-1. Open **Settings** in Sun Clock
-2. Enable **"Location/Auto-locate"**  
-3. Grant location permissions when prompted
-4. Enable **"Modes/Agnihotra (GPS)"**
-5. The app will now use GPS for time and location synchronisation
-
----
+1. Open **Settings** in Sun Clock.
+2. Enable **"Location/Auto-locate"**.
+3. Grant location permissions when prompted.
+4. Enable **"Modes/Agnihotra (GPS)"**.
+5. The app can now use GPS for location and displayed-time correction.
 
 ## Privacy & Data
 
-GPS synchronisation happens entirely on your device. No location data is transmitted or stored externally. Sun Clock collects no data.
+GPS processing for these functions happens on the device. The GPS synchronisation itself does not require location data to be sent to an external service.
 
 [Temporal Hours >](Temporal-Hours)

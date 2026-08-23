@@ -1,14 +1,14 @@
 # Gordon’s Sun Clock & Light Calendar
 
-Welcome to the documentation for **Gordon's Sun Clock** and the related **Light Seasons / Light Calendar**.
-
-The project has two main parts.
+This wiki documents the **Sun Clock** and the related **Light Seasons / Light Calendar**. The Sun Clock currently has two implementations with nearly the same function set.
 
 ## 1. Sun Clock / Astronomical Clock
 
-Gordon's Sun Clock is a single-hand clock with a dial that changes through the day and year. It shows local solar time, daylight, sunrise and sunset, and the positions of several celestial bodies while remaining readable alongside civil time.
+**Gordon's Sun Clock** is the Android/Python implementation. It uses Skyfield and JPL DE440 ephemerides for high-precision astronomical calculations.
 
-The lighter web version is called **Astronomical Clock**. It provides much of the same information in a browser, but is less suited to permanent 24/7 wall-clock use than the Android app.
+**Astronomical Sun Clock**, usually shortened to **Astronomical Clock**, is the browser/PWA implementation and is also available as a separate Android app. It performs the astronomical calculations locally in JavaScript, using VSOP87 and IAU 2000B instead of DE440. This makes it lighter and faster, and allows live time travel through past and future dates. Most functions of Gordon's Sun Clock are also available in the web version; Sun-based alarms are still missing.
+
+Both implementations use the same basic clock concept. The dial changes with location, date and the actual path of the Sun, while the displayed numeric time remains the official civil time for the selected time zone.
 
 ## 1b. FAQ – Sun Clock
 
@@ -16,29 +16,15 @@ Answers to recurring questions about the clock and its display.
 
 ## 2. Light Seasons & Light Calendar
 
-The **Light Seasons** grew out of looking at the annual day-length curve and, in particular, at how quickly daylight is changing.
-
-The familiar solstices and equinoxes are important astronomical fixed points. On the day-length curve, however, they sit near the centres of characteristic phases: the solstices at the long- and short-light extrema, where day length changes only slowly, and the equinoxes near the steepest increase and decrease.
-
-The Light Seasons focus instead on the **transitions between these modes**.
+The **Light Seasons** grew out of looking at the annual day-length curve and, in particular, at how quickly daylight is changing. The familiar solstices and equinoxes are important astronomical fixed points, but on the day-length curve they occur at characteristic points within a phase: the solstices at the long- and short-light extrema, where the daily change is close to zero, and the equinoxes near the inflection points, where daylight is increasing or decreasing most rapidly. The Light Seasons place their main boundaries at the transitions between these modes instead.
 
 The **Light Calendar** is a secondary experiment built around that structure. It expresses the light year as months and dates and adds an optional lunar index. The Light Seasons themselves can be used and observed without adopting the calendar representation.
 
----
-
 ## Why look at the year this way?
 
-Civil time and the Gregorian calendar are excellent practical tools, but they do not show much of the changing solar context directly.
+Civil time and the Gregorian calendar are practical standards, but they do not show much of the changing solar context directly. The Sun Clock and the Light Seasons make it possible to see when true local noon occurs, how much daylight remains, whether day length is changing slowly or rapidly, where the year stands within the annual light cycle, and how lunar cycles run alongside the solar year.
 
-The Sun Clock and the Light Seasons make some of that context easier to see:
-
-- when true local noon occurs;
-- how much daylight remains;
-- whether day length is changing slowly or rapidly;
-- where the year is within the annual light cycle;
-- how lunar cycles can be followed alongside the solar year.
-
-The aim is not to replace ordinary clocks or calendars. It is to make the astronomical cycle behind them easier to notice.
+They add the astronomical cycle as a visible layer alongside ordinary clocks and calendars.
 
 ---
 

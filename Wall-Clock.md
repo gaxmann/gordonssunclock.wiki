@@ -1,18 +1,18 @@
 # Wall clock
 <img src="https://github.com/gaxmann/gordonssunclock/raw/master/_gitdesign/tablet.jpg" width="250" align="right">
 
-Gordon’s Sun Clock works especially well as a living wall clock on an Android tablet. In this mode, the app stays visible continuously and shows the daily-changing solar dial as a permanent time display for your room, kitchen, hallway, studio, classroom, or public space.
+Gordon’s Sun Clock can be used as a permanent wall clock on an Android tablet. The app stays visible continuously and shows the daily-changing solar dial as the time display.
 
-Unlike a conventional wall clock, the dial is not static. It adjusts every day to your location and to the actual path of the sun. This means that the clock not only shows the official time, but also where you are within the natural course of the day.
+The dial is recalculated for the location and the actual path of the Sun. It shows the official time, but also sunrise, sunset, solar noon, twilight and the changing geometry of the solar day.
 
-### Advantages
+### What wall clock mode shows
 
 * **Living daily dial**: the clock face changes with the seasons and with your location
 * **Natural orientation**: shows the sunrise side, sunset side, solar noon, twilight, and night geometry
 * **Clear single-hand display**: calm and easy to read from a distance
 * **Always on**: suitable for a tablet mounted on a wall
 * **Useful for children and guests**: makes the movement of the sun and sky easier to understand intuitively
-* **Quiet and non-distracting**: no ads, no visual noise, no artificial “smart display” clutter
+* **No ads**: the display can remain on without advertising or unrelated content
 * **Offline-capable**: after setup, no permanent internet connection is required
 
 ## How to enable wall clock mode
@@ -24,7 +24,7 @@ Wall clock mode can be enabled in the app settings: Under **4. Functions** on th
 For wall use, the following setup is usually practical:
 
 * set the correct coordinates/place name or use location services
-* if your device supports a battery protection mode (charging only up to 60 or 80% when permanently connected), enable it — no timer is needed in that case. Otherwise, an inexpensive plug-in timer that switches the charger on for about 1–3 hours in the morning and evening works well
+* if your device supports a battery protection mode (charging only up to 60 or 80% when permanently connected), enable it; no timer is needed in that case. Otherwise, an inexpensive plug-in timer that switches the charger on for about 1–3 hours in the morning and evening works well
 * set the correct screen brightness or use your device's auto-brightness setting
 * if necessary, enable eye-friendly mode permanently or at night
 * disable alerts and sounds
@@ -43,10 +43,10 @@ The clock automatically returns to the dial after 5 minutes of inactivity, regar
 
 ## Which devices?
 
-For permanent use as a wall clock, a used Android tablet is arguably the best solution.
+For permanent use as a wall clock, a used Android tablet is the usual setup for Gordon's Sun Clock.
 
-**A used Android tablet is more than sufficient – Android 7 or later is enough (as of 2026), and suitable devices can often be found very cheaply second-hand, starting at around $50.** Examples include the Huawei MediaPad M5 (Lite) 10, Samsung Galaxy Tab A7, Lenovo Tab P11 (11.5-inch, with battery protection mode, so no plug-in timer is needed), HONOR Pad 8 (12-inch), Huawei MatePad SE 11, or Samsung Tab A SM-T510/515 (32-bit).
+**Android 7 or later is sufficient for the current main version (as of 2026), and suitable used tablets are often inexpensive.** Examples include the Huawei MediaPad M5 (Lite) 10, Samsung Galaxy Tab A7, Lenovo Tab P11 (11.5-inch, with battery protection mode, so no plug-in timer is needed), HONOR Pad 8 (12-inch), Huawei MatePad SE 11, or Samsung Tab A SM-T510/515 (32-bit).
 
-If you don't have an Android device, there is also a [web version](https://astronomicalclock.eu/).
+If you do not have an Android device, [Astronomical Sun Clock / Astronomical Clock](https://astronomicalclock.eu/) provides the lighter browser/PWA implementation with nearly the same function set.
 
 [Numpad Navigation >](Numpad-navigation)
