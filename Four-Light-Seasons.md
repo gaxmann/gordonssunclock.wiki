@@ -155,3 +155,5 @@ In the Southern Hemisphere, the annual daylight cycle runs in the opposite direc
 The astronomical points are the same; their meaning for local day length is reversed. The December solstice lies in **Light repose** in the Southern Hemisphere, while the June solstice lies in **Dark repose**.
 
 Gordon's Sun Clock does not display the Light Seasons between **18° south and 18° north latitude**. Near the equator, annual variation in day length is too small for this model to serve its intended purpose.
+
+[Astronomical Foundations >](Astronomical-Foundations)

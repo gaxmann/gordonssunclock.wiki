@@ -48,3 +48,5 @@ The next year then starts normally with **1 New February**.
 The astronomical cycle is continuous, while a calendar has to divide it into whole days.
 
 The leap logic belongs to that civil representation. It should not be confused with the Light Season boundaries themselves, which are defined directly by solar longitude and do not require a leap-year concept.
+
+[Lunar Structure >](Lunar-Structure)

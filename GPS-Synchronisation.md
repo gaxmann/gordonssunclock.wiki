@@ -34,3 +34,4 @@ The **"+" symbol** next to the Agnihotra times confirms that both the location a
 
 GPS synchronisation happens entirely on your device. No location data is transmitted or stored externally. Sun Clock collects no data.
 
+[Temporal Hours >](Temporal-Hours)

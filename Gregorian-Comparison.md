@@ -53,3 +53,5 @@ The Gregorian calendar contains no lunar count as part of its ordinary date nota
 The Light Calendar experiment also offers a separate lunar index. This is optional and does not alter the solar structure of the Light Seasons or the twelve Light Months.
 
 See [Lunar Structure](Lunar-Structure) and [Moon-Night-Notation](Moon-Night-Notation).
+
+[Year Start and Leap Logic >](Year-Start-and-Leap-Logic)

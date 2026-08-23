@@ -6,4 +6,4 @@ Detailed instructions of the settings are available externally:
 
 ---
 
-
+[GPS Synchronisation >](GPS-Synchronisation)

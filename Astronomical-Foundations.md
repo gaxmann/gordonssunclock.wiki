@@ -112,3 +112,5 @@ The astronomical definition and the civil date should therefore remain separate:
 - **315° solar longitude** defines the boundary;
 - **1 New February** is the Light Calendar date assigned to it;
 - in the Gregorian calendar this normally corresponds to **3 or 4 February**.
+
+[Light through the Year >](Light-Through-the-Year)

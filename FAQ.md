@@ -71,3 +71,4 @@ Objects that appear higher on the screen are higher above the horizon. Objects o
 
 The dial shows the sky as a cylindrical silhouette. Because a 3-D sky is mapped onto a flat screen, distances near the left and right edges appear compressed compared to reality.
 
+[The Dial >](The-Dial)

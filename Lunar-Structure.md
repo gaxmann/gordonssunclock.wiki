@@ -69,3 +69,5 @@ This display rule is separate from the 12:00 UTC rule used to assign the astrono
 The lunar index provides an additional way to follow the Moon without changing the solar basis of the Light Calendar.
 
 It can be ignored completely when only the Light Seasons or Light Months are of interest.
+
+[Moon-Night Notation >](Moon-Night-Notation)

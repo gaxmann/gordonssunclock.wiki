@@ -77,3 +77,5 @@ Their simplest use is observational: knowing where the Sun is in its annual cycl
 The dates repeat only approximately from year to year. The weather does not repeat, and neither does vegetation. The astronomical cycle does.
 
 That makes the Light Seasons a reference against which the changing character of individual years can be noticed.
+
+[Climate and Phenology >](Climate-and-Phenology)

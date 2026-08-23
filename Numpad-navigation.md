@@ -44,3 +44,5 @@ Time control mode only works on the dial page.
 | `4` / `6` | Move time backward / forward by 1 day |
 | `7` / `9` | Move time backward / forward by 28 days |
 | `Enter` | Reset clock = exit all modes and return to the centred dial |
+
+[Voices on Sun Clock >](Voices-on-Sun-Clock)

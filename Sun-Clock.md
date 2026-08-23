@@ -38,3 +38,5 @@ The sun's path functions as a clock face: hour marks indicate the time of day. A
 I've lived with this clock for seven years. It taught me to connect more with natural rhythms. The changing paths of sun and moon show me how short winter days are, how lunar phases work, etc. I recognize the angle of sunlight and see the starry sky.
 
 This app is my gift to the world.
+
+[The Dial >](The-Dial)

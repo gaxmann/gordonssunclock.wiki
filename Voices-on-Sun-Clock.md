@@ -47,4 +47,6 @@ What users are saying about Gordon's Sun Clock:
 
 ---
 
-Additional feedback is welcome via [Play Store](https://play.google.com/store/apps/details?id=de.ax12.zunclock) reviews or by email (address in the app). 
+Additional feedback is welcome via [Play Store](https://play.google.com/store/apps/details?id=de.ax12.zunclock) reviews or by email (address in the app).
+
+[Download >](Download)

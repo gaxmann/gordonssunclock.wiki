@@ -84,3 +84,7 @@ Historical background is based on the following references:
 
 - Latein-Grammatik.at – *Tages- und Nachteinteilung*  
   https://www.latein-grammatik.at/Tageseinteilung.htm
+
+[Wall Clock >](Wall-Clock)
+
+[The Four Light Seasons >](Four-Light-Seasons)

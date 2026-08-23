@@ -61,3 +61,5 @@ For conversion to Gregorian dates, the calculated calendar in Gordon's Sun Clock
 ## Purpose
 
 The Light Months make the Light Seasons readable in a familiar month-and-day form. They are intentionally secondary to the Light Seasons themselves. Nothing in the astronomical or observational idea requires replacing ordinary Gregorian dates.
+
+[Gregorian Comparison >](Gregorian-Comparison)

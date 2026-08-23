@@ -23,3 +23,5 @@ Astronomical Sun Clock (AstrClck) will then appear on your Home Screen and can b
 Astronomical Sun Clock (AstrClck) will then be available from your Home Screen or app launcher.
 
 _P.S. Or you use the Android app from the [Store or Github](Download)._
+
+[Light Seasons & Light Calendar >](Light-Calendar)

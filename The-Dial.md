@@ -6,3 +6,4 @@ Detailed documentation of the dial is available externally:
 
 ---
 
+[Setup >](Instructions)

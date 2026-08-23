@@ -36,3 +36,5 @@ I hope you enjoy this clock and that it helps you reconnect with your local sola
 ## Appreciation
 
 I provide *Gordon's Sun Clock* free of charge. Simply enjoy it. If you would like to express your appreciation, you can do so here: <a href="https://axmann.eu/suhr.php?lg=en" target="_blank">Homepage</a>
+
+[Web app >](Web-app)

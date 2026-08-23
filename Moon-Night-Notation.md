@@ -60,3 +60,7 @@ The notation is intended to answer four simple questions at once:
 - How long is this cycle?
 
 It is an optional companion to the solar Light Calendar rather than a separate calendar system.
+
+[Calendar Representation >](Calendar-Representation)
+
+[Light Calendar >](Light-Calendar)
