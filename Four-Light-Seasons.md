@@ -32,15 +32,6 @@ The following dates are approximate. Solar longitude is the definition; the corr
 | **4b. Dark repose** | 240°–300° | **22/23 November – 20/21 January** |
 | **4c. Departure from darkness** | 300°–315° | **20/21 January – 3/4 February** |
 
-The older, simpler approximation used in this project was:
-
-- Waxing light: about **4 February – 4 May**
-- light season: about **5 May – 6 August**
-- Waning light: about **7 August – 7 November**
-- dark season: about **8 November – 3 February**
-
-Both descriptions refer to the same solar-longitude boundaries; the first simply shows the normal one-day variation more explicitly.
-
 ## 1. Waxing light
 
 **315° to 45°**
