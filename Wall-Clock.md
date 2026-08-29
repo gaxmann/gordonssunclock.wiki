@@ -45,7 +45,7 @@ The clock automatically returns to the dial after 5 minutes of inactivity, regar
 
 For permanent use as a wall clock, a used Android tablet is the usual setup for Gordon's Sun Clock.
 
-**Android 7 or later is sufficient for the current main version (as of 2026), and suitable used tablets are often inexpensive.** Examples include the Huawei MediaPad M5 (Lite) 10, Samsung Galaxy Tab A7, Lenovo Tab P11 (11.5-inch, with battery protection mode, so no plug-in timer is needed), HONOR Pad 8 (12-inch), Huawei MatePad SE 11, or Samsung Tab A SM-T510/515 (32-bit).
+**Android 7 or later is sufficient for the current main version (as of 2026), and suitable used tablets are often inexpensive.** Examples include the Huawei MediaPad M5 (Lite) 10, Samsung Galaxy Tab A7, Lenovo Tab P11 (11.5-inch, with battery protection mode), HONOR Pad 8 (12-inch, with battery protection mode), Huawei MatePad SE 11, or Samsung Tab A SM-T510/515 (32-bit). – _Devices with battery protection mode don't need a plug-in timer._
 
 If you do not have an Android device, [Astronomical Sun Clock / Astronomical Clock](https://astronomicalclock.eu/) provides the lighter browser/PWA implementation with nearly the same function set.
 
