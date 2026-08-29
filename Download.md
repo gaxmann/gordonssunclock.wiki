@@ -19,7 +19,7 @@ Current release notes: <a href="https://github.com/gaxmann/gordonssunclock/blob/
 
 ## Astronomical Sun Clock
 
-**Astronomical Sun Clock**, usually shortened to **Astronomical Clock**, is the browser/PWA implementation. It provides nearly the same functions, but uses local JavaScript calculations with VSOP87 and IAU 2000B instead of carrying JPL DE440 ephemerides. This makes it lighter and faster; live time travel is available directly in the running clock. Sun-based alarms are still missing.
+**Astronomical Clock** is the browser/PWA implementation. It provides nearly the same functions, but uses local JavaScript calculations with VSOP87 and IAU 2000B instead of carrying JPL DE440 ephemerides. This makes it lighter and faster; live time travel is available directly in the running clock. Sun-based alarms are still missing.
 
 4. **Astronomical Clock, Android app**  
    The web implementation is also available as a separate Android app and is currently in closed Google Play testing.
