@@ -17,7 +17,7 @@ The Sun Clock is available in two closely related implementations. Both are free
 
 Current release notes: <a href="https://github.com/gaxmann/gordonssunclock/blob/master/WHATSNEW.md" target="_blank">compact What's New</a>, <a href="https://github.com/gaxmann/gordonssunclock/blob/master/CHANGELOG.md" target="_blank">detailed changelog</a>.
 
-## Astronomical Sun Clock / Astronomical Clock
+## Astronomical Sun Clock
 
 **Astronomical Sun Clock**, usually shortened to **Astronomical Clock**, is the browser/PWA implementation. It provides nearly the same functions, but uses local JavaScript calculations with VSOP87 and IAU 2000B instead of carrying JPL DE440 ephemerides. This makes it lighter and faster; live time travel is available directly in the running clock. Sun-based alarms are still missing.
 
