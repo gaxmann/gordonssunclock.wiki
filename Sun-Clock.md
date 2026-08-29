@@ -15,7 +15,7 @@ The Sun's path also carries the civil hour marks. This allows official time and 
 - location-dependent astronomical dial, usable worldwide;
 - offline operation after setup, apart from optional online functions such as weather;
 - time travel through past and future dates;
-- **eight major meteor showers**, with viewing area and radiant;
+- **major meteor showers**, with viewing area and radiant;
 - optional Agnihotra times with countdown and GPS time correction;
 - optional near-term weather analysis and a collapsible nine-day outlook;
 - temporal hours, with twelve unequal daylight hours and the historical four night watches, plus an optional twelve-part night display;
