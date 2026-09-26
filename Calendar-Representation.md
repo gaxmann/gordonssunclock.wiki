@@ -3,7 +3,7 @@
 A simplified web representation of the Light Calendar is available here:
 
 - **[PHP Light Calendar](https://axmann.eu/solkal.php?lg=en)**
-- **[Astronomical Clock](https://astronomicalclock.eu/?pg=data)**, direct link to data page with Sun and Moon calendar notation 
+- **[Astronomical Clock](https://astronomicalclock.eu/?pg=data)**, direct link to data page with Sun and Moon calendar notation _(enter your location on page 2)_
 
 The PHP calendar is useful as an interactive view of the Light Calendar. It shows the structure of a complete Light Year without requiring the calendar to be used as an everyday date system.
 
