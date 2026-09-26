@@ -32,6 +32,10 @@ A moon night ends at **sunrise**. For assigning a New Moon or Full Moon event to
 - before **12:00 local time** → night of the preceding day;
 - at or after **12:00 local time** → night of the same day.
 
+## Why the cycle ends with New Moon
+
+The New Moon is the last night of the lunar cycle. With the nearest-night rule, a phase is assigned to the closest night using local noon as the boundary. If New Moon were night 1, the new cycle could begin in the morning before conjunction had even occurred. Ending the cycle with New Moon avoids this: night 1 is the first night after the cycle’s turning point.
+
 ## Notation
 
 The compact notation is:
