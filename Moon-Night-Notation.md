@@ -2,62 +2,84 @@
 
 The notation **Μx·y (p/z)** describes a position within the current lunar cycle.
 
-It uses nights rather than civil days because a night provides a useful observational unit for the Moon. This is a presentation choice, not a statement that the Moon is only a night-time object; the Moon is of course also visible during daylight.
+It works like a date expressed in nights rather than civil days:
 
-## Μx – lunar cycle number
+- **x** = lunar month of the year;
+- **y** = night of that lunar month;
+- **p** = full-moon night;
+- **z** = new-moon night and final night of the lunar month.
 
-**Μx** identifies the lunar cycle assigned to the selected reference year.
+A moon night ends at **sunrise**.
 
-The reference can be either the Gregorian year or the Light Year. The cycle itself is astronomical and does not follow civil calendar months.
+## Μx – lunar month of the year
 
-The normal sequence is **M1–M13**. The boundary markers **M0** and, occasionally, **M14** are explained on [Lunar Structure](Lunar-Structure).
+**Μx** identifies the lunar cycle by the full moon assigned to the selected reference year.
 
-## ·y – night within the cycle
+**M1** is the cycle containing the first full moon of that year, **M2** the cycle containing the second full moon, and so on.
 
-The number after the dot gives the current night of the lunar cycle.
+The reference can be either the Gregorian year or the Light Year. The Light Year begins approximately at the **beginning of February**, not on 1 January.
+
+The normal sequence is **M1–M13**. The boundary markers **M0** and, where required, **M14** are explained on [Lunar Structure](Lunar-Structure).
+
+Because the M-number is year-relative, it can change when a lunar cycle crosses the year boundary even though the astronomical cycle and its night count continue. For example:
+
+`M14·20 → M0·21`
+
+## ·y – night within the lunar month
+
+The number after the dot gives the current moon night.
+
+The astronomical cycle still runs from one new moon to the next, but the numbered nights are defined so that the lunar month **ends with the new moon**:
+
+- the night after the starting new moon is **night 1**;
+- the next new moon is the **last night** of the lunar month, night **29 or 30**.
+
+The starting new moon is therefore **not** night 1.
 
 For example:
 
-- **Μ3·1** – first night of the third lunar cycle;
-- **Μ3·12** – twelfth night of the same cycle.
+- **Μ3·1** – first numbered night after the starting new moon;
+- **Μ3·8** – eighth night of the same lunar month.
 
-For the displayed notation, a night ends at **sunrise**. This keeps an event that occurs after civil midnight but before sunrise within the same observational night.
+For the displayed notation, a night ends at **sunrise**.
 
-## (p/z) – full moon and cycle length
+## (p/z) – full moon and new moon
 
-The values in parentheses describe two properties of the current cycle.
+The values in parentheses locate the full moon and the ending new moon within the current lunar month.
 
-**p** is the night on which the full moon occurs.
+**p** is the moon night on which the full moon occurs.
 
-**z** is the total number of nights in the lunar cycle, normally 29 or 30.
+**z** is the moon night on which the next new moon occurs. It is also the final night of the lunar month and is therefore normally **29 or 30**.
 
 For example:
 
-**Μ5·12 (16/30)**
+**Μ3·8 (15/29)**
 
 means that the current night is:
 
-- in lunar cycle **Μ5**;
-- night **12** of that cycle;
-- the full moon is on night **16**;
-- the cycle contains **30 nights**.
+- in lunar month **Μ3**, the cycle containing the 3rd full moon of the reference year;
+- moon night **8**;
+- the full moon is on moon night **15**;
+- the new moon is on moon night **29**, which is also the last night of the cycle.
 
 ## New-moon boundary
 
 The astronomical new moon is an instant and does not necessarily occur at a civil-day boundary.
 
-For assigning the first calendar night of a lunar cycle, the implementation uses the rule described on [Lunar Structure](Lunar-Structure): a new moon before 12:00 UTC is assigned to the preceding day/night; a new moon at or after 12:00 UTC is assigned to the same day/night.
+For assigning the new-moon event to a civil night, the implementation uses the rule described on [Lunar Structure](Lunar-Structure): a new moon before 12:00 UTC is assigned to the preceding day/night; a new moon at or after 12:00 UTC is assigned to the same day/night.
 
-This rule defines the cycle for the notation. The real-time night counter can still change at sunrise.
+That assigned new-moon night is the **last numbered night of the ending lunar month**. The following moon night is **night 1** of the next lunar month.
+
+The real-time moon-night counter changes at **sunrise**.
 
 ## What the notation is for
 
-The notation is intended to answer four simple questions at once:
+The notation answers four questions at once:
 
-- Which lunar cycle of the year is this?
-- Which night of that cycle is it?
-- On which night is the full moon?
-- How long is this cycle?
+- Which lunar month of the year is this?
+- Which moon night is it?
+- On which moon night is the full moon?
+- On which moon night is the new moon and the lunar month complete?
 
 It is an optional companion to the solar Light Calendar rather than a separate calendar system.
 
