@@ -48,4 +48,3 @@ The following night belongs to the next lunar month and is **moon night 1**.
 
 [Calendar Representation >](Calendar-Representation)
 
-[Light Calendar >](Light-Calendar)
