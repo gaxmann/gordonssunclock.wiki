@@ -1,86 +1,74 @@
 # Lunar Structure (M0–M14)
 
-The Light Calendar uses a simple and continuous lunar index. The astronomical lunar cycle remains unchanged: it runs from one **astronomical new moon** to the next. For year assignment and M-numbering, however, the cycle is anchored to its **full moon**.
+The lunar structure is based on the astronomical cycle from **New Moon to New Moon**.
 
-The lunar cycles can be indexed relative to either the **Gregorian year** or the **Light Year**. The regular moons of a year are numbered **M1–M13**. The boundary markers **M0** and, where required, **M14** keep the notation continuous across a year boundary.
+Each cycle is assigned to a lunar month **M0–M14** according to its position within the year. The regular lunar months are identified by their full moons.
 
-The lunar index is not a separate lunar calendar. It is a notation layer within the Light Calendar.
+## Lunar months
 
----
+**M1** is the lunar cycle containing the first full moon of the year, **M2** the cycle containing the second full moon, and so on.
 
-## Basic Structure
+For the Light Calendar, the relevant year is the **Light Year**, whose year boundary lies around the beginning of February. Gregorian lunar months use the Gregorian year boundary on 1 January.
 
-The astronomical cycle runs from one new moon to the next. The astronomical calculation itself is not altered by the calendar notation.
+The astronomical lunar cycle itself is independent of the year boundary. A cycle may continue across the boundary without restarting its moon-night count.
 
-For assigning a new-moon event to a civil night, the implementation uses the 12:00 UTC rule:
-
-- a new moon before 12:00 UTC is assigned to the preceding day/night;
-- a new moon at or after 12:00 UTC is assigned to the same day/night.
-
-The numbered moon nights are then defined as follows:
-
-- the night **after** the starting new moon is **night 1**;
-- the **next new moon** is the **last numbered night** of the cycle, night **29 or 30**.
-
-The cycle therefore still contains **29 or 30 numbered nights**. Only the numbering relative to the new-moon boundary changes.
-
-For example, if the full moon falls on what was previously counted as night 16, it is now displayed as night 15.
-
----
-
-## Assigning a Moon to a Year
-
-The M-number is determined by the full moon of the cycle.
-
-**M1** is the cycle containing the first full moon of the selected reference year, **M2** the cycle containing the second full moon, and so on.
-
-For the Gregorian system, the reference-year boundary is **1 January**. For the Light Calendar, the Light Year begins approximately at the **beginning of February**.
-
-An astronomical lunar cycle can cross either year boundary. Its moon-night count continues without interruption, while its year-relative M-number can change.
-
-For example:
+Example:
 
 `M14·20 → M0·21`
 
-The astronomical cycle is the same on both sides of the boundary. Only the year-relative M-label changes; the moon-night number continues.
+The lunar cycle continues from moon night 20 to moon night 21 while its year-relative M-number changes.
 
----
+## M0
 
-## M0 at the Year Boundary
+**M0** denotes the remaining part of a lunar cycle at the beginning of a year when the full moon of that cycle already occurred in the preceding year.
 
-**M0** represents the remaining part of a lunar cycle whose full moon already occurred in the previous reference year.
+M0 therefore contains no full moon.
 
-It is therefore a partial cycle at the beginning of the new year and contains **no full moon**.
+Its moon-night count continues from the same astronomical cycle.
 
-The moon-night count is not restarted when the year changes to M0.
+## M14
 
----
+**M14** is the corresponding boundary designation at the end of a year where required by the continuous lunar sequence.
 
-## M14 at the Year Boundary
+A transition from M14 to M0 does not start a new astronomical lunar cycle and does not reset the moon-night count.
 
-**M14** is an occasional boundary label used at the end of a reference year where required by the continuous lunar sequence.
+## Moon nights
 
-Like M0, it does not alter the astronomical cycle. A change of M-number at the year boundary does not reset the moon-night count.
+A lunar month contains **29 or 30 moon nights**.
 
----
+- The night after New Moon is **moon night 1**.
+- Counting continues through the lunar cycle.
+- The next New Moon is **moon night 29 or 30** and closes the lunar month.
 
-## Example Notation
+A moon night ends at **sunrise**.
 
-`Μ3·8 (15/29)`
+For assigning a New Moon or Full Moon event to a night, the **local time** of the event is used:
 
-This means:
+- before **12:00 local time** → night of the preceding day;
+- at or after **12:00 local time** → night of the same day.
 
-- **Μ3** – the cycle containing the **3rd full moon** of the reference year;
-- **·8** – the current night is **moon night 8**;
-- **15** – the full moon is on **moon night 15**;
-- **29** – the new moon is on **moon night 29**, which is also the **last night of the cycle**.
+## Notation
 
-For real-time display, a moon night ends at **sunrise**.
+The compact notation is:
 
----
+`Mx·y (p/z)`
 
-## Purpose
+where:
 
-The lunar index provides a compact way to show the current lunar cycle, the current moon night, the full-moon night, and the new-moon night without changing the solar structure of the Light Calendar.
+- **x** = lunar month of the year;
+- **y** = current moon night;
+- **p** = full-moon night;
+- **z** = New-Moon night and final moon night of the lunar month.
+
+Example:
+
+`M3·8 (15/29)`
+
+means:
+
+- **M3** — the lunar cycle containing the third full moon of the year;
+- **·8** — moon night 8;
+- **15** — the full moon occurs on moon night 15;
+- **29** — the New Moon occurs on moon night 29 and closes the lunar month.
 
 [Moon-Night Notation >](Moon-Night-Notation)
