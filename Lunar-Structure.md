@@ -64,6 +64,6 @@ means:
 
 > ## Relation to the Chinese calendar
 
-> Although independently defined, M1 usually falls on the same lunation as month 1 of the traditional Chinese calendar. In a comparison over 1901–2100, the underlying lunation coincided in about 95% of years. In some years, particularly when Chinese New Year falls late, the preceding full moon already lies within the new Light Year and M1 is therefore one lunation earlier. (Civil dates may additionally differ because the Light Calendar uses local astronomical time and counts moon nights rather than civil days.)
+> Interestingly, although independently defined, M1 usually falls on the same lunation as month 1 of the traditional Chinese calendar. In a comparison over 1901–2100, the underlying lunation coincided in about 95% of years. In some years, particularly when Chinese New Year falls late, the preceding full moon already lies within the new Light Year and M1 is therefore one lunation earlier. (Civil dates may additionally differ because the Light Calendar uses local astronomical time and counts moon nights rather than civil days.)
 
 [Moon-Night Notation >](Moon-Night-Notation)
