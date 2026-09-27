@@ -44,7 +44,8 @@ The light and dark plateaus are divided into **Arrival**, **Repose** and **Depar
 
 - Arrival in light: **45°–60°**
 - Light repose: **60°–120°**
-- Departure from light: **120°–135°**
+- Departure from light: **120°–135°**  
+>      
 - Arrival in darkness: **225°–240°**
 - Dark repose: **240°–300°**
 - Departure from darkness: **300°–315°**
