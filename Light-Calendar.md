@@ -2,7 +2,7 @@
 
 The **Light Seasons** came first. They grew out of examining the annual day-length curve and its changing slope. On that curve, the conventional astronomical season boundaries fall at characteristic points within a phase: the solstices are the extrema, where day length changes only slowly, while the equinoxes lie near the inflection points, where day length changes particularly quickly. 
 
-The Light Seasons instead place their boundaries between these characteristic points. The phase names refer to the dominant character of each quarter of the solar year, not to the exact onset of increasing or decreasing daylight. In the current definition these transitions are expressed as fixed solar longitudes. For the Northern Hemisphere, the four main boundaries are:
+The Light Seasons instead define their boundaries around the characteristic behaviour of daylight, rather than placing them at the extrema or inflection points themselves. The phase names refer to the dominant character of each quarter of the solar year, not to the exact onset of increasing or decreasing daylight. In the current definition these transitions are expressed as fixed solar longitudes. For the Northern Hemisphere, the four main boundaries are:
 
 - **315°**, start of Waxing light, around **3–4 February**;
 - **45°**, start of the light season, around **5–6 May**;
