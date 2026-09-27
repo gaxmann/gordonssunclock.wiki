@@ -52,6 +52,6 @@ For permanent use as a wall clock, a used Android tablet is the usual setup for 
 Astronomical Clock provides the lighter browser/PWA implementation with nearly the same function set as Gordon's Sun Clock. Give it a try.
 
 - Use the Astronomical Clock directly from [Play Store](https://play.google.com/store/apps/details?id=eu.astronomicalclock.live) 
-- Or the web app for other operating systems: [Web app / Astronomical Clock](https://astronomicalclock.eu/) 
+- For all other operating systems, use the web app / PWA: [Web app / Astronomical Clock](https://astronomicalclock.eu/) 
 
 [Numpad Navigation >](Numpad-navigation)
