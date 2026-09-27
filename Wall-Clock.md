@@ -47,9 +47,11 @@ For permanent use as a wall clock, a used Android tablet is the usual setup for 
 
 **Android 7 or later is sufficient for the current main version (as of 2026), and suitable used tablets are often inexpensive.** Examples include the Huawei MediaPad M5 (Lite) 10, Samsung Galaxy Tab A7, Lenovo Tab P11 (11.5-inch, with battery protection mode), HONOR Pad 8 (12-inch, with battery protection mode), Huawei MatePad SE 11, or Samsung Tab A SM-T510/515 (32-bit). – _Devices with battery protection mode don't need a plug-in timer._
 
+## Astronomical Clock
+
+Astronomical Clock provides the lighter browser/PWA implementation with nearly the same function set as Gordon's Sun Clock. Give it a try.
+
 - Use the Astronomical Clock directly from [Play Store](https://play.google.com/store/apps/details?id=eu.astronomicalclock.live) 
 - Or the web app for other operating systems: [Web app / Astronomical Clock](https://astronomicalclock.eu/) 
-
-Astronomical Clock provides the lighter browser/PWA implementation with nearly the same function set as Gordon's Sun Clock.
 
 [Numpad Navigation >](Numpad-navigation)
