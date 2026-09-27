@@ -20,10 +20,10 @@ In the current definition, the four main Light Seasons are four equal 90° secti
 
 | Phase | Solar longitude | Approximate Gregorian start date |
 | --- | ---: | --- |
-| Waxing light | **315°–45°** | **3–4 February** |
-| light season | **45°–135°** | **5–6 May** |
-| Waning light | **135°–225°** | **7–8 August** |
-| dark season | **225°–315°** | **7–8 November** |
+| Waxing light | **315°–45°** | 3–4 February |
+| light season | **45°–135°** | 5–6 May |
+| Waning light | **135°–225°** | 7–8 August |
+| dark season | **225°–315°** | 7–8 November |
 
 The familiar astronomical points lie in the middle of them:
 
