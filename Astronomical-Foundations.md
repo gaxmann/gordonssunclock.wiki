@@ -10,22 +10,22 @@ The solstices are the extrema of the curve. At the summer solstice day length is
 
 This is the basic reason for the Light Season model. In the conventional astronomical seasons, a new season begins at a solstice or equinox. On the day-length curve, however, these are not transition points between the main modes of change. A solstice is the centre of the long-light or dark repose, while an equinox lies near the centre of the rapid waxing or waning phase. If the seasons are read in terms of daylight behaviour, the familiar astronomical boundaries fall inside the phases rather than between them.
 
-The Light Seasons place their main boundaries at the transitions between those modes.
+The Light Seasons instead place their boundaries to characterise the light seasons rather than at the extrema or inflection points themselves. The phase names refer to the dominant character of each quarter of the solar year, not to the exact onset of increasing or decreasing daylight.
 
 ## Development of the model
 
-The model was first developed by examining the annual day-length curve and its changing slope. In the first version, the four main Light Season boundaries were defined as **time-based midpoints between the solstices and equinoxes**. The light and dark plateaus were then divided into Arrival, Repose and Departure by percentage divisions chosen from the observed shape and slope of the curve.
+The model was first developed using time-based midpoints between the solstices and equinoxes. This earlier approach was later replaced by the current definition based on the Sun's **apparent ecliptic longitude**.
 
-The definition was later changed from elapsed time to the Sun's **apparent ecliptic longitude**. This removed the dependence on unequal and year-dependent time intervals between the astronomical fixed points and gave the current angular structure. The four main boundaries are exactly halfway, in solar longitude, between the equinoxes and solstices:
+In the current definition, the four main Light Seasons are four equal 90° sections of solar longitude:
 
-| Transition | Solar longitude | Approximate Gregorian date |
+| Phase | Solar longitude | Approximate Gregorian start date |
 | --- | ---: | --- |
-| start of Waxing light | **315°** | **3–4 February** |
-| start of the light season | **45°** | **5–6 May** |
-| start of Waning light | **135°** | **7–8 August** |
-| start of the dark season | **225°** | **7–8 November** |
+| Waxing light | **315°–45°** | **3–4 February** |
+| light season | **45°–135°** | **5–6 May** |
+| Waning light | **135°–225°** | **7–8 August** |
+| dark season | **225°–315°** | **7–8 November** |
 
-The familiar astronomical points lie between them:
+The familiar astronomical points lie in the middle of them:
 
 | Astronomical point | Solar longitude | Role in the light curve |
 | --- | ---: | --- |
@@ -34,7 +34,7 @@ The familiar astronomical points lie between them:
 | September equinox | **180°** | near strongest negative slope |
 | winter solstice | **270°** | lower extremum, slope ≈ 0 |
 
-Together, the four transitions and the four familiar astronomical points form a sequence in steps of 45° around the ecliptic. The finer Light Season phases use additional 15° boundaries around the two repose phases.
+Together, the four Light Season boundaries and the four familiar astronomical points form a sequence in steps of 45° around the ecliptic. The finer Light Season phases use additional 15° boundaries around the two repose phases.
 
 Only after the model had been converted to solar longitude did the correspondence with the Chinese **Jieqi** become apparent. Jieqi divide the solar year into 15° steps, and the four main Light Season boundaries coincide with **Lichun, Lixia, Liqiu and Lidong**, the traditional beginnings of spring, summer, autumn and winter. The Jieqi system was not used to construct the Light Seasons; the correspondence was noticed afterwards.
 
@@ -50,7 +50,7 @@ The light and dark plateaus are divided into **Arrival**, **Repose** and **Depar
 - Dark repose: **240°–300°**
 - Departure from darkness: **300°–315°**
 
-These names refer to the slope and shape of the light curve rather than to temperature or conventional season names. The central repose phases contain the solstices; Waxing light and Waning light contain the equinoxes.
+These names refer to the slope and shape of the light curve rather than to temperature or conventional season names. The central repose phases are centred on the solstices; Waxing light and Waning light are centred on the equinoxes.
 
 ## Solar longitude
 
