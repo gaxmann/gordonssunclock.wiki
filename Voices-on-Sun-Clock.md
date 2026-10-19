@@ -3,12 +3,12 @@
 What users are saying about Gordon's Sun Clock:
 
 - *"This is genuinely fascinating – I love how you've blended technology with such a natural, almost poetic perspective on time. It feels like a reminder that we're all still connected to the rhythms of the universe, even in our busy modern lives", That, Reddit, 2025*
-- *"This is so cool! I downloaded it and I love it", Akai, Reddit, 2025*
+- *"First I was like 'dafuq?' Now I quite like the idea", Adhesive, Reddit, 2025*
 - *"This is incredibly intuitive – you don't even need to be explained how it works to understand how it works", fkih, Reddit, 2025*
 - *"The app got me thinking about the relation between clock time and what I actually see outside", Havea, Reddit, 2025*
 - *"At home, the old tablet will be reactivated again shortly. Great job!", Frag, Reddit, 2025*
+- *"This is so cool! I downloaded it and I love it", Akai, Reddit, 2025*
 - *"This is a beautiful little app, well done! I appreciate your insightful representations of time in the context of our astronomical neighborhood", smaug, Reddit, 2025*
-- *"First I was like 'dafuq?' Now I quite like the idea", Adhesive, Reddit, 2025*
 - *"Thank you very much. An app as it should be. Functional, simple and ad-free", Ftoth, 2025*
 - *"Heard about this app on kivy Reddit. Love it, very simple and informative", Terry, 2025*
 - *"I live in China, and with the single time zone, it's often hard to know when the sun rises at a certain location. That's why I love this app", prana, 2025*
