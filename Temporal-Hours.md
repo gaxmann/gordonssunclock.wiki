@@ -14,7 +14,7 @@ The system therefore describes progress through the actual daylight period rathe
 
 Sun Clock counts temporal hours from **0.0 to 11.9**. The first hour begins at sunrise, but the hour number refers to the hour that has been completed. When the sixth hour is announced at **6.0**, six temporal hours have elapsed; values from **6.1 to 6.9** describe progress towards the seventh completed hour.
 
-This is also the reason for the approximate quarter-hour notation used by the app, for example **6.2ἡ ≈ ¼7**. This way of naming time has survived until today. Russian, for example, uses четверть второго (“a quarter of the second”) for 1:15. Hungarian preserves the system even more completely: “negyed hat = quarter six”, “half six” and “three quarters six” mean 5:15, 5:30 and 5:45. Similar forms survive in German dialects and other Central and Eastern European languages.
+This is also the reason for the approximate quarter-hour notation used by the app, for example **6.2ἡ ≈ ¼7**. This way of naming time has survived until today. Russian, for example, uses четверть второго (“a quarter of the second”) for 1:15. Hungarian preserves the system even more completely: “negyed hat = quarter six”, “half six” and “three quarters six” mean 5:15, 5:30 and 5:45. Similar forms survive in German dialects (Dreiviertel Zwei) and other Central and Eastern European languages.
 
 ## Sun Clock notation
 
