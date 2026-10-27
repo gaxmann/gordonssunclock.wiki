@@ -51,7 +51,7 @@ The temporal-hour display provides a second reading of the day alongside officia
 Historical background is based on the following references:
 
 - Imperium Romanum, Zeitmessung  
-  https://www.imperiumromanum.com/kultur/kalender/kalender_zeitmessung_01.htm
+  http://www.imperiumromanum.com/kultur/kalender/kalender_zeitmessung_01.htm
 
 - Nabkal, Die Temporalstunden  
   http://www.nabkal.de/tag.html
