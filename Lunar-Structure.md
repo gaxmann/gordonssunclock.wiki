@@ -27,7 +27,7 @@ The arrows mark the year boundary. The moon-night count continues without interr
 A lunar month contains **29 or 30 moon nights**.
 
 - The night after New Moon is **moon night 1**.
-- The next New Moon is **moon night 29 or 30** and closes the lunar month. It's night is listed in brackets after the moondate.
+- The next New Moon is **moon night 29 or 30** and closes the lunar month. Its night is listed in brackets after the moondate.
 
 A moon night ends at **sunrise**. For assigning a New Moon or Full Moon event to a night, the **local time** of the event is used:
 
