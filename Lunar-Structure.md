@@ -1,24 +1,26 @@
-# Lunar Structure (M0–M14)
+# Lunar Structure (Μ1–Μ13 and Π)
 
-The lunar structure is based on the astronomical cycle from **New Moon to New Moon**. Each cycle is assigned to a lunar month **M0–M14** according to its position within the year. The regular lunar months are identified by their full moons.
+The lunar structure is based on the astronomical cycle from **New Moon to New Moon**. The regular lunar months **Μ1–Μ13** are identified by their full moons within the year. **Π** denotes the part of a lunar cycle at a year boundary that contains no full moon within that year.
 
 ## Lunar months
 
-**M1** is the lunar cycle containing the first full moon of the year, **M2** the cycle containing the second full moon, and so on. For the Light Calendar, the relevant year is the **Light Year**, whose year boundary lies around the beginning of February. Gregorian lunar months use the Gregorian year boundary on 1 January.
+**Μ1** is the lunar cycle containing the first full moon of the year, **Μ2** the cycle containing the second full moon, and so on. For the Light Calendar, the relevant year is the **Light Year**, whose year boundary lies around the beginning of February. Gregorian lunar months use the Gregorian year boundary on 1 January.
 
-The astronomical lunar cycle itself is independent of the year boundary. A cycle may continue across the boundary without restarting its moon-night count. Example:
+The astronomical lunar cycle itself is independent of the year boundary. A cycle may continue across the boundary without restarting its moon-night count. If the full moon occurred in the preceding year:
 
-`M14·20 → M0·21`
+`Μ13·23 (15/29) → Π·24 (15/29)`
 
-The lunar cycle continues from moon night 20 to moon night 21 while its year-relative M-number changes.
+If the full moon occurs in the following year:
 
-## M0
+`Π·3 (15/29) → Μ1·4 (15/29)`
 
-**M0** denotes the remaining part of a lunar cycle at the beginning of a year when the full moon of that cycle already occurred in the preceding year. M0 therefore contains no full moon. Its moon-night count continues from the same astronomical cycle.
+The arrows mark the year boundary. The moon-night count continues without interruption in both cases.
 
-## M14
+## Π — year-boundary section
 
-**M14** is the corresponding boundary designation at the end of a year where required by the continuous lunar sequence.
+**Π**, from Ancient Greek *πέρας* (boundary, end), denotes the part of a lunar cycle that contains no full moon within the respective year. It occurs either at the end of a year, before the full moon in the following year, or at the beginning of a year, after the full moon in the preceding year.
+
+Π replaces the former boundary designations **M0** and **M14**. It is not an additional lunar month: no days or nights are inserted, and the moon-night count continues unchanged.
 
 ## Moon nights
 
@@ -42,22 +44,22 @@ For Full Moon, the nearest-night rule instead assigns the phase to the night in 
 
 The compact notation is:
 
-`Mx·y (p/z)`
+`Μx·y (p/z)` or `Π·y (p/z)`
 
 where:
 
-- **x** = lunar month of the year;
+- **x** = numbered lunar month of the year (omitted for Π);
 - **y** = current moon night;
 - **p** = full-moon night;
 - **z** = New-Moon night and final moon night of the lunar month.
 
 Example:
 
-`M3·8 (15/29)`
+`Μ3·8 (15/29)`
 
 means:
 
-- **M3** — the lunar cycle containing the third full moon of the year;
+- **Μ3** — the lunar cycle containing the third full moon of the year;
 - **·8** — moon night 8 of the cycle;
 - **15** — the full moon occurs on moon night 15;
 - **29** — the New Moon occurs on moon night 29 and closes the lunar month.

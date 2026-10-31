@@ -1,23 +1,27 @@
 # Moon-Night Notation
 
-The notation **Mx·y (p/z)** expresses the lunar date in moon nights. It means:
+The notation **Μx·y (p/z)** expresses the lunar date in moon nights. For a year-boundary section without a full moon, **Π·y (p/z)** is used. The notation means:
 
-- **x** = lunar month of the year;
+- **x** = numbered lunar month of the year;
 - **y** = current moon night;
 - **p** = full-moon night;
 - **z** = New-Moon night and final moon night of the lunar month.
 
 A moon night ends at **sunrise**.
 
-## Mx — lunar month
+## Μx — lunar month
 
-The M-number identifies the lunar cycle by its full moon. **M1** is the cycle containing the first full moon of the year, **M2** the cycle containing the second full moon, and so on. For the Light Calendar, this refers to the **Light Year**, whose year boundary lies around the beginning of February.
+The Μ-number identifies the lunar cycle by its full moon. **Μ1** is the cycle containing the first full moon of the year, **Μ2** the cycle containing the second full moon, and so on. For the Light Calendar, this refers to the **Light Year**, whose year boundary lies around the beginning of February.
 
-The astronomical cycle may cross a year boundary without interruption. Its moon-night number continues while the year-relative M-number can change. Example:
+The astronomical cycle may cross a year boundary without interruption. Its moon-night number continues. **Π** denotes only the part of the cycle that has no full moon within the respective year. If the full moon belonged to the preceding year:
 
-`M14·20 → M0·21`
+`Μ13·23 (15/29) → Π·24 (15/29)`
 
-**M0** denotes the beginning-of-year remainder of a cycle whose full moon already occurred in the preceding year. It therefore contains no full moon. See [Lunar Structure](Lunar-Structure) for the M0–M14 structure.
+If the full moon belongs to the following year:
+
+`Π·3 (15/29) → Μ1·4 (15/29)`
+
+The arrow marks the year boundary, not a new lunar cycle. **Π** has no separate lunar-month number; **p/z** still refer to the entire lunar cycle. See [Lunar Structure](Lunar-Structure) for the year-boundary rules.
 
 ## ·y — moon night
 
@@ -37,9 +41,9 @@ New Moon and Full Moon events are assigned according to their **local time**:
 
 ## Example
 
-`M3·8 (15/29)` means:
+`Μ3·8 (15/29)` means:
 
-- **M3** — the cycle containing the third full moon of the year;
+- **Μ3** — the cycle containing the third full moon of the year;
 - **·8** — the current moon night is 8;
 - **15** — the full moon occurs on moon night 15;
 - **29** — the New Moon occurs on moon night 29 and the lunar month ends there.
