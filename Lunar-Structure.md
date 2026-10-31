@@ -18,9 +18,9 @@ The arrows mark the year boundary. The moon-night count continues without interr
 
 ## Π — year-boundary section
 
-**Π**, from Ancient Greek *πέρας* (boundary, end), denotes the part of a lunar cycle that contains no full moon within the respective year. It occurs either at the end of a year, before the full moon in the following year, or at the beginning of a year, after the full moon in the preceding year.
+**Π**, from Ancient Greek *πέρας* (boundary, end), denotes the part of a lunar cycle that contains no full moon within the respective year. It occurs either at the end of a year, before the full moon in the following year, or at the beginning of a year, after the full moon in the preceding year. It is also called solar month or solar year part.
 
-Π replaces the former boundary designations **M0** and **M14**. It is not an additional lunar month: no days or nights are inserted, and the moon-night count continues unchanged.
+Π is not an additional lunar month: no days or nights are inserted, and the moon-night count continues unchanged.
 
 ## Moon nights
 
