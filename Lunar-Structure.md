@@ -1,4 +1,4 @@
-# Lunar Structure (Μ1–Μ13 and Π)
+# Lunar Structure (Μ1–Μ13, Π)
 
 The lunar structure is based on the astronomical cycle from **New Moon to New Moon**. The regular lunar months **Μ1–Μ13** are identified by their full moons within the year. **Π** denotes the part of a lunar cycle at a year boundary that contains no full moon within that year.
 
