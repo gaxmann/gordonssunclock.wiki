@@ -18,9 +18,9 @@ The arrows mark the year boundary. The moon-night count continues without interr
 
 ## Π — year-boundary section
 
-**Π**, from Ancient Greek *πέρας* (boundary, end), denotes the part of a lunar cycle that contains no full moon within the respective year. It occurs either at the end of a year, before the full moon in the following year, or at the beginning of a year, after the full moon in the preceding year. It is also called **Solar Seam.**
+**Π**, from Ancient Greek *πέρας* (boundary, end), denotes the part of a lunar cycle that contains no full moon within the respective year. It occurs either at the end of a year, before the full moon in the following year, or at the beginning of a year, after the full moon in the preceding year. It is also called **Solar Seam** (Sonnenfuge).
 
-Π is not an additional lunar month: no days or nights are inserted, and the moon-night count continues unchanged.
+Π is not an additional lunar month: no days or nights are inserted, and the moon-night count continues unchanged. It just leads the moon calender into the new year. 
 
 ## Moon nights
 
