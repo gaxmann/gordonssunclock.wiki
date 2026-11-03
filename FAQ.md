@@ -1,9 +1,12 @@
 ## What are the “light seasons” and how does the moon calendar work?
 
-The Light Seasons divide the year into eight named light phases, four main phases with subdivisions around the long-light and dark plateaus. Their boundaries are defined by fixed solar longitudes, so the corresponding Gregorian dates can shift slightly from year to year.
+The Light Seasons follow the annual change in the **duration of daylight**. They form **four main parts, each with three subphases**: Waxing, Light, Waning and Dark. This gives **twelve named light phases**, with the equinoxes and solstices near the centres of the main parts. The boundaries are based on the Sun's apparent ecliptic longitude, so their Gregorian dates can shift slightly from year to year. The notation identifies the main part and subphase (for example `Wan3·33` means the third Waning subphase at 33% progress).
+
+The **Waxing** and **Waning** parts are divided into **7.5° + 75° + 7.5°**, and the **Light** and **Dark** parts into **15° + 60° + 15°**. The calendar year begins at the UTC day containing the 315° solar-longitude crossing and also provides twelve Light Months and an optional lunar index.
 
 The moon calendar counts nights instead of days and follows the actual lunar cycle. For details see:
 - [[Four Light Seasons]]
+- [[Light Months]]
 - [[Lunar Structure]]
 
 ## What are temporal hours?

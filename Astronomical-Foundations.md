@@ -1,90 +1,72 @@
 # Astronomical Foundations
 
-The Light Seasons describe the annual change of daylight and use the Sun's apparent position on the ecliptic as their fixed astronomical reference. Their origin is easier to understand from the **day-length curve** than from a calendar.
+The Light Seasons describe the annual change of daylight. Their fixed reference is the Sun's **apparent ecliptic longitude**, usually denoted by **λ**. At a given location, the actual day length depends on latitude and changes throughout the year. Its annual curve can be approximated by a sinusoid, but is not an exact sine wave.
 
-## The day-length curve
+## Day length and its changing rate
 
-At a fixed latitude, day length follows a smooth annual curve. It is often drawn as a sinus-like wave, although the real curve is not a perfect sine because of orbital and geometrical effects. Two properties matter here: **day length itself**, meaning the height of the curve, and **its slope**, meaning how quickly day length is changing.
+Two quantities are important: **day length** itself and **the daily change of day length**. The solstices are extrema of day length. Near a solstice the difference between one day and the next is small; at the solstice itself the direction of change reverses. The equinoxes lie near the periods of strongest increase and decrease. The exact greatest daily gain or loss need not fall at precisely the equinox, and depends on the location and the time scale used.
 
-The solstices are the extrema of the curve. At the summer solstice day length is at its maximum, at the winter solstice it is at its minimum, and near both points the slope is close to zero. The equinoxes lie near the inflection points of the curve, where the increase or decrease of day length is particularly rapid.
+The four Light Seasons follow these characteristic regions. The two parts centred on equinoxes have pronounced day-length change; the two parts centred on solstices contain relatively stable long or short days. Their main boundaries are set at the **solar-longitude midpoints between adjacent solstices and equinoxes**, not at the characteristic points themselves. Each part has a characteristic point (equinox or solstice) near its centre. Equal angles do not imply equal elapsed times. Each main part is divided into **three subphases**, giving **twelve** in all. See [Four Light Seasons](Four-Light-Seasons) for the twelve English names.
 
-This is the basic reason for the Light Season model. In the conventional astronomical seasons, a new season begins at a solstice or equinox. On the day-length curve, however, these are not transition points between the main modes of change. A solstice is the centre of the long-light or dark repose, while an equinox lies near the centre of the rapid waxing or waning phase. If the seasons are read in terms of daylight behaviour, the familiar astronomical boundaries fall inside the phases rather than between them.
+## The four main parts
 
-The Light Seasons instead place their boundaries to characterise the light seasons rather than at the extrema or inflection points themselves. The phase names refer to the dominant character of each quarter of the solar year, not to the exact onset of increasing or decreasing daylight.
+The four equal **90°** sections of solar longitude are:
 
-## Development of the model
+| Main part | Solar longitude | Approximate Gregorian start date | Centre |
+| --- | --- | --- | --- |
+| **Waxing (Wax)** | **315°–45°** | 3–4 February | March equinox, 0° |
+| **Light (L)** | **45°–135°** | 5–6 May | June solstice, 90° |
+| **Waning (Wan)** | **135°–225°** | 7–8 August | September equinox, 180° |
+| **Dark (D)** | **225°–315°** | 7–8 November | December solstice, 270° |
 
-The model was first developed using time-based midpoints between the solstices and equinoxes. This earlier approach was later replaced by the current definition based on the Sun's **apparent ecliptic longitude**.
+The Light Year is anchored to **315°**, the midpoint **in solar longitude** between the December solstice at 270° and the March equinox at 360° (0°). This is not the midpoint in elapsed days. In a continuous annual display the angles may be written from **315° through 675°**, where 675° is the next year's 315° crossing. The four main boundaries are astronomical instants; the Gregorian dates are approximate.
 
-In the current definition, the four main Light Seasons are four equal 90° sections of solar longitude:
+## Twelve subphases
 
-| Phase | Solar longitude | Approximate Gregorian start date |
-| --- | ---: | --- |
-| Waxing light | **315°–45°** | 3–4 February |
-| light season | **45°–135°** | 5–6 May |
-| Waning light | **135°–225°** | 7–8 August |
-| dark season | **225°–315°** | 7–8 November |
+Every main part uses indices **1, 2 and 3**. The words are intended to make the annual movement of daylight readable without requiring mathematical terminology.
 
-The familiar astronomical points lie in the middle of them:
+| Main part | Phase 1 | Phase 2 | Phase 3 |
+| --- | --- | --- | --- |
+| Waxing | **Waxing Light** | **Strong Waxing** | **Waxing Light** |
+| Light | **Arrival in light** | **Light repose** | **Departure from light** |
+| Waning | **Waning Light** | **Strong Waning** | **Waning Light** |
+| Dark | **Arrival in darkness** | **Dark repose** | **Departure from darkness** |
 
-| Astronomical point | Solar longitude | Role in the light curve |
-| --- | ---: | --- |
-| March equinox | **0°** | near strongest positive slope |
-| summer solstice | **90°** | upper extremum, slope ≈ 0 |
-| September equinox | **180°** | near strongest negative slope |
-| winter solstice | **270°** | lower extremum, slope ≈ 0 |
+The subdivision around each solstice is **15° + 60° + 15°**:
 
-Together, the four Light Season boundaries and the four familiar astronomical points form a sequence in steps of 45° around the ecliptic. The finer Light Season phases use additional 15° boundaries around the two repose phases.
+- **L1:** 45°–60°; **L2:** 60°–120°; **L3:** 120°–135°.
+- **D1:** 225°–240°; **D2:** 240°–300°; **D3:** 300°–315°.
 
-Only after the model had been converted to solar longitude did the correspondence with the Chinese **Jieqi** become apparent. Jieqi divide the solar year into 15° steps, and the four main Light Season boundaries coincide with **Lichun, Lixia, Liqiu and Lidong**, the traditional beginnings of spring, summer, autumn and winter. The Jieqi system was not used to construct the Light Seasons; the correspondence was noticed afterwards.
+The subdivision around each equinox (**Waxing** and **Waning**) is **7.5° + 75° + 7.5°**:
 
-## The finer phases
+- **Wax1:** 315°–322.5°; **Wax2:** 322.5°–37.5° (through 0°); **Wax3:** 37.5°–45°.
+- **Wan1:** 135°–142.5°; **Wan2:** 142.5°–217.5°; **Wan3:** 217.5°–225°.
 
-The light and dark plateaus are divided into **Arrival**, **Repose** and **Departure**:
+All angular boundaries are astronomical instants, not fixed civil dates.
 
-- Arrival in light: **45°–60°**
-- Light repose: **60°–120°**
-- Departure from light: **120°–135°**  
->      
-- Arrival in darkness: **225°–240°**
-- Dark repose: **240°–300°**
-- Departure from darkness: **300°–315°**
+The central **Strong Waxing** and **Strong Waning** intervals describe rapid change in day length. **Light repose** and **Dark repose** describe small daily changes around the respective solstices. The outer intervals are parts of the same continuous curve. None of the phase boundaries is a sudden change in the actual length of the day.
 
-These names refer to the slope and shape of the light curve rather than to temperature or conventional season names. The central repose phases are centred on the solstices; Waxing light and Waning light are centred on the equinoxes.
+## Solar longitude and elapsed time
 
-## Solar longitude
+Equal angular spans do **not** correspond to equal numbers of days. The Earth's orbit is slightly elliptical and its orbital speed varies. For the four 90° parts, the mean durations calculated over the Light Years **1800–2200** are:
 
-Solar longitude, usually written as **λ**, describes the Sun's apparent position along the ecliptic from 0° to 360°. Using solar longitude avoids tying the definition to a fixed Gregorian date. A Light Season boundary occurs when the Sun reaches the specified longitude; the corresponding civil date can vary by about a day with year and time zone. The Light Year boundary at **315°**, for example, normally falls around **3–4 February** in the current Gregorian calendar.
-
-## Angle and elapsed time
-
-Equal angles do not mean equal durations. The Earth's orbit is slightly elliptical and its orbital speed varies during the year, so the Sun does not appear to move through every 90° section of longitude in exactly the same number of days.
-
-For the four 90° Light Seasons, the mean durations calculated over the Light Years **1800–2200** are:
-
-| Light Season | Mean duration | Range in the test period |
+| Main part | Mean duration | Range in the test period |
 | --- | ---: | ---: |
-| Waxing light | **90.675 days** | 90.517–90.834 days |
-| light season | **94.007 days** | 93.950–94.062 days |
-| Waning light | **91.904 days** | 91.739–92.066 days |
-| dark season | **88.656 days** | 88.606–88.712 days |
+| Waxing | **90.675 days** | 90.517–90.834 days |
+| Light | **94.007 days** | 93.950–94.062 days |
+| Waning | **91.904 days** | 91.739–92.066 days |
+| Dark | **88.656 days** | 88.606–88.712 days |
 
-Together the mean values amount to about **365.243 days**.
+Together the mean durations amount to **365.242 days** (sum of the displayed rounded values). The underlying calculation used apparent geocentric ecliptic solar longitude with Swiss Ephemeris 2.10.03. These are astronomical elapsed durations, not civil month lengths.
 
-The calculation used apparent geocentric ecliptic solar longitude with Swiss Ephemeris 2.10.03. These values document the unequal elapsed times of the four equal-angle sections; they are not calendar month lengths. The Light Seasons are regular in **solar angle**, not in elapsed civil time. The whole-day values used by the Light Calendar are a separate calendar representation of these continuous durations, described under [Light Months](Light-Months).
+## Latitude and hemispheres
 
-## Latitude
+The shape and amplitude of the day-length curve depend on latitude. At temperate latitudes the annual change is pronounced. Near the equator, day length remains close to twelve hours, so this pattern is much less apparent. Gordon's Sun Clock therefore does not display Light Seasons between **18° south and 18° north**. The limit is an application convention, not a geographical or astronomical boundary.
 
-The annual pattern of daylight depends strongly on latitude. At temperate latitudes, the rise and fall of day length forms a pronounced annual curve; near the equator, day length remains close to twelve hours and the slope changes that motivated the Light Seasons become much less conspicuous.
-
-For this reason, Gordon's Sun Clock does not display the Light Seasons between **18° south and 18° north latitude**. The 18° limit is a practical boundary used by the app, not an astronomical division of the Earth. In the Southern Hemisphere the same solar positions apply, but the daylight cycle is reversed, so the Light Season names are shifted by 180°.
+In the **Southern Hemisphere**, increasing and decreasing daylight are interchanged at the same solar longitudes. The assignment of the four Light Seasons shifts by **180°**. The civil Light Calendar year nevertheless retains its **315°** starting reference.
 
 ## Astronomical event and calendar day
 
-A solar-longitude crossing is an instant, while the calendar representation has to assign that instant to a civil day. In the Light Calendar model described here, the UTC civil day containing the **315°** crossing becomes **1 New February**:
-
-- **315° solar longitude** defines the boundary;
-- **1 New February** is the Light Calendar date assigned to it;
-- in the Gregorian calendar this normally corresponds to **3 or 4 February**.
+A solar-longitude crossing is an instant. For the Light Calendar, the moment of the **315°** crossing is **rounded down to midnight (00:00 UTC)**: the start of that UTC calendar day is **1 New February**. Subsequent Light Months follow the defined month-length pattern. This rounding is a civil-date rule; it does not shift the astronomical crossing or the other light-phase boundaries. See [Light Months](Light-Months) and [Year Start and Leap Logic](Year-Start-and-Leap-Logic).
 
 [Light through the Year >](Light-Through-the-Year)

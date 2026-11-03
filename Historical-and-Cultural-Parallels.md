@@ -1,38 +1,38 @@
 # Historical and Cultural Parallels
 
-The Light Seasons were developed from the annual day-length curve and its changing slope. The first version used time-based midpoints between solstices and equinoxes, with proportional subdivisions of the light and dark plateaus; the system was later converted to fixed solar longitudes. The historical comparisons on this page were found afterwards and were not used to construct the model.
+The four Light Seasons are defined by the Sun's apparent ecliptic longitude. Their main boundaries at **315°, 45°, 135° and 225°** coincide with several traditional astronomical and seasonal reference points. The comparisons on this page concern the **four principal boundaries**, not the detailed names of the **twelve subphases**.
 
 The examples are mainly from the **Northern Hemisphere**. In the Southern Hemisphere the Light Season assignment is reversed by half a year.
 
 ## The Chinese Twenty-Four Solar Terms
 
-The Chinese **Twenty-Four Solar Terms**, or **Jieqi (二十四节气)**, provide the closest astronomical comparison. The system divides the ecliptic into 24 equal sections of 15° solar longitude and became closely connected with agriculture, seasonal observation and everyday life.
+The Chinese **Twenty-Four Solar Terms**, or **Jieqi (二十四节气)**, divide the ecliptic into 24 equal sections of 15° solar longitude and are associated with agriculture, seasonal observation and everyday life.
 
-After the Light Seasons had been converted to solar longitude, it became apparent that their boundaries sit on the same 15° angular grid. The correspondence is especially clear at the four main Light Season boundaries:
+The correspondence is especially clear at the four main Light Season boundaries and at several boundaries around the solstices:
 
-| Light Seasons | Solar longitude | Jieqi |
+| Light Season position | Solar longitude | Jieqi |
 | --- | ---: | --- |
-| Start of **Waxing light** | 315° | **立春 Lichun**, Spring Commences |
-| Start of **Arrival in light** | 45° | **立夏 Lixia**, Summer Commences |
-| Start of **Light repose** | 60° | **小满 Xiaoman**, Corn Forms |
-| Centre of **Light repose** | 90° | **夏至 Xiazhi**, Summer Solstice |
-| Start of **Departure from light** | 120° | **大暑 Dashu**, Great Heat |
-| Start of **Waning light** | 135° | **立秋 Liqiu**, Autumn Commences |
-| Start of **Arrival in darkness** | 225° | **立冬 Lidong**, Winter Commences |
-| Start of **Dark repose** | 240° | **小雪 Xiaoxue**, Light Snow |
-| Centre of **Dark repose** | 270° | **冬至 Dongzhi**, Winter Solstice |
-| Start of **Departure from darkness** | 300° | **大寒 Dahan**, Severe Cold |
+| Start of **Waxing (Wax1)** | 315° | **立春 Lichun**, Spring Commences |
+| Start of **Arrival in light (L1)** | 45° | **立夏 Lixia**, Summer Commences |
+| Start of **Light repose (L2)** | 60° | **小满 Xiaoman**, Corn Forms |
+| Centre of **Light repose (L2)** | 90° | **夏至 Xiazhi**, Summer Solstice |
+| Start of **Departure from light (L3)** | 120° | **大暑 Dashu**, Great Heat |
+| Start of **Waning (Wan1)** | 135° | **立秋 Liqiu**, Autumn Commences |
+| Start of **Arrival in darkness (D1)** | 225° | **立冬 Lidong**, Winter Commences |
+| Start of **Dark repose (D2)** | 240° | **小雪 Xiaoxue**, Light Snow |
+| Centre of **Dark repose (D2)** | 270° | **冬至 Dongzhi**, Winter Solstice |
+| Start of **Departure from darkness (D3)** | 300° | **大寒 Dahan**, Severe Cold |
 
-The complete Jieqi system is much finer than the Light Seasons and has its own history and purpose. Gordon's Sun Clock does not reproduce all 24 terms. In the Chinese interface, Jieqi names are used selectively where they fit the existing Light Season structure.
+The Jieqi system has its own names, history and purpose. Gordon's Sun Clock does not reproduce all 24 terms; in the Chinese interface, Jieqi names may be used selectively where they fit the Light Season structure. The inner boundaries of **Wax1–Wax3** and **Wan1–Wan3** lie **exactly halfway between successive points on the 15° Jieqi grid**: for example, 322.5° lies halfway between 315° and 330°, and 37.5° halfway between 30° and 45°. They therefore do not coincide with Jieqi boundaries.
 
-The notable correspondence is that the four main Light Season boundaries are exactly the four Jieqi whose names mark seasonal beginnings:
+**This correspondence was discovered after the Light Seasons had been devised. The Chinese Jieqi were not used to construct the system.**
+
+The notable correspondence is that the four **main** boundaries are exactly the four Jieqi whose names mark the beginnings of traditional seasons:
 
 - **Lichun 立春**, 315°, beginning of spring;
 - **Lixia 立夏**, 45°, beginning of summer;
 - **Liqiu 立秋**, 135°, beginning of autumn;
 - **Lidong 立冬**, 225°, beginning of winter.
-
-This correspondence was discovered after the Light Season model had already been developed and converted to solar longitude.
 
 ## The Irish quarter days
 
@@ -40,26 +40,24 @@ A different parallel appears in the traditional Irish seasonal year. The Nationa
 
 | Traditional date | Festival | Seasonal meaning | Nearby Light Season boundary |
 | --- | --- | --- | --- |
-| 1 February | **St Brigid's Day / Imbolc** | beginning of spring | **Waxing light**, early February |
+| 1 February | **St Brigid's Day / Imbolc** | beginning of spring | **Waxing**, early February |
 | 1 May | **Bealtaine** | beginning of summer | **Arrival in light**, early May |
-| 1 August | **Lúnasa / Lughnasadh** | beginning of the harvest season | **Waning light**, early August |
+| 1 August | **Lúnasa / Lughnasadh** | beginning of the harvest season | **Waning**, early August |
 | 1 November | **Samhain** | beginning of the dark season | **Arrival in darkness**, early November |
 
-These dates are calendrical rather than definitions by solar longitude, so they do not fall exactly on the Light Season boundaries. The comparison is nevertheless close: all four mark changes in the seasonal year in the same parts of the solar cycle where the four main Light Season transitions occur.
-
-The Irish festivals also belonged to the practical yearly cycle and were connected with work, land, livestock and community life. This differs from the Jieqi comparison, where the angular correspondence can be stated exactly.
+These dates are calendrical rather than definitions by solar longitude, so they do not coincide exactly with the Light Season boundaries. The Irish festivals also belong to a practical yearly cycle connected with work, land, livestock and community life. This differs from the Jieqi correspondence, which can be stated in exact solar longitudes.
 
 ## Candlemas / Mariä Lichtmess
 
 **Candlemas (Mariä Lichtmess)** is celebrated on **2 February**, the Christian Feast of the Presentation of the Lord. The liturgy has a strong light motif and traditionally includes the lighting and blessing of candles. Its Christian date follows from the liturgical calendar, forty days after Christmas.
 
-The date falls in the same narrow part of the year as St Brigid's Day / Imbolc and the beginning of **Waxing light**. This is also the period in which the very slow increase of daylight after the winter solstice gives way to a much more noticeable increase.
+The date falls in the same narrow part of the year as St Brigid's Day / Imbolc and the beginning of **Waxing**. This is the period in which the small daily gains after the winter solstice have grown more noticeable.
 
 ## Midwinter
 
 Christmas on 25 December lies only a few days after the modern Northern Hemisphere winter solstice. In Roman calendrical tradition, 25 December itself was associated with the winter solstice. The historical reason why the Christian celebration of the Nativity settled on 25 December remains debated and cannot simply be reduced to the adoption of a pagan solar festival.
 
-For the Light Seasons, Christmas falls near the centre of **Dark repose**, where the day-length curve is close to its annual minimum and changes only slowly. Northern European **Jól / Yule** belongs to the broader midwinter tradition as well, although its pre-Christian timing is more complicated than the modern equation of Yule with the winter solstice.
+For the Light Seasons, Christmas falls near the centre of **Dark repose (D2)**, where the day-length curve is close to its annual minimum and changes only slowly. Northern European **Jól / Yule** belongs to the broader midwinter tradition as well, although its pre-Christian timing is more complicated than the modern equation of Yule with the winter solstice.
 
 Across these traditions, midwinter is repeatedly marked with themes of light, fire, feasting and passage through the darkest part of the year.
 
@@ -67,15 +65,13 @@ Across these traditions, midwinter is repeatedly marked with themes of light, fi
 
 At the opposite side of the year, UNESCO lists the **Summer Solstice Fire Festivals in the Pyrenees**, celebrated in communities in Andorra, Spain and France. Fire and torches are central to celebrations tied directly to the summer-solstice period.
 
-Here no intermediate Light Season boundary is involved. The festival sits at the centre of **Light repose**, around the longest days of the year. Midsummer traditions elsewhere in Europe also cluster around this period, often mixed with later Christian celebrations such as St John's Day; their individual histories differ and are best treated separately.
+The festival sits at the centre of **Light repose (L2)**, around the longest days of the year. Midsummer traditions elsewhere in Europe also cluster around this period, often mixed with later Christian celebrations such as St John's Day; their individual histories differ.
 
 ## Seasonal transitions in older calendars
 
 For agricultural societies, the annual solar cycle directly affected planting, grazing, harvest, stored food and the organisation of work. The Jieqi were explicitly used to guide agricultural production and daily routines, while Irish seasonal festivals were closely connected with the annual rural cycle. Sources on the Viking Age likewise describe divisions of the year connected with work, daily life and the Sun's annual course.
 
 This does not make every seasonal festival a form of Sun worship, nor does it imply a common origin for the systems on this page. The useful distinction is between several kinds of correspondence: Jieqi provide an exact angular comparison; the Irish quarter days provide a close seasonal and calendrical comparison; festivals around solstices provide cultural examples of the extrema themselves being marked.
-
-What recurs in different forms is attention not only to the extrema of the year, but also to the passages between them. That is the aspect most directly comparable with the Light Seasons.
 
 ## Sources and further reading
 

@@ -1,141 +1,77 @@
 # The Four Light Seasons
 
-The Light Seasons began with the **shape and slope of the annual day-length curve**. The important question was not where the conventional astronomical seasons begin, but where the behaviour of daylight changes from one mode to another.
+The **four Light Seasons** describe the annual course of daylight using the Sun's apparent ecliptic longitude. Their main boundaries are at **315°, 45°, 135° and 225°**. Each covers **90°** of solar longitude and contains **three subphases**, giving twelve named parts of the light year.
 
-The conventional astronomical season boundaries are unusual when read on that curve. The **solstices** are the extrema, where day length is longest or shortest and the daily change is close to zero. The **equinoxes** lie near the inflection points, where daylight is increasing or decreasing most rapidly. A conventional season therefore begins at a point that is better described as the centre of a characteristic light phase than as a transition into it. Summer begins at the annual maximum of day length, just as the days begin to shorten again; spring begins near the strongest part of the annual increase, after that increase has already been under way for weeks.
+The Light Seasons describe changes in **day length**, not the weather or the intensity of daylight. The idea arose from studying the **shape and slope of the annual day-length curve**. At the solstices the curve reaches its longest and shortest days and its daily change is small; around the equinoxes the curve is steep and day length changes particularly quickly. Conventional astronomical seasons start at these characteristic points. The Light Seasons instead place them near the **centres** of their phases and set the boundaries **between** them, at the angular midpoints of the adjacent solstice and equinox (315°, 45°, 135° and 225°). This separates the regions of strong day-length change from those surrounding the longest and shortest days without treating the solstices or equinoxes as changes of phase.
 
-The Light Seasons place their boundaries between these characteristic points. In the current definition the four main boundaries are fixed at **315°, 45°, 135° and 225°** solar longitude.
+The concept was first developed from the day-length curve with time-based midpoints between solstices and equinoxes. Its present astronomical definition uses **fixed solar longitudes**, not equal elapsed times. Only after this angular definition had been established was the correspondence with the 15° Chinese Jieqi structure recognised; **the Jieqi were not used to design the Light Seasons**.
 
-The model was developed in stages. The first version used the day-length curve and its changing slope, with the main boundaries placed at **time-based midpoints between the solstices and equinoxes**. Arrival, Repose and Departure were divided proportionally within those intervals. The system was later changed from elapsed time to fixed solar longitude, which gives the present angular definition. Only after that change was the exact correspondence with the 15° Jieqi structure noticed; the Jieqi were not used to construct the model.
+The main-part names are **Waxing (Wax)**, **Light (L)**, **Waning (Wan)** and **Dark (D)**. The table uses the English names supplied by the app.
 
-Here, “between” means between the astronomical fixed points in **solar longitude**. It does not mean an equal number of elapsed days.
+## Northern Hemisphere: all twelve phases
 
-## Northern Hemisphere
+The light year starts at **315°**. Solar longitude defines each boundary, and the corresponding Gregorian date can vary with year and time zone. The intervals crossing 360° are shown with their angles wrapped back to 0°.
 
-The following dates are approximate. Solar longitude is the definition; the corresponding Gregorian date can shift by about a day from year to year and with time zone.
+| Code | Name shown in the app | Solar-longitude range | Meaning |
+| --- | --- | --- | --- |
+| **Wax1** | Waxing Light | **315°–322.5°** | Days are already gaining appreciably in length; the daily gain continues to strengthen. |
+| **Wax2** | **Strong Waxing** | **322.5°–37.5°** (through 0°) | Day length is increasing particularly rapidly. |
+| **Wax3** | Waxing Light | **37.5°–45°** | Days continue to lengthen appreciably, while the daily gain gradually diminishes. |
+| **L1** | Arrival in light | **45°–60°** | Long days continue to grow, but more slowly. |
+| **L2** | **Light repose** | **60°–120°** | The longest-day region around the June solstice at 90°. |
+| **L3** | Departure from light | **120°–135°** | Day length is decreasing, and the loss becomes more apparent. |
+| **Wan1** | Waning Light | **135°–142.5°** | Days are already losing appreciably in length; the daily loss continues to strengthen. |
+| **Wan2** | **Strong Waning** | **142.5°–217.5°** | Day length is decreasing particularly rapidly. |
+| **Wan3** | Waning Light | **217.5°–225°** | Days continue to shorten appreciably, while the daily loss gradually diminishes. |
+| **D1** | Arrival in darkness | **225°–240°** | The loss of daylight slows as the shortest days approach. |
+| **D2** | **Dark repose** | **240°–300°** | The shortest-day region around the December solstice at 270°. |
+| **D3** | Departure from darkness | **300°–315°** | Days have already been growing longer since the December solstice, at first only gently; the daily gain becomes more apparent. |
 
-| Phase | Solar longitude | Approximate Gregorian period |
-| --- | ---: | --- |
-| **1. Waxing** | 315°–45° | **3/4 February – 5/6 May** |
-| **2a. Arrival in light** | 45°–60° | **5/6 May – 20/21 May** |
-| **2b. Light repose** | 60°–120° | **20/21 May – 22/23 July** |
-| **2c. Departure from light** | 120°–135° | **22/23 July – 7/8 August** |
-| **3. Waning** | 135°–225° | **7/8 August – 7/8 November** |
-| **4a. Arrival in darkness** | 225°–240° | **7/8 November – 22/23 November** |
-| **4b. Dark repose** | 240°–300° | **22/23 November – 20/21 January** |
-| **4c. Departure from darkness** | 300°–315° | **20/21 January – 3/4 February** |
+The two parts centred on the equinoxes (**Wax** and **Wan**) use **7.5° + 75° + 7.5°**. The parts centred on the solstices (**L** and **D**) use **15° + 60° + 15°**. These are the angular subdivisions of the twelve light phases.
 
-## 1. Waxing light
+## What the names mean
 
-**315° to 45°**
+**Waxing Light → Strong Waxing → Waxing Light** describes the increase in day length around the March equinox. **Waning Light → Strong Waning → Waning Light** describes the corresponding decrease around the September equinox. The middle intervals encompass the strongest part of each progression. The short outer intervals are **already periods of substantial daily change**: they mark entry into and departure from that central interval, not a change from slow to fast days or back again. The terms do not impose a universal speed threshold, since the actual daily change depends on location.
 
-Waxing begins around **3–4 February**, well after the winter solstice. Around the winter solstice itself, the day-length curve is almost flat. Astronomically, the Sun has turned; in everyday light, however, the first gains are small.
+The other two parts follow a different pattern. **Arrival in light → Light repose → Departure from light** surrounds the longest days. **Arrival in darkness → Dark repose → Departure from darkness** surrounds the shortest days. In each repose phase, daylight changes little from one day to the next, and the direction of change turns at the solstice.
 
-During **Departure from darkness** the return of light becomes perceptible. At 315°, Waxing light begins: the slope is now clearly positive, and the daily gain continues to strengthen towards the March equinox.
+The terms are deliberately descriptive rather than mathematical: they do not require the reader to interpret the change of the slope of the day-length curve.
 
-The March equinox therefore sits near the centre of the strongest light-growth phase rather than marking its beginning.
+## Phase positions within the year
 
-At temperate latitudes this is readily noticeable. Within a week, sunrise and sunset can move enough for the change to become part of everyday experience.
+| Main part | Solar longitude | Approximate Gregorian period | Central astronomical point |
+| --- | --- | --- | --- |
+| **Wax** | **315°–45°** | 3/4 February – 5/6 May | March equinox, 0° |
+| **L** | **45°–135°** | 5/6 May – 7/8 August | June solstice, 90° |
+| **Wan** | **135°–225°** | 7/8 August – 7/8 November | September equinox, 180° |
+| **D** | **225°–315°** | 7/8 November – 3/4 February | December solstice, 270° |
 
-## 2. The light season
+The light year starts at **315°**, not at the March equinox. The four 90° segments are equal in solar longitude, but not in elapsed days, because the Earth's orbital speed varies during the year.
 
-**45° to 135°**
+## Short notation
 
-The light season surrounds the summer maximum and is divided into three phases.
-
-### 2a. Arrival in light
-
-**45° to 60°, around 5/6 May to 20/21 May**
-
-Days are already long. Their growth continues, but the rate of increase is slowing as the curve approaches its upper plateau.
-
-### 2b. Light repose
-
-**60° to 120°, around 20/21 May to 22/23 July**
-
-This is the broad high-light region around the summer solstice.
-
-The name **repose** refers to the behaviour of the curve: daylight is abundant, while the day-to-day change becomes small. At the summer solstice itself, day length reaches its maximum and the slope passes through zero.
-
-The solstice is therefore the centre of Light repose, not the beginning of the light season.
-
-### 2c. Departure from light
-
-**120° to 135°, around 22/23 July to 7/8 August**
-
-The days have already begun to shorten after the solstice. During Departure from light the loss becomes increasingly noticeable and leads into the rapid decline of Waning light.
-
-## 3. Waning light
-
-**135° to 225°**
-
-Waning begins around **7–8 August**.
-
-Day length is now decreasing at an increasingly strong rate towards the September equinox. Around the equinox the downward slope is near its strongest.
-
-Afterwards the days continue to shorten, but the rate gradually weakens as the curve approaches its winter minimum.
-
-Again, the equinox is better understood here as the centre of the strongest decline than as its beginning.
-
-## 4. The dark season
-
-**225° to 315°**
-
-The dark season surrounds the winter minimum.
-
-### 4a. Arrival in darkness
-
-**225° to 240°, around 7/8 November to 22/23 November**
-
-Daylight is still being lost, but the rate of loss is beginning to slow as the year approaches the winter plateau.
-
-### 4b. Dark repose
-
-**240° to 300°, around 22/23 November to 20/21 January**
-
-This is the broad low-light region around the winter solstice.
-
-Day length is short and changes comparatively little. At the winter solstice the curve reaches its minimum and its slope passes through zero.
-
-This is why the solstice itself can feel surprisingly uneventful in terms of changing daylight: it is the quietest part of the curve.
-
-### 4c. Departure from darkness
-
-**300° to 315°, around 20/21 January to 3/4 February**
-
-The days are already growing longer again, but at first only gently.
-
-During this phase the return of light becomes more apparent. At 315° the system enters Waxing light, where the increase gathers pace towards the March equinox.
-
-## Why the transitions matter
-
-The names describe **what the light curve is doing**.
-
-**Waxing** and **Waning** are the two periods dominated by rapid change. **Light repose** and **Dark repose** surround the two extrema, where the curve becomes comparatively flat. **Arrival** and **Departure** describe the shorter transition phases into and out of those plateaus.
-
-The Light Season boundaries mark the places where one mode of change gives way to another, rather than using the extrema and steepest parts of the curve as the beginnings of new seasons.
-
-Once those transitions have names, they become easier to notice. The return of morning and evening light, the slowing near midsummer, the rapid loss around autumn, and the first clear departure from midwinter darkness can be followed as parts of one continuous curve.
-
-The same light cycle also forms part of the environment in which plant growth, biological clocks, seasonal behaviour and human routines develop. These processes do not obey the Light Season boundaries, but the boundaries provide stable points from which their timing can be compared.
+The code consists of the main-part abbreviation, the subphase number **1–3**, and a progress percentage. For example, **`Wan3·33`** designates the third subphase of Waning at 33% progress. The corresponding description is **Waning Light**. The clock calculates the dates and progress for the current year.
 
 ## Southern Hemisphere
 
-In the Southern Hemisphere, the annual daylight cycle runs in the opposite direction at the same solar longitudes. The Light Season names are therefore shifted by **180°**, or half a year.
+At the same solar longitudes the Southern Hemisphere experiences the opposite progression of day length. The Light Season assignment therefore shifts by **180°**:
 
-| Phase | Solar longitude |
-| --- | ---: |
-| **1. Waxing light** | 135°–225° |
-| **2a. Arrival in light** | 225°–240° |
-| **2b. Light repose** | 240°–300° |
-| **2c. Departure from light** | 300°–315° |
-| **3. Waning light** | 315°–45° |
-| **4a. Arrival in darkness** | 45°–60° |
-| **4b. Dark repose** | 60°–120° |
-| **4c. Departure from darkness** | 120°–135° |
+| Main part | Solar longitude | Central point |
+| --- | --- | --- |
+| **Wax** | **135°–225°** | September equinox, 180° |
+| **L** | **225°–315°** | December solstice, 270° |
+| **Wan** | **315°–45°** | March equinox, 0° |
+| **D** | **45°–135°** | June solstice, 90° |
 
-The astronomical points are the same; their meaning for local day length is reversed. The December solstice lies in **Light repose** in the Southern Hemisphere, while the June solstice lies in **Dark repose**.
+Each main part retains the same three names and order. The Southern Hemisphere has these angular subdivisions:
 
-Gordon's Sun Clock does not display the Light Seasons between **18° south and 18° north latitude**. Near the equator, annual variation in day length is too small for this model to serve its intended purpose.
+- **Wax1 / Wax2 / Wax3:** **135°–142.5° / 142.5°–217.5° / 217.5°–225°**.
+- **L1 / L2 / L3:** **225°–240° / 240°–300° / 300°–315°**.
+- **Wan1 / Wan2 / Wan3:** **315°–322.5° / 322.5°–37.5° (through 0°) / 37.5°–45°**.
+- **D1 / D2 / D3:** **45°–60° / 60°–120° / 120°–135°**.
+
+The **Light Calendar year** is anchored to the 315° crossing in both hemispheres; the civil date begins at **00:00 UTC** on the date of that crossing.
+
+Gordon's Sun Clock does not display the Light Seasons between **18° south and 18° north**. Near the equator the annual change in day length is too small for this model to be useful in the intended way.
 
 [Astronomical Foundations >](Astronomical-Foundations)

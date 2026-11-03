@@ -16,9 +16,11 @@ Answers to recurring questions about the clock and its display.
 
 ## 2. Light Seasons & Light Calendar
 
-The **Light Seasons** grew out of looking at the annual day-length curve and, in particular, at how quickly daylight is changing. The familiar solstices and equinoxes are important astronomical fixed points, but on the day-length curve they occur at characteristic points within a phase: the solstices at the long- and short-light extrema, where the daily change is close to zero, and the equinoxes near the inflection points, where daylight is increasing or decreasing most rapidly. The Light Seasons place their main boundaries at the transitions between these modes instead.
+The **four Light Seasons** are based on the annual course of day length. Each is divided into **three named subphases**: **Waxing Light / Strong Waxing / Waxing Light**, **Arrival in light / Light repose / Departure from light**, **Waning Light / Strong Waning / Waning Light**, and **Arrival in darkness / Dark repose / Departure from darkness**.
 
-The **Light Calendar** is a secondary experiment built around that structure. It expresses the light year as months and dates and adds an optional lunar index. The Light Seasons themselves can be used and observed without adopting the calendar representation.
+Their astronomical reference is the Sun's apparent ecliptic longitude. The main boundaries are **315°, 45°, 135° and 225°**; equinoxes and solstices lie near the centres of the four parts. The names describe the way **day length** changes, not temperature or weather. See [Four Light Seasons](Four-Light-Seasons) for the complete sequence and the `Wax`, `L`, `Wan`, `D` notation.
+
+The **Light Calendar** gives the same annual cycle a civil-date representation, beginning with the UTC day of the **315°** crossing, and includes **twelve Light Months**, a date notation and an optional lunar index.
 
 ## Why?
 
@@ -27,11 +29,12 @@ The Sun Clock and the Light Seasons make it possible to see when true local noon
 They add the astronomical cycle as a visible layer alongside ordinary clocks and calendars.
 
 ---
-
 # Start Exploring
 
 For navigation, see the section on the right/below or use the following links:
 
-→ **[1. Sun Clock](Sun-Clock)**  
-→ **[1b. FAQ Sun Clock](FAQ)**  
+→ **[1. Sun Clock](Sun-Clock)**
+
+→ **[1b. FAQ Sun Clock](FAQ)**
+
 → **[2. Light Seasons & Light Calendar](Light-Calendar)**
