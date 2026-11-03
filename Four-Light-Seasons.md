@@ -31,9 +31,9 @@ The two parts centred on the equinoxes (**Wax** and **Wan**) use **7.5° + 75° 
 
 ## What the names mean
 
-**Waxing Light → Strong Waxing → Waxing Light** describes the increase in day length around the March equinox. **Waning Light → Strong Waning → Waning Light** describes the corresponding decrease around the September equinox. The middle intervals encompass the strongest part of each progression. The short outer intervals are **already periods of substantial daily change**: they mark entry into and departure from that central interval, not a change from slow to fast days or back again. The terms do not impose a universal speed threshold, since the actual daily change depends on location.
+**Waxing Light → Strong Waxing → Waxing Light** describes the increase in day length around the March equinox. **Waning Light → Strong Waning → Waning Light** describes the corresponding decrease around the September equinox. The middle intervals encompass the strongest part of each progression. However the short outer intervals are **already periods of substantial daily change**.
 
-The other two parts follow a different pattern. **Arrival in light → Light repose → Departure from light** surrounds the longest days. **Arrival in darkness → Dark repose → Departure from darkness** surrounds the shortest days. In each repose phase, daylight changes little from one day to the next, and the direction of change turns at the solstice.
+**Arrival in light → Light repose → Departure from light** surrounds the longest days. **Arrival in darkness → Dark repose → Departure from darkness** surrounds the shortest days. In each repose phase, daylight changes little from one day to the next, and the direction of change turns at the solstice.
 
 The terms are deliberately descriptive rather than mathematical: they do not require the reader to interpret the change of the slope of the day-length curve.
 
