@@ -1,20 +1,26 @@
 # Create Your Own Rules
 
-**Available only in Astronomical Clock, the web/PWA version.** Custom weather-singularity rules are not available in the other versions of Gordon's Sun Clock.
+**Available only in Astronomical Sun Clock, the web/PWA version.** Custom weather-singularity rules are not available in the other versions of Gordon's Sun Clock.
 
 You can develop and test a regional rule set (*mod*) without changing the application code. A rule set is a JSON document defining where and when particular weather patterns should be checked and which forecast conditions count as a match.
 
 ## Try a rule set
 
-1. Open page 2 in Astronomical Clock and expand section 4, **Functions**.
+1. Open page 2 in Sun Clock and expand section 4, **Functions**.
 2. Under **Singularities**, open **Custom Rules**.
-3. Paste or edit your JSON in the text area and choose **Check and Save**.
+3. Paste or edit your JSON in the text area.
+4. Below the text area, choose whether to enable **Use Rule Set Exclusively** (checked by default), then select **Check and Save**.
 
-The app checks the JSON with its existing mod validation. If it is valid, the **original JSON text is stored unchanged in your browser's `localStorage`**. When the current location matches your local rule set, it takes precedence over the supplied regional rule set. Nothing is uploaded by this action; the local copy stays in that browser.
+The app checks the JSON with its existing mod validation. If it is valid, the **original JSON text is stored unchanged in your browser's `localStorage`**. The checkbox setting is also saved locally. Nothing is uploaded by this action; the local copy stays in that browser.
+
+When the current location matches your custom rule set, the checkbox determines how rules are evaluated:
+
+- **Checked:** Only your custom rule set is used, replacing any automatically selected catalogue rules for that location area.
+- **Unchecked:** Your custom rules are evaluated first, followed by the automatically selected catalogue rules (if available). An event key under `events` in your JSON **completely replaces** the catalogue event with the same key, including all variants and message texts. This applies even if your custom rule produces no match: the catalogue event with that key is not evaluated as a fallback. New event keys supplement the catalogue.
 
 ## JSON format
 
-A mod specifies its regional coverage and a set of seasonal events with their recognition conditions. Use only fields and conditions supported by the app. The full specification and an example are in the **[rule-set JSON format reference](https://github.com/gaxmann/astronomicalclock/blob/master/mod/weather-singularities-mod-api-1.md)**.
+A mod specifies its regional coverage and a set of seasonal events under `events`, with their recognition conditions. The limit is **32 events per JSON file**. The full specification and an example are in the **[rule-set JSON format reference](https://github.com/gaxmann/astronomicalclock/blob/master/mod/weather-singularities-mod-api-1.md)**.
 
 ## Developing a rule from historical weather
 
