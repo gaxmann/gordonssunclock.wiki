@@ -6,9 +6,11 @@
 - [[Sun Clock]]
   - [[Instructions (the dial)|The Dial]]
   - [[Setup|Instructions]]
-    - [[GPS Synchronisation]]
-    - [[Temporal Hours]]
-    - [[Four Light Seasons]]
+  - [[Weather Singularities]]
+    - [[Create Your Own Rules]]
+  - [[GPS Synchronisation]]
+  - [[Temporal Hours]]
+  - [[Four Light Seasons]]
   - [[Wall Clock use|Wall Clock]]
   - [[Numpad use|Numpad-navigation]]
 - [[Voices on Sun Clock]]
@@ -17,7 +19,6 @@
 
 ## FAQ
 - [[FAQ]]
-
 ## Light Seasons & Calendar
 - [[Overview|Light Calendar]]
   - [[Four Light Seasons]]
