@@ -24,6 +24,6 @@ Astronomical Sun Clock (AstrClck) will then appear on the Home Screen and can be
 
 Astronomical Sun Clock (AstrClck) will then be available from the Home Screen or app launcher.
 
-There is also a separate Android package of Astronomical Clock; see [Download](Download). The original Android/Python implementation is **Gordon's Sun Clock**.
+There is also a separate [Android package](Download) of Astronomical Clock. (The original Android/Python implementation is **Gordon's Sun Clock**.)
 
 [Light Seasons & Light Calendar >](Light-Calendar)
