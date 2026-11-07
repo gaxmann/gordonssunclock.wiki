@@ -4,7 +4,7 @@
 
 The PWA has nearly the same function set as Gordon's Sun Clock. It uses **VSOP87 and IAU 2000B** instead of Skyfield with JPL DE440 ephemerides, so it is considerably lighter and starts faster. It also allows live time travel through past and future dates. Sun-based alarms are still missing in the web implementation.
 
-The PWA can be used directly at [astronomicalclock.eu](https://astronomicalclock.eu/) and can be installed on the Home Screen on phones and tablets.
+The PWA can be used directly at [AstronomicalClock.eu](https://AstronomicalClock.eu/) and can be installed on the Home Screen on phones and tablets.
 
 ## iPhone / iPad
 
