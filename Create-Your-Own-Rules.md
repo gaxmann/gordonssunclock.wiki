@@ -34,6 +34,6 @@ You also need to decide whether each event is representative of the geographical
 
 See the [LLM example prompt: January midwinter](https://astronomicalclock.eu/mod/LLM-example-prompt.md) for a step-by-step method.
 
-When sharing a mod, please include the region, data source, years examined and number of years in which each event occurred.
+When creating events for a mod (= a json file), please include the region, data source, years examined and number of years in which each event occurred. The comment key that every event should have is the right place for that. 
 
 [GPS Synchronisation >](GPS-Synchronisation)
