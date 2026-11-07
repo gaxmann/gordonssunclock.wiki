@@ -20,15 +20,15 @@ When the current location matches your custom rule set, the checkbox determines 
 
 ## JSON format
 
-A mod specifies its regional coverage and a set of seasonal events under `events`, with their recognition conditions. The limit is **32 events per JSON file**. The full specification and an example are in the **[rule-set JSON format reference](https://github.com/gaxmann/astronomicalclock/blob/master/mod/weather-singularities-mod-api-1.md)**.
+A mod specifies its regional coverage and a set of seasonal events under `events`, with their recognition conditions. The limit is **32 events per JSON file**. The full specification and an example are in the **[rule-set JSON format reference](https://astronomicalclock.eu/mod/weather-singularities-mod-api-1.md)**.
 
-I have always enjoyed observing and analysing the weather, particularly the phenological seasons and recurring weather singularities. Over many years, I have developed a set of rules for Germany based on these observations and analyses. You can find it here: [Weather singularities for Germany in 10 languages](https://github.com/gaxmann/astronomicalclock/blob/master/mod/de-gaxmann.json).
+I have always enjoyed observing and analysing the weather, particularly the phenological seasons and recurring weather singularities. Over many years, I have developed a set of rules for Germany based on these observations and analyses. You can find it here: [Weather singularities for Germany in 10 languages](https://astronomicalclock.eu/mod/de-gaxmann.json).
 
 ## Developing a rule from historical weather
 
 A good starting point is a traditional local weather saying. Compare it with about **20+ years of historical weather data**, check whether the claimed pattern actually stands out, and only then derive thresholds for a forecast-based rule. The [Open-Meteo Historical Weather API](https://open-meteo.com/en/docs/historical-weather-api) is one possible data source. An LLM can help with the investigation and prepare a JSON file. Numerical findings must come from real data.
 
-See the **[LLM example prompt: January midwinter](https://github.com/gaxmann/astronomicalclock/blob/master/mod/LLM-example-prompt.md)** for a step-by-step method from the initial hypothesis to a testable rule set.
+See the **[LLM example prompt: January midwinter](https://astronomicalclock.eu/mod/LLM-example-prompt.md)** for a step-by-step method from the initial hypothesis to a testable rule set.
 
 When sharing a mod, please include the region, source of the original weather rule, data source, years examined, number of matching years and the results of any independent validation. A rule that cannot be confirmed (or can be, if the period is stretched) is also a useful finding.
 
