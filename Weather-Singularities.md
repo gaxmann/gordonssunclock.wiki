@@ -16,7 +16,7 @@ The PWA evaluates forecasts when it is opened; it does not continuously monitor 
 
 ## Explore your own region
 
-Anyone interested in local meteorology can investigate a traditional weather saying or recurring seasonal pattern, compare it with historical data and develop a rule set for their region. A useful study examines roughly **20+ years**, documents the data source and reports how often the proposed pattern actually occurred. Results should be tested on years not used to derive the thresholds wherever possible.
+Anyone interested in local meteorology can investigate a traditional weather saying or recurring seasonal pattern, compare it with historical data and develop a rule or rule set for their region. A useful study examines roughly **20+ years**, documents the data source and reports how often the proposed pattern actually occurred.
 
 You do not need to programme the app to experiment. Custom rules can run exclusively or alongside the regional catalogue, with matching event keys replacing the catalogue definitions. See **[Create Your Own Rules](Create-Your-Own-Rules)** for the built-in JSON testing area, the rule-set format, the exact precedence rules and an example prompt for working with an LLM.
 
