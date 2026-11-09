@@ -1,6 +1,6 @@
 # Create Your Own Rules
 
-**Available only in [Astronomical Sun Clock](Web-app), the web/PWA version.** Custom weather-singularity rules are not available in the other versions of Gordon's Sun Clock.
+**Available only in [Astronomical Sun Clock](Web-app), the web/PWA version.** Custom [weather-singularity](Weather-Singularities) rules are not available in the other versions of Gordon's Sun Clock.
 
 You can develop and test a regional rule set (*mod*) without changing the application code. A rule set is a JSON document defining where and when particular weather patterns should be checked and which forecast conditions count as a match.
 
