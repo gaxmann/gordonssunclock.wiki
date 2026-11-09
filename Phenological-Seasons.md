@@ -14,6 +14,6 @@ The German Weather Service (DWD) publishes a current phenological season and rep
 
 **This function currently works only with German DWD data.** Phenological observations are organised differently in other countries: the season classifications, indicator plants, reporting regions and available data sources may differ. The German system therefore cannot simply be transferred to another country.
 
-I would like to add support for other countries. If you can help with reliable national or regional phenology data sources, their access conditions, or the local definitions of the seasons, please [get in touch through the project on GitHub](https://github.com/gaxmann/gordonssunclock).
+I would like to add support for other countries. If you can help with reliable national or regional phenology data sources, their access conditions, or the local definitions of the seasons, please get in touch (via GitHub or via email which is included on page 4 of the app). 
 
 [GPS Synchronisation >](GPS-Synchronisation)
