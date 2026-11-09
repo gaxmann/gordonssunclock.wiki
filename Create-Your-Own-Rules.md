@@ -36,4 +36,8 @@ See the [LLM example prompt: January midwinter](https://astronomicalclock.eu/mod
 
 When creating events for a mod (= a json file), please include the region, data source, years examined and number of years in which each event occurred. The comment key that every event should have is the right place for that. 
 
-[GPS Synchronisation >](GPS-Synchronisation)
+## Share Your Mod with Others
+
+If you develop a well-researched and tested mod, I would be happy to consider including it in the official rule-set catalogue of Astronomical Sun Clock. This requires transferring the necessary rights to me so that I can publish and adapt the rule set as part of the project. You can become or stay the official maintainer, if you wish. Please contact me if you would like to contribute your work (via GitHub or via email which is included on page 4 of the app).
+
+[Phenological Seasons >](Phenological-Seasons)

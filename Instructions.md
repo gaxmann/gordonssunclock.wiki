@@ -6,4 +6,4 @@ Instructions on how to set up the clock are available directly inside the app on
 
 ---
 
-[Weather Singularities >](Weather-Singularities)
+[Weather Functions >](Weather-Functions)
