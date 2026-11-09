@@ -18,7 +18,7 @@ Answers to recurring questions about the clock and its display.
 
 ## 2. Light Seasons & Light Calendar
 
-The **four Light Seasons** are based on the annual course of day length. Each is divided into **three named subphases**: **Waxing Light / Strong Waxing / Waxing Light**, **Arrival in light / Light repose / Departure from light**, **Waning Light / Strong Waning / Waning Light**, and **Arrival in darkness / Dark repose / Departure from darkness**.
+The **four Light Seasons** are based on the annual course of day length. Each is divided into **three named subphases**: **Waxing Light 1-3**, **Light 1-3**, **Waning Light 1-3**, and **Darkness 1-3**.
 
 Their astronomical reference is the Sun's apparent ecliptic longitude. The main boundaries are **315°, 45°, 135° and 225°**; equinoxes and solstices lie near the centres of the four parts. The names describe the way **day length** changes, not temperature or weather. See [Four Light Seasons](Four-Light-Seasons) for the complete sequence and the `Wax`, `L`, `Wan`, `D` notation.
 
