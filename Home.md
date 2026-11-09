@@ -1,8 +1,10 @@
 # Gordon’s Sun Clock & Light Calendar
 
-This wiki documents the **Sun Clock** and the related **Light Seasons / Light Calendar**. The Sun Clock currently has two implementations with nearly the same function set.
+This wiki documents the 1. **Sun Clock** and the included 2. **Light Seasons / Light Calendar**. 
 
 ## 1. Sun Clock / Astronomical Clock
+
+The Sun Clock currently has two implementations with nearly the same function set.
 
 (i) **Gordon's Sun Clock** is the Android/Python implementation of the clock. It uses Skyfield and JPL DE440 ephemerides for high-precision astronomical calculations.
 
