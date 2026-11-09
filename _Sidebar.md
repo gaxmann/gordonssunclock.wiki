@@ -15,7 +15,7 @@
   - [[Numpad use|Numpad-navigation]]
 - [[Voices on Sun Clock]]
 - [[Download]]
-- [[Web app]]
+- [[Web app PWA|Web app]]
 
 ## FAQ
 - [[FAQ]]
