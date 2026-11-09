@@ -2,7 +2,7 @@
 
 **Available only in [Astronomical Sun Clock](Web-app), the web/PWA version.** This feature is not available in the other versions of Gordon's Sun Clock.
 
-Some weather patterns are more likely to occur at certain times of year. In meteorology, these recurring seasonal tendencies are sometimes called *weather singularities*. German examples include the Ice Saints, the early-summer cold spell and the Christmas thaw. Such patterns do not occur every year, and their timing and strength vary by region.
+Some weather patterns are more likely to occur at certain times of year. In meteorology, these recurring seasonal tendencies are sometimes called *weather singularities*. German examples include the midwinter cold spell, the early-summer cold spell (Schafskälte) and the Christmas thaw. Such patterns do not occur every year, and their timing and strength vary by region.
 
 Sun Clock can check current weather forecasts against **regional rule sets**, also called *mods*. A mod defines the geographical area, seasonal periods and weather conditions associated with particular patterns. When a forecast meets the conditions, the app displays the corresponding event with an expandable explanation. This is a rule-based interpretation of forecast data, not a claim that a traditional weather saying must come true.
 
