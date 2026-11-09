@@ -9,7 +9,6 @@ The web app provides three weather views and up to three additional features:
 - **On the dial:** a compact weather outlook for the next **4 hours**
 - **Detailed weather:** an hourly forecast covering **48 hours**
 - **Long-range weather:** a **9-day forecast** together with **7 days of weather history**
-
 - **Singularity monitoring:** appears when a weather singularity is detected 
 - **Ongoing weather analysis:** displays changes in the weather automatically (no rule set required)
 - **Phenological seasons:** displays the current phenological season (Germany only)
