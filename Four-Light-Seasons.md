@@ -6,7 +6,7 @@ The Light Seasons describe changes in **day length**, not the weather or the int
 
 The concept was first developed from the day-length curve with time-based midpoints between solstices and equinoxes. Its present astronomical definition uses **fixed solar longitudes**, not equal elapsed times. Only after this angular definition had been established was the correspondence with the 15° Chinese Jieqi structure recognised; **the Jieqi were not used to design the Light Seasons**.
 
-The main-part names are **Waxing (Wax)**, **Light (L)**, **Waning (Wan)** and **Dark (D)**. The table uses the English names supplied by the app.
+The main-part names are **Waxing (↑)**, **Light (L)**, **Waning (↓)** and **Dark (D)**. The table uses the English names supplied by the app.
 
 ## Northern Hemisphere: all twelve phases
 
@@ -14,20 +14,20 @@ The light year starts at **315°**. Solar longitude defines each boundary, and t
 
 | Code | Name shown in the app | Solar-longitude range | Meaning |
 | --- | --- | --- | --- |
-| **Wax1** | Waxing Light | **315°–322.5°** | Days are already gaining appreciably in length; the daily gain continues to strengthen. |
-| **Wax2** | **Strong Waxing** | **322.5°–37.5°** (through 0°) | Day length is increasing particularly rapidly. |
-| **Wax3** | Waxing Light | **37.5°–45°** | Days continue to lengthen appreciably, while the daily gain gradually diminishes. |
+| **↑1** | Waxing Light | **315°–322.5°** | Days are already gaining appreciably in length; the daily gain continues to strengthen. |
+| **↑2** | **Strong Waxing** | **322.5°–37.5°** (through 0°) | Day length is increasing particularly rapidly. |
+| **↑3** | Waxing Light | **37.5°–45°** | Days continue to lengthen appreciably, while the daily gain gradually diminishes. |
 | **L1** | Arrival in light | **45°–60°** | Long days continue to grow, but more slowly. |
 | **L2** | **Light repose** | **60°–120°** | The longest-day region around the June solstice at 90°. |
 | **L3** | Departure from light | **120°–135°** | Day length is decreasing, and the loss becomes more apparent. |
-| **Wan1** | Waning Light | **135°–142.5°** | Days are already losing appreciably in length; the daily loss continues to strengthen. |
-| **Wan2** | **Strong Waning** | **142.5°–217.5°** | Day length is decreasing particularly rapidly. |
-| **Wan3** | Waning Light | **217.5°–225°** | Days continue to shorten appreciably, while the daily loss gradually diminishes. |
+| **↓1** | Waning Light | **135°–142.5°** | Days are already losing appreciably in length; the daily loss continues to strengthen. |
+| **↓2** | **Strong Waning** | **142.5°–217.5°** | Day length is decreasing particularly rapidly. |
+| **↓3** | Waning Light | **217.5°–225°** | Days continue to shorten appreciably, while the daily loss gradually diminishes. |
 | **D1** | Arrival in darkness | **225°–240°** | The loss of daylight slows as the shortest days approach. |
 | **D2** | **Dark repose** | **240°–300°** | The shortest-day region around the December solstice at 270°. |
 | **D3** | Departure from darkness | **300°–315°** | Days have already been growing longer since the December solstice, at first only gently; the daily gain becomes more apparent. |
 
-The two parts centred on the equinoxes (**Wax** and **Wan**) use **7.5° + 75° + 7.5°**. The parts centred on the solstices (**L** and **D**) use **15° + 60° + 15°**. These are the angular subdivisions of the twelve light phases.
+The two parts centred on the equinoxes (**↑** and **↓**) use **7.5° + 75° + 7.5°**. The parts centred on the solstices (**L** and **D**) use **15° + 60° + 15°**. These are the angular subdivisions of the twelve light phases.
 
 ## What the names mean
 
@@ -41,16 +41,16 @@ The terms are deliberately descriptive rather than mathematical: they do not req
 
 | Main part | Solar longitude | Approximate Gregorian period | Central astronomical point |
 | --- | --- | --- | --- |
-| **Wax** | **315°–45°** | 3/4 February – 5/6 May | March equinox, 0° |
+| **↑** | **315°–45°** | 3/4 February – 5/6 May | March equinox, 0° |
 | **L** | **45°–135°** | 5/6 May – 7/8 August | June solstice, 90° |
-| **Wan** | **135°–225°** | 7/8 August – 7/8 November | September equinox, 180° |
+| **↓** | **135°–225°** | 7/8 August – 7/8 November | September equinox, 180° |
 | **D** | **225°–315°** | 7/8 November – 3/4 February | December solstice, 270° |
 
 The light year starts at **315°**, not at the March equinox. The four 90° segments are equal in solar longitude, but not in elapsed days, because the Earth's orbital speed varies during the year.
 
 ## Short notation
 
-The code consists of the main-part abbreviation, the subphase number **1–3**, and a progress percentage. For example, **`Wan3·33`** designates the third subphase of Waning at 33% progress. The corresponding description is **Waning Light**. The clock calculates the dates and progress for the current year.
+The code consists of the main-part abbreviation, the subphase number **1–3**, and a progress percentage. For example, **`↓3·33`** designates the third subphase of Waning at 33% progress. The corresponding description is **Waning Light**. The clock calculates the dates and progress for the current year.
 
 ## Southern Hemisphere
 
@@ -58,16 +58,16 @@ At the same solar longitudes the Southern Hemisphere experiences the opposite pr
 
 | Main part | Solar longitude | Central point |
 | --- | --- | --- |
-| **Wax** | **135°–225°** | September equinox, 180° |
+| **↑** | **135°–225°** | September equinox, 180° |
 | **L** | **225°–315°** | December solstice, 270° |
-| **Wan** | **315°–45°** | March equinox, 0° |
+| **↓** | **315°–45°** | March equinox, 0° |
 | **D** | **45°–135°** | June solstice, 90° |
 
 Each main part retains the same three names and order. The Southern Hemisphere has these angular subdivisions:
 
-- **Wax1 / Wax2 / Wax3:** **135°–142.5° / 142.5°–217.5° / 217.5°–225°**.
+- **↑1 / ↑2 / ↑3:** **135°–142.5° / 142.5°–217.5° / 217.5°–225°**.
 - **L1 / L2 / L3:** **225°–240° / 240°–300° / 300°–315°**.
-- **Wan1 / Wan2 / Wan3:** **315°–322.5° / 322.5°–37.5° (through 0°) / 37.5°–45°**.
+- **↓1 / ↓2 / ↓3:** **315°–322.5° / 322.5°–37.5° (through 0°) / 37.5°–45°**.
 - **D1 / D2 / D3:** **45°–60° / 60°–120° / 120°–135°**.
 
 The **Light Calendar year** is anchored to the 315° crossing in both hemispheres; the civil date begins at **00:00 UTC** on the date of that crossing.
