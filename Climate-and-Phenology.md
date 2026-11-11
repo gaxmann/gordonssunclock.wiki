@@ -16,7 +16,7 @@ A Light Season can be warm, cold, wet, dry, calm or stormy, and the same phase m
 
 Phenology describes recurring events in the life cycles of plants and animals, such as budding, flowering, fruiting, migration, leaf colouring and dormancy. Their timing depends on several factors. Temperature is important for many species, day length can act as a seasonal signal, and water availability, frost, soil conditions and local climate also matter.
 
-Phenological events therefore do not occur at fixed Light Season boundaries. What can be compared is their position within the light year: a species may flower during late Waxing light in one year and during Arrival in light after a cold spring in another; leaves may colour early during Waning light or remain green much longer in a warm autumn.
+Phenological events therefore do not occur at fixed Light Season boundaries. 
 
 ## Light as an environmental signal
 
