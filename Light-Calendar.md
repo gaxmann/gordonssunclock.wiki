@@ -51,3 +51,5 @@ The interactive calendar and the technical details are collected on:
 - [Year Start and Leap Logic](Year-Start-and-Leap-Logic)
 - [Lunar Structure](Lunar-Structure)
 - [Moon-Night Notation](Moon-Night-Notation)
+
+[Four Light Seasons >](Four-Light-Seasons)
