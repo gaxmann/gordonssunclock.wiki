@@ -10,6 +10,8 @@ The horizon divides the screen. Above it is the visible sky with the Sun, Moon, 
 
 The Sun's path also carries the civil hour marks. This allows official time and the natural solar position to be read from the same display. The dial shows how much daylight remains, where the Sun stands in relation to sunrise, noon and sunset, and how the daily path changes with the seasons.
 
+The clock uses a modified, elliptically scaled orthographic [projection](https://github.com/gaxmann/astronomicalclock/blob/master/_gitdesign/paris_azi.jpg) of the celestial sphere with transparent rendering.
+
 ## Functions
 
 - location-dependent astronomical dial, usable worldwide;
