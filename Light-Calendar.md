@@ -1,6 +1,6 @@
 # The Light Calendar
 
-The **Light Seasons** grew out of examining the annual day-length curve and the rate at which day length changes. They describe four successive parts of the solar year: **Waxing (Wax)**, **Light (L)**, **Waning (Wan)** and **Dark (D)**. Each part has three named subphases, giving **twelve light phases** in all.
+The **Light Seasons** grew out of examining the annual day-length curve and the rate at which day length changes. They describe four successive parts of the solar year: **Waxing (↑)**, **Light (L)**, **Waning (↓)** and **Dark (D)**. Each part has three named subphases, giving **twelve light phases** in all.
 
 The main boundaries are defined by the Sun's apparent ecliptic longitude rather than by fixed civil dates. In the Northern Hemisphere the sequence begins at **315°** (around 3–4 February), followed by **45°** (around 5–6 May), **135°** (around 7–8 August) and **225°** (around 7–8 November). These boundaries lie at the angular midpoints between the solstices and equinoxes: the solstices mark the longest and shortest days, while day length changes particularly rapidly around the equinoxes. Rather than making those characteristic points the starts of phases, the system places them at the centres and draws the boundaries between them. The dates are approximate; solar longitude defines the actual crossings.
 
@@ -12,12 +12,12 @@ For the complete twelve-part sequence, see [Four Light Seasons](Four-Light-Seaso
 
 | Main part | Short form | First subphase | Second subphase | Third subphase |
 | --- | --- | --- | --- | --- |
-| Waxing | `Wax` | Waxing Light | **Strong Waxing** | Waxing Light |
+| Waxing | `↑` (Wax) | Waxing Light | **Strong Waxing** | Waxing Light |
 | Light | `L` | Arrival in light | **Light repose** | Departure from light |
-| Waning | `Wan` | Waning Light | **Strong Waning** | Waning Light |
+| Waning | `↓` (Wan) | Waning Light | **Strong Waning** | Waning Light |
 | Dark | `D` | Arrival in darkness | **Dark repose** | Departure from darkness |
 
-The clock identifies a subphase by its main-part abbreviation (`Wax`, `L`, `Wan`, `D`), a number from **1 to 3**, and a percentage showing progress through that subphase. Thus `Wan3·33` means the third subphase of Waning, 33% complete. The abbreviation and percentage serve different purposes: the former identifies *where* the year stands, while the latter shows progress through that part. The dates of the astronomical boundaries are calculated for each year.
+The clock identifies a subphase by its main-part abbreviation (`↑`, `L`, `↓`, `D`), a number from **1 to 3**, and a percentage showing progress through that subphase. Thus `Wan3·33` means the third subphase of Waning, 33% complete. The abbreviation and percentage serve different purposes: the former identifies *where* the year stands, while the latter shows progress through that part. The dates of the astronomical boundaries are calculated for each year.
 
 These phase labels are descriptions of daylight behaviour. In the Northern Hemisphere, day length increases most rapidly around the March equinox and decreases most rapidly around the September equinox. Within the Light and Dark parts, day length passes through an extremum at the solstice, so the direction of change reverses in the central repose subphase.
 
