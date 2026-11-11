@@ -10,8 +10,6 @@ The horizon divides the screen. Above it is the visible sky with the Sun, Moon, 
 
 The Sun's path also carries the civil hour marks. This allows official time and the natural solar position to be read from the same display. The dial shows how much daylight remains, where the Sun stands in relation to sunrise, noon and sunset, and how the daily path changes with the seasons.
 
-The clock uses a modified, elliptically scaled orthographic [projection](https://github.com/gaxmann/astronomicalclock/blob/master/_gitdesign/paris_azi.jpg) of the celestial sphere with transparent rendering.
-
 ## Functions
 
 - location-dependent astronomical dial, usable worldwide;
@@ -26,6 +24,8 @@ The clock uses a modified, elliptically scaled orthographic [projection](https:/
 - free of charge, without ads and without user tracking.
 
 The Android version uses Skyfield and, in the JPL build, DE440 ephemerides. The related browser/PWA implementation is [Astronomical Sun Clock / Astronomical Clock](Web-app); it uses VSOP87 and IAU 2000B, is lighter and faster, and provides nearly the same functions.
+
+_The clock uses a modified, elliptically scaled orthographic [projection](https://github.com/gaxmann/astronomicalclock/blob/master/_gitdesign/paris_azi.jpg) of the celestial sphere with transparent rendering._
 
 ## Background
 
