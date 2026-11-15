@@ -24,7 +24,7 @@ A mod specifies its regional coverage and a set of seasonal events under `events
 
 ## Developing a rule from historical weather
 
-I enjoy observing and analysing the weather, particularly the phenological seasons and recurring weather singularities. Over many years, I have developed a [[rule set for Germany in ten languages](https://astronomicalclock.eu/mod/de-gaxmann.json). Some of these events may also occur in your region.
+I enjoy observing and analysing the weather, particularly the phenological seasons and recurring weather singularities. Over many years, I have developed a [rule set for Germany in ten languages](https://astronomicalclock.eu/mod/de-gaxmann.json). Some of these events may also occur in your region.
 
 Develop one event at a time. You can do the analysis yourself or use an LLM to help with the work. A good starting point is a traditional local weather saying or a known weather singularity. Compare it with at least **20 years of historical weather data** to see whether the pattern actually exists, and then derive suitable conditions for a forecast-based rule. The [Open-Meteo Historical Weather API](https://open-meteo.com/en/docs/historical-weather-api) is one possible data source. All numerical findings must come from real weather data.
 
