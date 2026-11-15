@@ -12,7 +12,7 @@ What users are saying about Gordon's Sun Clock:
 - *"A small, clever, useful app", Jakub, Play, 2026*
 - *"Very nice application, with [… a] long development history. I like it very much!", Marek, 2026
 - *"A really beautiful and original piece of work. Well done!", Furkan, Reddit, 2026*
-- *"It's wonderful that you've even thought of this!", Mammoth, Reddit, 2026*
+- *"The idea alone is brilliant!", Mammoth, Reddit, 2026*
 - *"Useful for quickly getting an overview of what's happening in the sky", WhyD, 2026*
 - *"Thank you very much. An app as it should be. Functional, simple and ad-free", Ftoth, 2025*
 - *"Heard about this app on kivy Reddit. Love it, very simple and informative", Terry, 2025*
