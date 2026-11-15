@@ -20,7 +20,7 @@ When the current location matches your custom rule set, the "Use Rule Set Exclus
 
 ## JSON format
 
-A mod specifies its regional coverage and a set of seasonal events under `events`, with their recognition conditions. The limit is **32 events per JSON file**. The full specification and an example are in the **[rule-set JSON format reference](https://astronomicalclock.eu/mod/weather-singularities-mod-api-1.md)**.
+A mod specifies its regional coverage and a set of seasonal events under `events`, with their recognition conditions. The limit is **32 events per JSON file**. The full specification and an example are in the **rule-set JSON format reference](https://astronomicalclock.eu/mod/weather-singularities-mod-api-1.md)**.
 
 ## Developing a rule from historical weather
 
