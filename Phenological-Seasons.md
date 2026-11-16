@@ -6,7 +6,7 @@ Astronomical seasons follow the Sun. Phenological seasons follow recurring devel
 
 ## Ten seasons of the natural year
 
-In Central Europe, the phenological year is divided into ten seasons: Winter, Pre-spring, Early spring, Full spring, Early summer, Midsummer, Late summer, Early autumn, Full autumn and Late autumn. Pre-spring may begin while the landscape still looks wintry: hazel and snowdrops can already be flowering.
+In Central Europe, the phenological year is divided into [ten seasons](https://www.dwd.de/DE/klimaumwelt/klimaueberwachung/phaenologie/produkte/jahresmittelwerte/jahreszeiten.html?nn=575800): Winter, Pre-spring, Early spring, Full spring, Early summer, Midsummer, Late summer, Early autumn, Full autumn and Late autumn. Pre-spring may begin while the landscape still looks wintry: hazel and snowdrops can already be flowering.
 
 The German Weather Service (DWD) publishes a current phenological season and reporting figures for seven German regions. The app reads these values from the [DWD website](https://www.dwd.de/DE/leistungen/phaeno_uhr/phaenouhr.html?nn=575800).
 
