@@ -62,4 +62,36 @@ Yes. If you face south in the Northern Hemisphere and hold the device in front o
 
 The dial shows the sky as a cylindrical silhouette. Because a three-dimensional sky is mapped onto a flat screen, distances near the left and right edges appear compressed compared with reality.
 
+## What is the red dot on the dial?
+
+The dot indicates the direction in which the back of your mobile device is pointing, including its altitude above the horizon.
+
+A very small grey square indicates whether the direction is towards the front or back of the dial (same as with the stars). Optionally, a grey line shows the corresponding azimuth across the sky.
+
+You can change the display under **Settings → Functions → Compass**:
+
+- **Automatic:** The app devices the mode.
+- **On:** Displays the azimuth line additionally to a dot.
+- **Dot:** Shows only the dot and square.
+- **Off:** Disables the compass.
+
+This feature requires orientation sensors and may need your permission. Compass accuracy depends on the device and can be affected by nearby magnetic fields. If reliable sensor readings are unavailable, the marker disappears.
+
+## Why are no weather singularities shown for my location?
+
+Weather singularities are recurring weather patterns associated with particular times of the year, such as regional cold spells or warm periods.
+
+These rules for local events are not yet available for every region (currently Germany only). But advanced users can [create their own](https://github.com/gaxmann/gordonssunclock/wiki/Create-Your-Own-Rules) regional rule sets.
+
+Even where a rule set exists, an event is only displayed when the relevant period and weather conditions match. On page 4 of the app you can see in the status log when the next event is approaching for your current location (if there is any).
+
+## Why is phenology not available at my location?
+
+[Phenology](https://github.com/gaxmann/gordonssunclock/wiki/Phenological-Seasons) describes the biological seasons based on recurring events in nature, such as flowering, fruit ripening and leaf fall.
+
+Astronomical Clock currently only uses observation data from the **German Weather Service (DWD)**. Consequently, this feature is geographically limited to Germany.
+
+If I receive support and well-organised links or data, I’d be happy to extend the listing to include other countries.
+
+
 [The Dial >](The-Dial)
