@@ -28,11 +28,21 @@ So **6.2ἡ ≈ ¼7** means shortly after **6.0**, about a quarter of the way fr
 
 Sun Clock works especially well as a wall clock on an Android tablet. See [[Wall Clock]] for setup and recommendations.
 
+## What is the circle with a letter on the dial?
+
+The circle indicates that one of the major meteor showers is currently active. The letter identifies the shower, such as P for the Perseids or G for the Geminids.
+
+The circle marks the **radiant**, the point in the sky from which the meteors appear to originate. More information about the shower is available on page 3.
+
+**A red circle means that favourable astronomical viewing conditions are expected during at least one of the coming nights.** Actual visibility also depends on the weather!
+
 ## What is the dashed area?
 
-During major meteor showers, Sun Clock marks the part of the sky where meteors are especially likely to appear. Meteors can still appear elsewhere. Red means good viewing conditions, grey means limited conditions; below the horizon the area is not visible from the current position.
+During major meteor showers, Sun Clock marks the part of the sky where meteors are especially likely to appear. The dashed area marks the part of the sky where meteors are especially likely to appear. It may currently be shown in grey because observing conditions are unfavourable.
 
-The small red square with a letter marks the radiant, the point from which the meteors appear to originate. The letter identifies the shower, such as [P] Perseids or [G] Geminids.
+When conditions improve, taking into account the positions of the Sun and Moon, the altitude of the radiant and other factors, the dashed area turns red as well.
+
+Meteors can also appear outside this area.
 
 ## Why does the Sun detach from its pointer near the horizon, and why do Sun and Moon cross so quickly?
 
