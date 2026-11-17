@@ -32,17 +32,17 @@ Sun Clock works especially well as a wall clock on an Android tablet. See [[Wall
 
 The circle indicates that one of the major meteor showers is currently active. The letter identifies the shower, such as P for the Perseids or G for the Geminids.
 
-The circle marks the **radiant**, the point in the sky from which the meteors appear to originate. More information about the shower is available on page 3.
+The circle marks the **radiant**, the point in the sky from which the meteors appear to originate. 
 
 **A red circle means that favourable astronomical viewing conditions are expected during at least one of the coming nights.** Actual visibility also depends on the weather!
 
 ## What is the dashed area?
 
-During major meteor showers, Sun Clock marks the part of the sky where meteors are especially likely to appear. The dashed area marks the part of the sky where meteors are especially likely to appear. It may currently be shown in grey because observing conditions are unfavourable.
+During major meteor showers, Sun Clock marks the part of the sky where meteors are especially likely to appear. The dashed area marks the part of the sky where meteors are especially likely to appear. It may currently be shown in grey because observing conditions are unfavourable. 
 
 When conditions improve, taking into account the positions of the Sun and Moon, the altitude of the radiant and other factors, the dashed area turns red as well.
 
-Meteors can also appear outside this area.
+Meteors can also appear outside this area. (More information about the shower is available on page 3.)
 
 ## Why does the Sun detach from its pointer near the horizon, and why do Sun and Moon cross so quickly?
 
