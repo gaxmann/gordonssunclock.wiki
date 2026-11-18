@@ -13,7 +13,7 @@ A moon night ends at **sunrise**.
 
 The Μ-number identifies the lunar cycle by its full moon. **Μ1** is the cycle containing the first full moon of the year, **Μ2** the cycle containing the second full moon, and so on. For the Light Calendar, this refers to the **Light Year**, whose year boundary lies around the beginning of February.
 
-The astronomical cycle may cross a year boundary without interruption. Its moon-night number continues. **Π** denotes only the part of the cycle that has no full moon within the respective year (Π from Greek πέρας = boundary, conclusion). If the full moon belonged to the preceding year. This period is called the Sun Moon (instead of e.g. the twelfth Moon):
+The astronomical cycle may cross a year boundary without interruption. Its moon-night number continues. **Π** denotes only the part of the cycle that has no full moon within the respective year (Π from Greek πέρας = boundary, conclusion). This period is called the Sun seam (instead of e.g. the thirteenth Moon). If the full moon belonged to the preceding year:
 
 `Μ13·23 (15/29) → Π·24 (15/29)`
 
