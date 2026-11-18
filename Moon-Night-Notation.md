@@ -15,11 +15,11 @@ The Μ-number identifies the lunar cycle by its full moon. **Μ1** is the cycle 
 
 The astronomical cycle may cross a year boundary without interruption. Its moon-night number continues. **Π** denotes only the part of the cycle that has no full moon within the respective year (Π from Greek πέρας = boundary, conclusion). This period is called the Sun seam (instead of e.g. the thirteenth Moon). If the full moon belonged to the preceding year:
 
-`Μ13·23 (15/29) → Π·24 (15/29)`
+`Μ13·23 (15/29) of 2024 → Π·24 (15/29) of 2025`
 
 If the full moon belongs to the following year:
 
-`Π·3 (15/29) → Μ1·4 (15/29)`
+`Π·3 (15/29) of 2025 → Μ1·4 (15/29) of 2026`
 
 The arrow marks the year boundary, not a new lunar cycle. **Π** has no separate lunar-month number; **p/z** still refer to the entire lunar cycle. See [Lunar Structure](Lunar-Structure) for the year-boundary rules.
 
