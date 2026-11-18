@@ -19,7 +19,7 @@ The astronomical cycle may cross a year boundary without interruption. Its moon-
 
 If the full moon belongs to the following year:
 
-`Π·3 (15/29) of 2025 → Μ1·4 (15/29) of 2026`
+`Π·3 (15/29) of 2024 → Μ1·4 (15/29) of 2025`
 
 The arrow marks the year boundary, not a new lunar cycle. **Π** has no separate lunar-month number; **p/z** still refer to the entire lunar cycle. See [Lunar Structure](Lunar-Structure) for the year-boundary rules.
 
