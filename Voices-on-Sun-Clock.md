@@ -9,6 +9,8 @@ What users are saying about Gordon's Sun Clock:
 - *"At home, the old tablet will be reactivated again shortly. Great job!", Frag, Reddit, 2025*
 - *"This is so cool! I downloaded it and I love it", Akai, Reddit, 2025*
 - *"This is a beautiful little app, well done! I appreciate your insightful representations of time in the context of our astronomical neighborhood", smaug, Reddit, 2025*
+- *"An excellent app, both in terms of its concept and its implementation", kkokk, 2026*
+- *"The app you've created is fantastic and truly commendable – especially as you've done it all for free", vagk, 2026*
 - *"A small, clever, useful app", Jakub, Play, 2026*
 - *"Very nice application, with [… a] long development history. I like it very much!", Marek, 2026
 - *"A really beautiful and original piece of work. Well done!", Furkan, Reddit, 2026*
