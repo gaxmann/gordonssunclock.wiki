@@ -6,9 +6,9 @@ This wiki documents the 1. **Sun Clock** and the included 2. **Light Seasons / L
 
 The Sun Clock currently has two implementations with nearly the same function set.
 
-(i) **Gordon's Sun Clock** is the Android/Python implementation of the clock. It uses Skyfield and JPL DE440 ephemerides for high-precision astronomical calculations.
+(i) **Gordon's Sun Clock** is the Android/Python implementation of the clock. It uses Skyfield and JPL DE440 ephemerides for high-precision astronomical calculations, though app startup can be slow.
 
-(ii) **Astronomical (Sun) Clock** is the browser/PWA implementation (it is also available as a separate Android app). It performs the astronomical calculations (locally in JS) using VSOP87 & IAU 2000B. This makes it lighter and faster, and allows live time travel through past and future dates. Most functions of Gordon's Sun Clock are also available in the web version (Sun-based alarms are still missing).
+(ii) **Astronomical (Sun) Clock** is the browser/PWA implementation (this is also available as a separate Android app). It performs the astronomical calculations using VSOP87 & IAU 2000B. This makes it lighter and faster, and allows live time travel through past and future dates. 
 
 Both implementations use the same basic clock concept. The dial changes with location, date and the actual path of the Sun, while the displayed numeric time remains the official civil time for the selected time zone.
 
